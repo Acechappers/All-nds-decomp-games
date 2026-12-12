@@ -1,0 +1,35 @@
+rom_config: ../../../extract/usa/config.yaml
+build_path: ../../../build/usa
+delinks_path: ../../../build/usa/delinks
+main_module:
+  name: main
+  object: ../../../build/usa/build/arm9.bin
+  hash: 3d2aee56c540b59e
+  delinks: delinks.txt
+  symbols: symbols.txt
+  relocations: relocs.txt
+autoloads:
+  - kind: Itcm
+    name: itcm
+    object: ../../../build/usa/build/itcm.bin
+    hash: 09ec82a853c37d9b
+    delinks: itcm/delinks.txt
+    symbols: itcm/symbols.txt
+    relocations: itcm/relocs.txt
+  - kind: Dtcm
+    name: dtcm
+    object: ../../../build/usa/build/dtcm.bin
+    hash: d849b86af4ceeddc
+    delinks: dtcm/delinks.txt
+    symbols: dtcm/symbols.txt
+    relocations: dtcm/relocs.txt
+  - kind:
+      Unknown: 2
+    name: autoload_2
+    object: ../../../build/usa/build/autoload_2.bin
+    hash: "0000000000000000"
+    delinks: autoload_2/delinks.txt
+    symbols: autoload_2/symbols.txt
+    relocations: autoload_2/relocs.txt
+overlays:
+  []
