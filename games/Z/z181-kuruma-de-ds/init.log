@@ -1,0 +1,460 @@
+[INFO ] Loading ROM from extract/jp/config.yaml
+[INFO ] Function at 0x02014630 was adjusted to include pre-code constant pool at 0x02014620
+[WARN ] Local function call from 0x02002284 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x02002394 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x02002408 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x02002464 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x02011c6c in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x0201738c in ARM9 main to 0x020200dc goes to middle of function 'func_020200d0' at 0x020200d0, adding an external label symbol
+[WARN ] Local function call from 0x0201bdd8 in ARM9 main to 0x020200dc goes to middle of function 'func_020200d0' at 0x020200d0, adding an external label symbol
+[WARN ] Local function call from 0x02020100 in ARM9 main to 0x0202034c goes to middle of function 'func_02020344' at 0x02020344, adding an external label symbol
+[WARN ] Local function call from 0x020418e0 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x0204e4ac in ARM9 main to 0x0204dcc0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0204f09c in ARM9 main to 0x0204e79c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0204f41c in ARM9 main to 0x0204f5d4 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0204f810 in ARM9 main to 0x020c1214 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02056ea8 in ARM9 main to 0x02057238 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02057854 in ARM9 main to 0x02056e5c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020596f8 in ARM9 main to 0x02059120 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0205b0ac in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x0205b0d0 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x0205c2b0 in ARM9 main to 0x0205c370 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0205ca7c in ARM9 main to 0x0205cdec leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020697b0 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x0206b214 in ARM9 main to 0x0206b2cc leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0206f9bc in ARM9 main to 0x020702c4 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0206f9e0 in ARM9 main to 0x02070618 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020724e0 in ARM9 main to 0x02071f94 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02073b38 in ARM9 main to 0x020741f8 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02077540 in ARM9 main to 0x020776d0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02078044 in ARM9 main to 0x02078228 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02079950 in ARM9 main to 0x02079fd4 goes to middle of function 'func_020799b0' at 0x020799b0, adding an external label symbol
+[WARN ] Local function call from 0x0207995c in ARM9 main to 0x0207994c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0207c3fc in ARM9 main to 0x0207c974 goes to middle of function 'func_0207c768' at 0x0207c768, adding an external label symbol
+[WARN ] Local function call from 0x0207c4d8 in ARM9 main to 0x0207c46c goes to middle of function 'func_0207c450' at 0x0207c450, adding an external label symbol
+[WARN ] Local function call from 0x0207c5a0 in ARM9 main to 0x0207c46c goes to middle of function 'func_0207c450' at 0x0207c450, adding an external label symbol
+[WARN ] Local function call from 0x0207c6e0 in ARM9 main to 0x0207c608 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x0207c73c in ARM9 main to 0x0207c4a8 goes to middle of function 'func_0207c450' at 0x0207c450, adding an external label symbol
+[WARN ] Local function call from 0x0207c764 in ARM9 main to 0x0207c608 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x0208fa70 in ARM9 main to 0x020920d8 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02092164 in ARM9 main to 0x02092328 goes to middle of function 'func_02092204' at 0x02092204, adding an external label symbol
+[WARN ] Local function call from 0x02092184 in ARM9 main to 0x02092328 goes to middle of function 'func_02092204' at 0x02092204, adding an external label symbol
+[WARN ] Local function call from 0x02092194 in ARM9 main to 0x02092328 goes to middle of function 'func_02092204' at 0x02092204, adding an external label symbol
+[WARN ] Local function call from 0x020921cc in ARM9 main to 0x02092328 goes to middle of function 'func_02092204' at 0x02092204, adding an external label symbol
+[WARN ] Local function call from 0x02093bd0 in ARM9 main to 0x02094268 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02094318 in ARM9 main to 0x0208c5f0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020a71a8 in ARM9 main to 0x020a8494 goes to middle of function 'func_020a72b0' at 0x020a72b0, adding an external label symbol
+[WARN ] Local function call from 0x020b4f78 in ARM9 main to 0x020b5398 goes to middle of function 'func_020b4fac' at 0x020b4fac, adding an external label symbol
+[WARN ] Local function call from 0x020b56fc in ARM9 main to 0x020b5aac goes to middle of function 'func_020b5720' at 0x020b5720, adding an external label symbol
+[WARN ] Local function call from 0x020b68b0 in ARM9 main to 0x020b72e4 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020bbb54 in ARM9 main to 0x020bc44c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020bd92c in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x020bd9f4 in ARM9 main to 0x0201ff20 goes to middle of function 'func_0201ff10' at 0x0201ff10, adding an external label symbol
+[WARN ] Local function call from 0x020be9ec in ARM9 main to 0x020bf134 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020c6214 in ARM9 main to 0x020c6488 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020c8c4c in ARM9 main to 0x020c936c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020d31b4 in ARM9 main to 0x020d8680 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020d31dc in ARM9 main to 0x02081a28 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x020daca4 in ARM9 main to 0x020dc518 goes to middle of function 'func_020db1bc' at 0x020db1bc, adding an external label symbol
+[WARN ] Local function call from 0x02171708 in overlay 0 to 0x021729d4 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02201d60 in overlay 7 to 0x02201e98 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02201d68 in overlay 7 to 0x02202ac0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02206cb8 in overlay 9 to 0x0220618c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02206ea4 in overlay 11 to 0x02202224 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02207144 in overlay 11 to 0x02205ca0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02207198 in overlay 11 to 0x02205cdc leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220a48c in overlay 12 to 0x022051bc leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02208670 in overlay 13 to 0x02205c48 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x022086f4 in overlay 13 to 0x02205c84 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x022018d4 in overlay 13 to 0x02203f18 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0221f460 in overlay 14 to 0x02217d4c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02201c5c in overlay 16 to 0x02201da8 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02203278 in overlay 18 to 0x02202dc0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220663c in overlay 19 to 0x02203550 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x022041b4 in overlay 21 to 0x022023a0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220435c in overlay 21 to 0x022023dc leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220248c in overlay 24 to 0x02202514 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x022173b4 in overlay 24 to 0x022173e8 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02201978 in overlay 26 to 0x02203884 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02201b38 in overlay 32 to 0x0220392c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x02202ed8 in overlay 32 to 0x022024f0 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220c058 in overlay 35 to 0x0220245c leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220c0e0 in overlay 35 to 0x02202498 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220a69c in overlay 38 to 0x02208d00 leads to no function, inserting an unknown function symbol
+[WARN ] Local function call from 0x0220a790 in overlay 38 to 0x02208d3c leads to no function, inserting an unknown function symbol
+[WARN ] No functions from 0x02023c00 in ARM9 main to 0x02183a20:
+[WARN ] No functions from 0x02070ec8 in ARM9 main to 0x022085f8:
+[WARN ] No functions from 0x02070ef4 in ARM9 main to 0x0220862c:
+[WARN ] No functions from 0x02070f2c in ARM9 main to 0x0220a234:
+[WARN ] No functions from 0x02070f5c in ARM9 main to 0x0220a28c:
+[WARN ] No functions from 0x02070f78 in ARM9 main to 0x0220a2ec:
+[WARN ] No functions from 0x02070fdc in ARM9 main to 0x0220a164:
+[WARN ] No functions from 0x02070ff4 in ARM9 main to 0x0220a16c:
+[WARN ] No functions from 0x0207100c in ARM9 main to 0x0220a3b8:
+[WARN ] No functions from 0x02071038 in ARM9 main to 0x0220d99c:
+[WARN ] No functions from 0x02071044 in ARM9 main to 0x0220d9cc:
+[WARN ] No functions from 0x0207105c in ARM9 main to 0x0220d9b4:
+[WARN ] No functions from 0x0207203c in ARM9 main to 0x02218358:
+[WARN ] No functions from 0x02072064 in ARM9 main to 0x02214ba8:
+[WARN ] No functions from 0x0207208c in ARM9 main to 0x02215af4:
+[WARN ] No functions from 0x020720b8 in ARM9 main to 0x022151e0:
+[WARN ] No functions from 0x020720e0 in ARM9 main to 0x02205924:
+[WARN ] No functions from 0x02072108 in ARM9 main to 0x02218100:
+[WARN ] No functions from 0x02072134 in ARM9 main to 0x02217d80:
+[WARN ] No functions from 0x0207215c in ARM9 main to 0x022168d0:
+[WARN ] No functions from 0x02072184 in ARM9 main to 0x02216bf8:
+[WARN ] No functions from 0x020721d4 in ARM9 main to 0x0221a39c:
+[WARN ] No functions from 0x020721fc in ARM9 main to 0x0221868c:
+[WARN ] No functions from 0x02072224 in ARM9 main to 0x022055fc:
+[WARN ] No functions from 0x0207224c in ARM9 main to 0x02205b60:
+[WARN ] No functions from 0x020dd514 in ARM9 main to 0x0220afb8:
+[WARN ] No functions from 0x020dd520 in ARM9 main to 0x0220afe8:
+[WARN ] No functions from 0x020dd554 in ARM9 main to 0x0220aee0:
+[WARN ] No functions from 0x020dd5b4 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd5c4 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd5d4 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd5e4 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd5f4 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd604 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd614 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd624 in ARM9 main to 0x0220af00:
+[WARN ] No functions from 0x020dd68c in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6a4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6b4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6c4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6d4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6e4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd6f4 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd704 in ARM9 main to 0x0220af20:
+[WARN ] No functions from 0x020dd750 in ARM9 main to 0x0220d604:
+[WARN ] No functions from 0x020dd780 in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd7ac in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd7c0 in ARM9 main to 0x0220d688:
+[WARN ] No functions from 0x020dd7ec in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd7fc in ARM9 main to 0x0220d688:
+[WARN ] No functions from 0x020dd83c in ARM9 main to 0x0220376c:
+[WARN ] No functions from 0x020dd880 in ARM9 main to 0x0220d604:
+[WARN ] No functions from 0x020dd8b0 in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd8dc in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd8f0 in ARM9 main to 0x0220d688:
+[WARN ] No functions from 0x020dd91c in ARM9 main to 0x0220d5b4:
+[WARN ] No functions from 0x020dd92c in ARM9 main to 0x0220d688:
+[WARN ] No functions from 0x020ddab4 in ARM9 main to 0x0221a88c:
+[WARN ] No functions from 0x020ddac4 in ARM9 main to 0x0221ade4:
+[WARN ] No functions from 0x020ddad0 in ARM9 main to 0x0221a88c:
+[WARN ] No functions from 0x020ddae0 in ARM9 main to 0x0221ae5c:
+[WARN ] No functions from 0x020ddea8 in ARM9 main to 0x02206d74:
+[WARN ] No functions from 0x020ddefc in ARM9 main to 0x02208308:
+[WARN ] No functions from 0x020ddf18 in ARM9 main to 0x02208340:
+[WARN ] No functions from 0x020ddf94 in ARM9 main to 0x02208420:
+[WARN ] No functions from 0x020ddfb4 in ARM9 main to 0x02208448:
+[WARN ] No functions from 0x020ddfd0 in ARM9 main to 0x022082ec:
+[WARN ] No functions from 0x020ddfec in ARM9 main to 0x02208460:
+[WARN ] No functions from 0x020de2b0 in ARM9 main to 0x02215c0c:
+[WARN ] No functions from 0x020de304 in ARM9 main to 0x0220813c:
+[WARN ] No functions from 0x020de740 in ARM9 main to 0x0220c894:
+[WARN ] No functions from 0x020de758 in ARM9 main to 0x0220c874:
+[WARN ] No functions from 0x020de824 in ARM9 main to 0x0220cacc:
+[WARN ] No functions from 0x020de83c in ARM9 main to 0x0220cab0:
+[WARN ] No functions from 0x020de84c in ARM9 main to 0x0221a88c:
+[WARN ] No functions from 0x020de858 in ARM9 main to 0x0221af04:
+[WARN ] No functions from 0x020de8b0 in ARM9 main to 0x0221b79c:
+[WARN ] No functions from 0x020de8c8 in ARM9 main to 0x0221b7c4:
+[WARN ] No functions from 0x020de8f8 in ARM9 main to 0x0221b7f4:
+[WARN ] No functions from 0x020de93c in ARM9 main to 0x0220b024:
+[WARN ] No functions from 0x020de9a8 in ARM9 main to 0x0220b0e0:
+[WARN ] No functions from 0x020de9c0 in ARM9 main to 0x0220b14c:
+[WARN ] No functions from 0x020de9ec in ARM9 main to 0x02207324:
+[WARN ] No functions from 0x020dea08 in ARM9 main to 0x02207340:
+[WARN ] No functions from 0x020dea58 in ARM9 main to 0x02207620:
+[WARN ] No functions from 0x020deacc in ARM9 main to 0x022171d8:
+[WARN ] No functions from 0x020deb28 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deb3c in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020deb48 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deb5c in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020deb68 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deb7c in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020deb88 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deb9c in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020deba8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020debbc in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020debc8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020debdc in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020debe8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020debfc in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020dec08 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dec1c in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020dec2c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dec3c in ARM9 main to 0x0221bc28:
+[WARN ] No functions from 0x020dec58 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dec68 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020dec88 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deca4 in ARM9 main to 0x0221bc70:
+[WARN ] No functions from 0x020decb0 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020decbc in ARM9 main to 0x0221bc80:
+[WARN ] No functions from 0x020decc8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020decd8 in ARM9 main to 0x0221bc8c:
+[WARN ] No functions from 0x020dece8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020ded04 in ARM9 main to 0x0221bca0:
+[WARN ] No functions from 0x020ded20 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020ded2c in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020ded30 in ARM9 main to 0x0221c618:
+[WARN ] No functions from 0x020ded3c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020ded48 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020ded4c in ARM9 main to 0x0221c6b0:
+[WARN ] No functions from 0x020ded5c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020ded68 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020ded6c in ARM9 main to 0x0221c788:
+[WARN ] No functions from 0x020ded94 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deda0 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020dedc0 in ARM9 main to 0x0221c6cc:
+[WARN ] No functions from 0x020dedc8 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020dedcc in ARM9 main to 0x0221c788:
+[WARN ] No functions from 0x020dedf4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dee00 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020dee20 in ARM9 main to 0x0221c6cc:
+[WARN ] No functions from 0x020dee28 in ARM9 main to 0x0221bd14:
+[WARN ] No functions from 0x020dee2c in ARM9 main to 0x0221c788:
+[WARN ] No functions from 0x020dee50 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dee6c in ARM9 main to 0x0221bd1c:
+[WARN ] No functions from 0x020dee7c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020dee98 in ARM9 main to 0x0221bd5c:
+[WARN ] No functions from 0x020deea8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deec8 in ARM9 main to 0x0221bd74:
+[WARN ] No functions from 0x020deed8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020deef4 in ARM9 main to 0x0221be60:
+[WARN ] No functions from 0x020def04 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020def20 in ARM9 main to 0x0221bf28:
+[WARN ] No functions from 0x020def30 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020def4c in ARM9 main to 0x0221bcd0:
+[WARN ] No functions from 0x020def58 in ARM9 main to 0x0221b9ac:
+[WARN ] No functions from 0x020def74 in ARM9 main to 0x02203490:
+[WARN ] No functions from 0x020def8c in ARM9 main to 0x02203314:
+[WARN ] No functions from 0x020defb8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020defd8 in ARM9 main to 0x0221bfc0:
+[WARN ] No functions from 0x020deff0 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df00c in ARM9 main to 0x0221bff0:
+[WARN ] No functions from 0x020df0e4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df104 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df110 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df124 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df14c in ARM9 main to 0x022076b0:
+[WARN ] No functions from 0x020df168 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df174 in ARM9 main to 0x0221c00c:
+[WARN ] No functions from 0x020df17c in ARM9 main to 0x0221c348:
+[WARN ] No functions from 0x020df188 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df194 in ARM9 main to 0x0221c00c:
+[WARN ] No functions from 0x020df198 in ARM9 main to 0x0221c3b8:
+[WARN ] No functions from 0x020df1a4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df1b8 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df1c4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df1d8 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df1e4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df1f8 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df204 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df218 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df228 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df248 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df254 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df268 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df274 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df288 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df294 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df2a8 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df2c0 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df2cc in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df2d4 in ARM9 main to 0x0221c84c:
+[WARN ] No functions from 0x020df2ec in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df2f8 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df300 in ARM9 main to 0x0221c874:
+[WARN ] No functions from 0x020df318 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df324 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df32c in ARM9 main to 0x0221c89c:
+[WARN ] No functions from 0x020df344 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df350 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df358 in ARM9 main to 0x0221c934:
+[WARN ] No functions from 0x020df378 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df384 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df38c in ARM9 main to 0x0221c94c:
+[WARN ] No functions from 0x020df3ac in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df3b8 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df3c0 in ARM9 main to 0x0221c97c:
+[WARN ] No functions from 0x020df3e0 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df3ec in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df3f4 in ARM9 main to 0x0221c9a8:
+[WARN ] No functions from 0x020df400 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df410 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df414 in ARM9 main to 0x0221ca00:
+[WARN ] No functions from 0x020df420 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df430 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df434 in ARM9 main to 0x0221ca1c:
+[WARN ] No functions from 0x020df440 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df450 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df454 in ARM9 main to 0x0221ca5c:
+[WARN ] No functions from 0x020df464 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df470 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df488 in ARM9 main to 0x0221cca4:
+[WARN ] No functions from 0x020df4a4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df4b0 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df4cc in ARM9 main to 0x0221ccd8:
+[WARN ] No functions from 0x020df52c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df538 in ARM9 main to 0x0221c014:
+[WARN ] No functions from 0x020df540 in ARM9 main to 0x0221cd18:
+[WARN ] No functions from 0x020df550 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df570 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df57c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df590 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df59c in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df5a8 in ARM9 main to 0x0221c01c:
+[WARN ] No functions from 0x020df5ac in ARM9 main to 0x0221ba14:
+[WARN ] No functions from 0x020df5b8 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df5c4 in ARM9 main to 0x0221c01c:
+[WARN ] No functions from 0x020df5c8 in ARM9 main to 0x0221ba4c:
+[WARN ] No functions from 0x020df5d4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df5e8 in ARM9 main to 0x0221bc14:
+[WARN ] No functions from 0x020df5f4 in ARM9 main to 0x0221bafc:
+[WARN ] No functions from 0x020df608 in ARM9 main to 0x0221bbf8:
+[WARN ] No functions from 0x020df758 in ARM9 main to 0x02208480:
+[WARN ] No functions from 0x020df7a8 in ARM9 main to 0x02202614:
+[WARN ] No functions from 0x020df7c0 in ARM9 main to 0x022025e0:
+[WARN ] No functions from 0x020df7d8 in ARM9 main to 0x02202648:
+[WARN ] No functions from 0x020df7f0 in ARM9 main to 0x0220267c:
+[WARN ] No functions from 0x020dfa30 in ARM9 main to 0x02202e6c:
+[WARN ] No functions from 0x020dfa44 in ARM9 main to 0x02202e7c:
+[WARN ] No functions from 0x020dfab0 in ARM9 main to 0x02202864:
+[WARN ] No functions from 0x020dfbfc in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020dfc90 in ARM9 main to 0x02202864:
+[WARN ] No functions from 0x020dfcd4 in ARM9 main to 0x02202864:
+[WARN ] No functions from 0x020dfd20 in ARM9 main to 0x02202864:
+[WARN ] No functions from 0x020dfe68 in ARM9 main to 0x022029d8:
+[WARN ] No functions from 0x020dfe80 in ARM9 main to 0x02202898:
+[WARN ] No functions from 0x020e0434 in ARM9 main to 0x022030e0:
+[WARN ] No functions from 0x020e0548 in ARM9 main to 0x02203184:
+[WARN ] No functions from 0x020e059c in ARM9 main to 0x02203238:
+[WARN ] No functions from 0x020e05b4 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e05c0 in ARM9 main to 0x02206dd0:
+[WARN ] No functions from 0x020e06d4 in ARM9 main to 0x022032dc:
+[WARN ] No functions from 0x020e06ec in ARM9 main to 0x022029e8:
+[WARN ] No functions from 0x020e0704 in ARM9 main to 0x022028c0:
+[WARN ] No functions from 0x020e0744 in ARM9 main to 0x022029f8:
+[WARN ] No functions from 0x020e075c in ARM9 main to 0x022028e8:
+[WARN ] No functions from 0x020e07b4 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e07f4 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e0800 in ARM9 main to 0x02206be4:
+[WARN ] No functions from 0x020e0818 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e0824 in ARM9 main to 0x02206c0c:
+[WARN ] No functions from 0x020e0844 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e0850 in ARM9 main to 0x02206c28:
+[WARN ] No functions from 0x020e0868 in ARM9 main to 0x02202910:
+[WARN ] No functions from 0x020e0874 in ARM9 main to 0x02206c50:
+[WARN ] No functions from 0x020e08a0 in ARM9 main to 0x022030a0:
+[WARN ] No functions from 0x020e08b8 in ARM9 main to 0x02202a18:
+[WARN ] No functions from 0x020e08d0 in ARM9 main to 0x02202938:
+[WARN ] No functions from 0x020e0910 in ARM9 main to 0x02202938:
+[WARN ] No functions from 0x020e091c in ARM9 main to 0x02207398:
+[WARN ] No functions from 0x020e093c in ARM9 main to 0x02202e68:
+[WARN ] No functions from 0x020e0954 in ARM9 main to 0x02202a28:
+[WARN ] No functions from 0x020e096c in ARM9 main to 0x02202960:
+[WARN ] No functions from 0x020e09ac in ARM9 main to 0x02202a38:
+[WARN ] No functions from 0x020e0a10 in ARM9 main to 0x02208bcc:
+[WARN ] No functions from 0x020e0a30 in ARM9 main to 0x02202eb0:
+[WARN ] No functions from 0x020e0a3c in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020e0a4c in ARM9 main to 0x02209fc8:
+[WARN ] No functions from 0x020e0a64 in ARM9 main to 0x02202a48:
+[WARN ] No functions from 0x020e0a7c in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020e0ac4 in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020e0af8 in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020e0b04 in ARM9 main to 0x0220a218:
+[WARN ] No functions from 0x020e0b24 in ARM9 main to 0x022029b0:
+[WARN ] No functions from 0x020e0b30 in ARM9 main to 0x0220a17c:
+[WARN ] No functions from 0x020e0b68 in ARM9 main to 0x02202c2c:
+[WARN ] No functions from 0x020ed1a0 in ARM9 main to 0x021553b8:
+[WARN ] No functions from 0x020ed1b4 in ARM9 main to 0x0215548c:
+[WARN ] No functions from 0x020ed22c in ARM9 main to 0x02154f88:
+[WARN ] No functions from 0x020ed240 in ARM9 main to 0x0215504c:
+[WARN ] No functions from 0x020ed2bc in ARM9 main to 0x02154b70:
+[WARN ] No functions from 0x020ed2d4 in ARM9 main to 0x02154c3c:
+[WARN ] No functions from 0x021afa90 in overlay 4 to 0x02179f68:
+[WARN ] No functions from 0x021afade in overlay 4 to 0x0217a490:
+[WARN ] No functions from 0x021afaf6 in overlay 4 to 0x0217a01c:
+[WARN ] No functions from 0x021b009e in overlay 4 to 0x02180308:
+[WARN ] No functions from 0x021b053c in overlay 4 to 0x021803b0:
+[WARN ] No functions from 0x021b0540 in overlay 4 to 0x02180358:
+[WARN ] No functions from 0x021b0558 in overlay 4 to 0x02180428:
+[WARN ] No functions from 0x021b056e in overlay 4 to 0x021803b0:
+[WARN ] No functions from 0x021b0bec in overlay 4 to 0x021803b0:
+[WARN ] No functions from 0x021b0bf0 in overlay 4 to 0x02180358:
+[WARN ] No functions from 0x021b0c08 in overlay 4 to 0x02180428:
+[WARN ] No functions from 0x021b0c1e in overlay 4 to 0x021803b0:
+[WARN ] No functions from 0x021b16ce in overlay 4 to 0x0217a01c:
+[WARN ] No functions from 0x021b16fe in overlay 4 to 0x0217a470:
+[WARN ] No functions from 0x021b20c4 in overlay 4 to 0x02179e90:
+[WARN ] No functions from 0x021b20f0 in overlay 4 to 0x02179ebc:
+[WARN ] No functions from 0x021b211a in overlay 4 to 0x0217a0ac:
+[WARN ] No functions from 0x021b2144 in overlay 4 to 0x02179f68:
+[WARN ] No functions from 0x021b21a6 in overlay 4 to 0x0217a0ac:
+[WARN ] No functions from 0x021b21c2 in overlay 4 to 0x02179f68:
+[WARN ] No functions from 0x021b22ac in overlay 4 to 0x02179f68:
+[WARN ] No functions from 0x021b2310 in overlay 4 to 0x0217a0ac:
+[WARN ] No functions from 0x021b2402 in overlay 4 to 0x0217a0ac:
+[WARN ] No functions from 0x021b508c in overlay 4 to 0x0215f79c:
+[WARN ] No functions from 0x021b8124 in overlay 4 to 0x0216b8d4:
+[WARN ] No functions from 0x021c0858 in overlay 4 to 0x02170178:
+[WARN ] No functions from 0x021c4a88 in overlay 4 to 0x02168934:
+[WARN ] No functions from 0x021c4be8 in overlay 4 to 0x02170974:
+[WARN ] No functions from 0x021c4bfc in overlay 4 to 0x02170974:
+[WARN ] No functions from 0x021c6744 in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c681c in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c6854 in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c6a8c in overlay 4 to 0x0215f95c:
+[WARN ] No functions from 0x021c70f0 in overlay 4 to 0x02170178:
+[WARN ] No functions from 0x021c7578 in overlay 4 to 0x021700a0:
+[WARN ] No functions from 0x021c831c in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c8488 in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c84c0 in overlay 4 to 0x0215f500:
+[WARN ] No functions from 0x021c9588 in overlay 4 to 0x0215d7b4:
+[WARN ] No functions from 0x021c95a4 in overlay 4 to 0x0215d9fc:
+[WARN ] No functions from 0x021c95ac in overlay 4 to 0x02159a54:
+[WARN ] No functions from 0x021c95e4 in overlay 4 to 0x0215dd2c:
+[WARN ] No functions from 0x021c9660 in overlay 4 to 0x0215adc4:
+[WARN ] No functions from 0x021c969c in overlay 4 to 0x0215ae48:
+[WARN ] No functions from 0x021c96b8 in overlay 4 to 0x0215b3ec:
+[WARN ] No functions from 0x021c96f4 in overlay 4 to 0x02159b48:
+[WARN ] No functions from 0x021c9778 in overlay 4 to 0x0215de60:
+[WARN ] No functions from 0x021c9790 in overlay 4 to 0x02159b48:
+[WARN ] No functions from 0x021c9818 in overlay 4 to 0x0215de60:
+[WARN ] No functions from 0x021c986c in overlay 4 to 0x02159b48:
+[WARN ] No functions from 0x021c98f4 in overlay 4 to 0x0215de60:
+[WARN ] No functions from 0x021c99f8 in overlay 4 to 0x0215de60:
+[WARN ] No functions from 0x021c9a5c in overlay 4 to 0x02159af8:
+[WARN ] No functions from 0x021c9ac0 in overlay 4 to 0x02159b48:
+[WARN ] No functions from 0x021c9b48 in overlay 4 to 0x0215de60:
+[WARN ] No functions from 0x021c9b90 in overlay 4 to 0x0215de24:
+[WARN ] No functions from 0x021c9bbc in overlay 4 to 0x0215de24:
+[WARN ] No functions from 0x021c9d68 in overlay 4 to 0x02159a7c:
+[WARN ] No functions from 0x021ca1f4 in overlay 4 to 0x0215fd68:
+[WARN ] No functions from 0x021ca2c0 in overlay 4 to 0x0216143c:
+[WARN ] No functions from 0x021ca348 in overlay 4 to 0x0215fefc:
+[WARN ] No functions from 0x021ca438 in overlay 4 to 0x021601b0:
+[WARN ] No functions from 0x021ca54c in overlay 4 to 0x021604c4:
+[WARN ] No functions from 0x021ca654 in overlay 4 to 0x021608c4:
+[WARN ] No functions from 0x021ca6e4 in overlay 4 to 0x02161414:
+[WARN ] No functions from 0x021ca714 in overlay 4 to 0x02161430:
+[WARN ] No functions from 0x021ca744 in overlay 4 to 0x02160664:
+[WARN ] No functions from 0x021ca7c0 in overlay 4 to 0x0215ff0c:
+[WARN ] No functions from 0x021ca830 in overlay 4 to 0x02161430:
+[WARN ] No functions from 0x021ca860 in overlay 4 to 0x02160664:
+[WARN ] No functions from 0x021ca8cc in overlay 4 to 0x021601b0:
+[WARN ] No functions from 0x021cac50 in overlay 4 to 0x021616c8:
+[WARN ] No functions from 0x021caf94 in overlay 4 to 0x0215f830:
+[WARN ] No functions from 0x021cb098 in overlay 4 to 0x02160b50:
+[WARN ] No functions from 0x021cb3e4 in overlay 4 to 0x0215de24:
+[WARN ] No functions from 0x021cb464 in overlay 4 to 0x0215fab4:
+[WARN ] No functions from 0x021cb694 in overlay 4 to 0x0215de24:
+[WARN ] No functions from 0x02208614 in overlay 12 to 0x021b3f80:
+[WARN ] No functions from 0x02201668 in overlay 41 to 0x021b3ef0:
+[WARN ] No functions from 0x02201678 in overlay 41 to 0x021b3f94:
+[WARN ] No functions from 0x02201684 in overlay 41 to 0x021b5090:
+[WARN ] No functions from 0x02201834 in overlay 42 to 0x021b3ef0:
+[WARN ] No functions from 0x02201844 in overlay 42 to 0x021b3f94:
+[WARN ] No functions from 0x0220185c in overlay 42 to 0x021b5090:
