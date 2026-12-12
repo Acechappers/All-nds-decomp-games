@@ -1,0 +1,9 @@
+func_ov011_02262360 kind:function(arm,size=0x4) addr:0x02262360
+func_ov011_02262364 kind:function(arm,size=0x8) addr:0x02262364
+func_ov011_0226236c kind:function(arm,size=0x28) addr:0x0226236c
+func_ov011_02262394 kind:function(arm,size=0x28) addr:0x02262394
+func_ov011_022623bc kind:function(arm,size=0x20) addr:0x022623bc
+func_ov011_022623dc kind:function(arm,size=0x28) addr:0x022623dc
+data_ov011_02262420 kind:data(any) addr:0x02262420
+data_ov011_0226242c kind:data(any) addr:0x0226242c
+data_ov011_02262448 kind:data(any) addr:0x02262448
