@@ -1,0 +1,6 @@
+from:0x021bb958 kind:load to:0x02120016 module:main
+from:0x021bb998 kind:load to:0x02140016 module:main
+from:0x021bba1c kind:load to:0x02130016 module:main
+from:0x021bba24 kind:load to:0x02140015 module:main
+from:0x021bba4c kind:load to:0x021b0016 module:overlays(2,6)
+from:0x021bba54 kind:load to:0x021c0015 module:overlay(179)

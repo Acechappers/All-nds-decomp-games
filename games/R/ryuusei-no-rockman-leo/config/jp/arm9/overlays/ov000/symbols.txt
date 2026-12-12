@@ -1,0 +1,6 @@
+func_ov000_021522e0 kind:function(thumb,size=0x124) addr:0x021522e0
+func_ov000_02152404 kind:function(thumb,size=0x3c) addr:0x02152404
+func_ov000_02152440 kind:function(thumb,size=0x50) addr:0x02152440
+func_ov000_02152490 kind:function(thumb,size=0x16) addr:0x02152490
+func_ov000_021524a8 kind:function(thumb,size=0x48) addr:0x021524a8
+data_ov000_02152500 kind:bss addr:0x02152500

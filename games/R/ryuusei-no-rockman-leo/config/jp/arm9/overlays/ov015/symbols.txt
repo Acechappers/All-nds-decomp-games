@@ -1,0 +1,14 @@
+func_ov015_021b3ce0 kind:function(thumb,size=0x18) addr:0x021b3ce0
+func_ov015_021b3cf8 kind:function(thumb,size=0x14) addr:0x021b3cf8
+func_ov015_021b3d0c kind:function(thumb,size=0x18) addr:0x021b3d0c
+func_ov015_021b3d24 kind:function(thumb,size=0xe) addr:0x021b3d24
+func_ov015_021b3d34 kind:function(thumb,size=0x2a) addr:0x021b3d34
+func_ov015_021b3d60 kind:function(thumb,size=0xac) addr:0x021b3d60
+func_ov015_021b3e0c kind:function(thumb,size=0x1a8) addr:0x021b3e0c
+func_ov015_021b3fb4 kind:function(thumb,size=0xdc) addr:0x021b3fb4
+func_ov015_021b4090 kind:function(thumb,size=0x2c) addr:0x021b4090
+func_ov015_021b40bc kind:function(thumb,size=0x54) addr:0x021b40bc
+func_ov015_021b4110 kind:function(thumb,size=0x354) addr:0x021b4110
+func_ov015_021b4464 kind:function(thumb,size=0x13c) addr:0x021b4464
+func_ov015_021b45a0 kind:function(thumb,size=0x52) addr:0x021b45a0
+data_ov015_021b4600 kind:data(any) addr:0x021b4600

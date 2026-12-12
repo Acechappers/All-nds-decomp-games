@@ -1,0 +1,4 @@
+from:0x021c14bc kind:load to:0x021c1440 module:overlay(490)
+from:0x021c14cc kind:load to:0x021bc704 module:overlays(179,181,186,187,188,189,190,191,192,196,197,199,200,201,202,203,204,208,210,216)
+from:0x021c14e4 kind:load to:0x021c1454 module:overlay(490)
+from:0x021c150c kind:load to:0x021c1468 module:overlay(490)

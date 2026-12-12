@@ -1,0 +1,35 @@
+func_ov622_021c4540 kind:function(thumb,size=0x23c) addr:0x021c4540
+func_ov622_021c477c kind:function(thumb,size=0xe) addr:0x021c477c
+func_ov622_021c478c kind:function(thumb,size=0x8) addr:0x021c478c
+func_ov622_021c4794 kind:function(thumb,size=0x18) addr:0x021c4794
+func_ov622_021c47ac kind:function(thumb,size=0x184) addr:0x021c47ac
+func_ov622_021c4930 kind:function(thumb,size=0x2e) addr:0x021c4930
+func_ov622_021c4960 kind:function(thumb,size=0x68) addr:0x021c4960
+func_ov622_021c49c8 kind:function(thumb,size=0x2) addr:0x021c49c8
+func_ov622_021c49cc kind:function(thumb,size=0x10) addr:0x021c49cc
+func_ov622_021c49dc kind:function(thumb,size=0x10) addr:0x021c49dc
+func_ov622_021c49ec kind:function(thumb,size=0x10) addr:0x021c49ec
+func_ov622_021c49fc kind:function(thumb,size=0x6) addr:0x021c49fc
+func_ov622_021c4a04 kind:function(thumb,size=0x2) addr:0x021c4a04
+func_ov622_021c4a08 kind:function(thumb,size=0x2) addr:0x021c4a08
+data_ov622_021c4a0c kind:data(any) addr:0x021c4a0c
+__sinit_ov622_021c4a1c kind:function(thumb,size=0x30) addr:0x021c4a1c
+.p__sinit_ov622_021c4a1c kind:data(word) addr:0x021c4a4c
+data_ov622_021c4a60 kind:data(any) addr:0x021c4a60
+data_ov622_021c4a74 kind:data(any) addr:0x021c4a74
+data_ov622_021c4a7c kind:data(any) addr:0x021c4a7c
+data_ov622_021c4a88 kind:data(any) addr:0x021c4a88
+data_ov622_021c4a94 kind:data(any) addr:0x021c4a94
+data_ov622_021c4ab4 kind:data(any) addr:0x021c4ab4
+data_ov622_021c4ae0 kind:data(any) addr:0x021c4ae0
+data_ov622_021c4b24 kind:data(any) addr:0x021c4b24 ambiguous
+data_ov622_021c4bf4 kind:data(any) addr:0x021c4bf4
+data_ov622_021c4c60 kind:data(any) addr:0x021c4c60
+data_ov622_021c4ce0 kind:data(any) addr:0x021c4ce0
+data_ov622_021c4d24 kind:data(any) addr:0x021c4d24 ambiguous
+data_ov622_021c4d74 kind:data(any) addr:0x021c4d74
+data_ov622_021c4d80 kind:data(any) addr:0x021c4d80
+data_ov622_021c4d8c kind:data(any) addr:0x021c4d8c ambiguous
+data_ov622_021c4d90 kind:data(any) addr:0x021c4d90
+data_ov622_021c4da0 kind:data(any) addr:0x021c4da0
+data_ov622_021c4db8 kind:data(any) addr:0x021c4db8 ambiguous

@@ -1,0 +1,38 @@
+func_ov629_021c4540 kind:function(thumb,size=0x26c) addr:0x021c4540
+func_ov629_021c47ac kind:function(thumb,size=0xe) addr:0x021c47ac
+func_ov629_021c47bc kind:function(thumb,size=0x10) addr:0x021c47bc
+func_ov629_021c47cc kind:function(thumb,size=0x8) addr:0x021c47cc
+func_ov629_021c47d4 kind:function(thumb,size=0x14) addr:0x021c47d4
+func_ov629_021c47e8 kind:function(thumb,size=0x12) addr:0x021c47e8
+func_ov629_021c47fc kind:function(thumb,size=0xe) addr:0x021c47fc
+func_ov629_021c480c kind:function(thumb,size=0x98) addr:0x021c480c
+func_ov629_021c48a4 kind:function(thumb,size=0x230) addr:0x021c48a4
+func_ov629_021c4ad4 kind:function(thumb,size=0x3c) addr:0x021c4ad4
+func_ov629_021c4b10 kind:function(thumb,size=0x2) addr:0x021c4b10
+func_ov629_021c4b14 kind:function(thumb,size=0x10) addr:0x021c4b14
+func_ov629_021c4b24 kind:function(thumb,size=0x10) addr:0x021c4b24
+func_ov629_021c4b34 kind:function(thumb,size=0x6) addr:0x021c4b34
+func_ov629_021c4b3c kind:function(thumb,size=0x2) addr:0x021c4b3c
+func_ov629_021c4b40 kind:function(thumb,size=0x2) addr:0x021c4b40
+data_ov629_021c4b44 kind:data(any) addr:0x021c4b44
+data_ov629_021c4b50 kind:data(any) addr:0x021c4b50
+data_ov629_021c4b5c kind:data(any) addr:0x021c4b5c
+data_ov629_021c4b60 kind:data(any) addr:0x021c4b60
+data_ov629_021c4b6c kind:data(any) addr:0x021c4b6c
+data_ov629_021c4cac kind:data(any) addr:0x021c4cac
+data_ov629_021c4d24 kind:data(any) addr:0x021c4d24 ambiguous
+data_ov629_021c4d8c kind:data(any) addr:0x021c4d8c ambiguous
+data_ov629_021c4db8 kind:data(any) addr:0x021c4db8 ambiguous
+data_ov629_021c4e00 kind:data(any) addr:0x021c4e00
+data_ov629_021c4e08 kind:data(any) addr:0x021c4e08
+data_ov629_021c4e10 kind:data(any) addr:0x021c4e10
+data_ov629_021c4e1c kind:data(any) addr:0x021c4e1c
+data_ov629_021c4e28 kind:data(any) addr:0x021c4e28
+data_ov629_021c4e4c kind:data(any) addr:0x021c4e4c ambiguous
+data_ov629_021c4e50 kind:data(any) addr:0x021c4e50
+data_ov629_021c4e78 kind:data(any) addr:0x021c4e78 ambiguous
+data_ov629_021c4e84 kind:data(any) addr:0x021c4e84
+data_ov629_021c4e90 kind:data(any) addr:0x021c4e90
+data_ov629_021c4ea0 kind:data(any) addr:0x021c4ea0
+data_ov629_021c4ea4 kind:data(any) addr:0x021c4ea4 ambiguous
+data_ov629_021c4eb0 kind:data(any) addr:0x021c4eb0
