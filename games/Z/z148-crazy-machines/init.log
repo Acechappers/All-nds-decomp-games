@@ -1,0 +1,18 @@
+[INFO ] Loading ROM from extract/usa/config.yaml
+[WARN ] Local function call from 0x02000f38 in ARM9 main to 0x02015c64 goes to middle of function 'func_02015c54' at 0x02015c54, adding an external label symbol
+[WARN ] Local function call from 0x02000fac in ARM9 main to 0x02015c64 goes to middle of function 'func_02015c54' at 0x02015c54, adding an external label symbol
+[WARN ] Local function call from 0x02001008 in ARM9 main to 0x02015c64 goes to middle of function 'func_02015c54' at 0x02015c54, adding an external label symbol
+[WARN ] Local function call from 0x020127ec in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x02014404 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x02015e44 in ARM9 main to 0x02016070 goes to middle of function 'func_02016068' at 0x02016068, adding an external label symbol
+[WARN ] Local function call from 0x020201c0 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x0202a590 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x0202a5fc in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x02041c84 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x0204b98c in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x02062478 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x0206bad8 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x02087c3c in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x020ad2cc in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x020ad304 in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
+[WARN ] Local function call from 0x020ae3bc in ARM9 main to 0x02015e20 goes to middle of function 'func_02015e14' at 0x02015e14, adding an external label symbol
