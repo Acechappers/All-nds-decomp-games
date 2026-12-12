@@ -1,0 +1,15 @@
+data_027e0000 kind:data(any) addr:0x027e0000
+data_027e0058 kind:data(any) addr:0x027e0058
+data_027e0078 kind:data(any) addr:0x027e0078
+data_027e0100 kind:bss addr:0x027e0100
+data_027e0108 kind:bss addr:0x027e0108
+data_027e01c0 kind:bss addr:0x027e01c0
+data_027e01c2 kind:bss addr:0x027e01c2
+data_027e01cc kind:bss addr:0x027e01cc
+data_027e027e kind:bss addr:0x027e027e
+data_027e027f kind:bss addr:0x027e027f
+data_027e040c kind:bss addr:0x027e040c
+data_027e055c kind:bss addr:0x027e055c
+data_027e0568 kind:bss addr:0x027e0568
+data_027e05a0 kind:bss addr:0x027e05a0
+data_027e05e8 kind:bss addr:0x027e05e8
