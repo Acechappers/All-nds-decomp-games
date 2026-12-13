@@ -148,9 +148,6 @@ src/data/ov109_profrec_020e9de0.c:
 
 
 
-src/data/ov109_profrec_020e9e7c.c:
-    complete
-    .data       start:0x020e9e7c end:0x020e9e90
 
 
 
@@ -877,3 +874,8 @@ src/auto/MoveUnitAllInShip.c:
 src/data/ov109_profpad_020e9eda.c:
     complete
     .data       start:0x020e9eda end:0x020e9edc
+
+src/auto/SetUpUnit256Data.c:
+    complete
+    .text       start:0x020e5484 end:0x020e568c
+    .data       start:0x020e9e7c end:0x020e9e90

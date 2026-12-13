@@ -995,3 +995,7 @@ src/auto/func_ov122_0205ef68.c:
 src/auto/func_ov122_0205b384.c:
     complete
     .text       start:0x0205b384 end:0x0205cd90
+
+src/auto/func_ov122_0205ee98.c:
+    complete
+    .text       start:0x0205ee98 end:0x0205ef68

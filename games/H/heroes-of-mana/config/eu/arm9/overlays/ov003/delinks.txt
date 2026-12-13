@@ -2625,9 +2625,6 @@ src/data/ov003_profrec_020a8090.c:
 
 
 
-src/data/ov003_profrec_020a8290.c:
-    complete
-    .data       start:0x020a8290 end:0x020a82a8
 
 
 
@@ -2980,9 +2977,6 @@ src/data/ov003_profrec_020a9f38.c:
 
 
 
-src/data/ov003_profrec_020aa284.c:
-    complete
-    .data       start:0x020aa284 end:0x020aa294
 
 
 
@@ -10869,3 +10863,13 @@ src/auto/CountingTimeInShip.c:
     complete
     .text       start:0x02091250 end:0x020916a4
     .data       start:0x020abb88 end:0x020abb9c
+
+src/auto/CallGodBeast.c:
+    complete
+    .text       start:0x020779e4 end:0x02077b7c
+    .data       start:0x020aa284 end:0x020aa294
+
+src/auto/objSetDistanceForOrder.c:
+    complete
+    .text       start:0x0205ada8 end:0x0205ae4c
+    .data       start:0x020a8290 end:0x020a82a8

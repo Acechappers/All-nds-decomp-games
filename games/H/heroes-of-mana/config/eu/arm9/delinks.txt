@@ -5103,3 +5103,7 @@ src/auto/__strtold.c:
     .exception  start:0x0202fd08 end:0x0202fd10
     .rodata     start:0x0203553c end:0x0203554c
     .exceptix   start:0x0202ffa4 end:0x0202ffb0
+
+src/auto/func_02021cbc.c:
+    complete
+    .text       start:0x02021cbc end:0x02021f9c

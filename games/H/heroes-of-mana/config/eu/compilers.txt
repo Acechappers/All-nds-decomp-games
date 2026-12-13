@@ -3994,3 +3994,21 @@ src/auto/func_ov004_020c9ccc.cpp 2.0/sp1p5
 src/auto/func_ov111_020e3ac8.c 2.0/sp1p5
 src/auto/CountingTimeInShip.c 2.0/sp1p5 -profile
 src/auto/func_ov123_020a80b8.c 1.2/base -O1 -thumb
+src/auto/AlarmIntrForMovie.c 2.0/sp1p5 -profile
+src/auto/FadeOutInMovie.c 2.0/sp1p5 -profile
+src/auto/VBlankIntrForMovie.c 2.0/sp1p5 -profile
+src/auto/VXmovie_Flip.c 2.0/sp1p5 -profile
+src/auto/VXmovie_GetSubBackBuffer.c 2.0/sp1p5 -profile
+src/auto/VXmovie_SoundCallbackFunction.c 2.0/sp1p5 -profile
+src/auto/VXmovie_StopSound.c 2.0/sp1p5 -profile
+src/auto/SetUpUnit256Data.c 2.0/sp1p5 -profile
+src/auto/func_ov122_0205ee98.c 2.0/sp1p5
+src/auto/func_ov123_0206bf38.c 1.2/sp2p3
+src/auto/func_ov123_020a5a9c.c 1.2/sp4
+src/auto/func_ov123_020b445c.c 1.2/sp3
+src/auto/func_ov123_020bbbf8.c 1.2/sp3
+src/auto/CallGodBeast.c 2.0/sp1p5 -profile
+src/auto/objSetDistanceForOrder.c 2.0/sp1p5 -profile
+src/auto/DummyCall.c 2.0/sp1p5 -profile
+src/auto/VX_Malloc.c 2.0/sp1p5 -profile
+src/auto/func_02021cbc.c 2.0/sp1
