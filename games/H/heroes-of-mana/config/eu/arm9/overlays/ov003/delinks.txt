@@ -3250,9 +3250,6 @@ src/data/ov003_profrec_020ab990.c:
 
 
 
-src/data/ov003_profrec_020abb88.c:
-    complete
-    .data       start:0x020abb88 end:0x020abb9c
 
 
 
@@ -10867,3 +10864,8 @@ src/data/ov003_profpad_020a99b1.c:
 src/data/ov003_profpad_020a817f.c:
     complete
     .data       start:0x020a817f end:0x020a8180
+
+src/auto/CountingTimeInShip.c:
+    complete
+    .text       start:0x02091250 end:0x020916a4
+    .data       start:0x020abb88 end:0x020abb9c

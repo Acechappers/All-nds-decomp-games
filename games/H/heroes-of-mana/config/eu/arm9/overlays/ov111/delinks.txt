@@ -863,3 +863,7 @@ src/auto/func_ov111_020e26c4.c:
 src/auto/func_ov111_020e4cfc.c:
     complete
     .text       start:0x020e4cfc end:0x020e527c
+
+src/auto/func_ov111_020e3ac8.c:
+    complete
+    .text       start:0x020e3ac8 end:0x020e4784
