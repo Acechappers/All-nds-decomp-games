@@ -184,17 +184,8 @@ src/data/ov110_profpad_020e3d42.c:
     complete
     .data       start:0x020e3d42 end:0x020e3d44
 
-src/data/ov110_data_020e3ca8.c:
-    complete
-    .data       start:0x020e3ca8 end:0x020e3cc0
 
-src/data/ov110_data_020e3cc8.c:
-    complete
-    .data       start:0x020e3cc8 end:0x020e3d2c
 
-src/data/ov110_data_020e3d44.c:
-    complete
-    .data       start:0x020e3d44 end:0x020e3dac
 
 src/auto/func_ov110_020e2288.c:
     complete
@@ -232,3 +223,47 @@ src/auto/func_ov110_020e2324.c:
 src/auto/func_ov110_020e1ef4.cpp:
     complete
     .text       start:0x020e1ef4 end:0x020e222c
+
+src/data/ov110_profrec_020e3ca8.c:
+    complete
+    .data       start:0x020e3ca8 end:0x020e3cb4
+
+src/data/ov110_profrec_020e3cb4.c:
+    complete
+    .data       start:0x020e3cb4 end:0x020e3cc0
+
+src/data/ov110_profrec_020e3cc8.c:
+    complete
+    .data       start:0x020e3cc8 end:0x020e3ce8
+
+src/data/ov110_profrec_020e3ce8.c:
+    complete
+    .data       start:0x020e3ce8 end:0x020e3d04
+
+src/data/ov110_profrec_020e3d04.c:
+    complete
+    .data       start:0x020e3d04 end:0x020e3d18
+
+src/data/ov110_profrec_020e3d18.c:
+    complete
+    .data       start:0x020e3d18 end:0x020e3d2c
+
+src/data/ov110_profrec_020e3d44.c:
+    complete
+    .data       start:0x020e3d44 end:0x020e3d60
+
+src/data/ov110_profrec_020e3d60.c:
+    complete
+    .data       start:0x020e3d60 end:0x020e3d70
+
+src/data/ov110_profrec_020e3d70.c:
+    complete
+    .data       start:0x020e3d70 end:0x020e3d84
+
+src/data/ov110_profrec_020e3d84.c:
+    complete
+    .data       start:0x020e3d84 end:0x020e3d94
+
+src/data/ov110_profrec_020e3d94.c:
+    complete
+    .data       start:0x020e3d94 end:0x020e3dac
