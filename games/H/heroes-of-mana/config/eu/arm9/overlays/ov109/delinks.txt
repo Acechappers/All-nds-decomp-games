@@ -878,4 +878,8 @@ src/data/ov109_profpad_020e9eda.c:
 src/auto/SetUpUnit256Data.c:
     complete
     .text       start:0x020e5484 end:0x020e568c
-    .data       start:0x020e9e7c end:0x020e9e90
+    .data       start:0x020e9e7c end:0x020e9e8d
+
+src/data/ov109_profpad_020e9e8d.c:
+    complete
+    .data       start:0x020e9e8d end:0x020e9e90

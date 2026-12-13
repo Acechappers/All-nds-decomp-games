@@ -10862,14 +10862,26 @@ src/data/ov003_profpad_020a817f.c:
 src/auto/CountingTimeInShip.c:
     complete
     .text       start:0x02091250 end:0x020916a4
-    .data       start:0x020abb88 end:0x020abb9c
+    .data       start:0x020abb88 end:0x020abb9b
 
 src/auto/CallGodBeast.c:
     complete
     .text       start:0x020779e4 end:0x02077b7c
-    .data       start:0x020aa284 end:0x020aa294
+    .data       start:0x020aa284 end:0x020aa291
 
 src/auto/objSetDistanceForOrder.c:
     complete
     .text       start:0x0205ada8 end:0x0205ae4c
-    .data       start:0x020a8290 end:0x020a82a8
+    .data       start:0x020a8290 end:0x020a82a7
+
+src/data/ov003_profpad_020abb9b.c:
+    complete
+    .data       start:0x020abb9b end:0x020abb9c
+
+src/data/ov003_profpad_020aa291.c:
+    complete
+    .data       start:0x020aa291 end:0x020aa294
+
+src/data/ov003_profpad_020a82a7.c:
+    complete
+    .data       start:0x020a82a7 end:0x020a82a8

@@ -244,44 +244,80 @@ src/data/ov110_profrec_020e3d94.c:
 src/auto/AlarmIntrForMovie.c:
     complete
     .text       start:0x020e2e90 end:0x020e2ed4
-    .data       start:0x020e3d70 end:0x020e3d84
+    .data       start:0x020e3d70 end:0x020e3d82
 
 src/auto/FadeOutInMovie.c:
     complete
     .text       start:0x020e2ed4 end:0x020e2fb0
-    .data       start:0x020e3d84 end:0x020e3d94
+    .data       start:0x020e3d84 end:0x020e3d93
 
 src/auto/VBlankIntrForMovie.c:
     complete
     .text       start:0x020e2c14 end:0x020e2c60
-    .data       start:0x020e3d18 end:0x020e3d2c
+    .data       start:0x020e3d18 end:0x020e3d2b
 
 src/auto/VXmovie_Flip.c:
     complete
     .text       start:0x020e2d28 end:0x020e2e90
-    .data       start:0x020e3d60 end:0x020e3d70
+    .data       start:0x020e3d60 end:0x020e3d6d
 
 src/auto/VXmovie_GetSubBackBuffer.c:
     complete
     .text       start:0x020e2cc4 end:0x020e2d28
-    .data       start:0x020e3d44 end:0x020e3d60
+    .data       start:0x020e3d44 end:0x020e3d5d
 
 src/auto/VXmovie_SoundCallbackFunction.c:
     complete
     .text       start:0x020e287c end:0x020e28cc
-    .data       start:0x020e3cc8 end:0x020e3ce8
+    .data       start:0x020e3cc8 end:0x020e3ce6
 
 src/auto/VXmovie_StopSound.c:
     complete
     .text       start:0x020e2bcc end:0x020e2c14
-    .data       start:0x020e3d04 end:0x020e3d18
+    .data       start:0x020e3d04 end:0x020e3d16
 
 src/auto/DummyCall.c:
     complete
     .text       start:0x020e27ec end:0x020e2818
-    .data       start:0x020e3ca8 end:0x020e3cb4
+    .data       start:0x020e3ca8 end:0x020e3cb2
 
 src/auto/VX_Malloc.c:
     complete
     .text       start:0x020e2818 end:0x020e2848
-    .data       start:0x020e3cb4 end:0x020e3cc0
+    .data       start:0x020e3cb4 end:0x020e3cbe
+
+src/data/ov110_profpad_020e3d82.c:
+    complete
+    .data       start:0x020e3d82 end:0x020e3d84
+
+src/data/ov110_profpad_020e3d93.c:
+    complete
+    .data       start:0x020e3d93 end:0x020e3d94
+
+src/data/ov110_profpad_020e3d2b.c:
+    complete
+    .data       start:0x020e3d2b end:0x020e3d2c
+
+src/data/ov110_profpad_020e3d6d.c:
+    complete
+    .data       start:0x020e3d6d end:0x020e3d70
+
+src/data/ov110_profpad_020e3d5d.c:
+    complete
+    .data       start:0x020e3d5d end:0x020e3d60
+
+src/data/ov110_profpad_020e3ce6.c:
+    complete
+    .data       start:0x020e3ce6 end:0x020e3ce8
+
+src/data/ov110_profpad_020e3d16.c:
+    complete
+    .data       start:0x020e3d16 end:0x020e3d18
+
+src/data/ov110_profpad_020e3cb2.c:
+    complete
+    .data       start:0x020e3cb2 end:0x020e3cb4
+
+src/data/ov110_profpad_020e3cbe.c:
+    complete
+    .data       start:0x020e3cbe end:0x020e3cc0
