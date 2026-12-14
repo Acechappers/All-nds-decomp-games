@@ -5397,3 +5397,583 @@ src/auto/func_ov000_02189c08.c:
 src/auto/func_ov000_02189c10.c:
     complete
     .text       start:0x02189c10 end:0x02189c18
+
+src/auto/func_ov000_021617cc.cpp:
+    complete
+    .text       start:0x021617cc end:0x021617dc
+
+src/auto/func_ov000_02162e04.cpp:
+    complete
+    .text       start:0x02162e04 end:0x02162e14
+
+src/auto/func_ov000_02162e14.cpp:
+    complete
+    .text       start:0x02162e14 end:0x02162e24
+
+src/auto/func_ov000_02162e24.cpp:
+    complete
+    .text       start:0x02162e24 end:0x02162e34
+
+src/auto/func_ov000_02162e34.cpp:
+    complete
+    .text       start:0x02162e34 end:0x02162e44
+
+src/auto/func_ov000_02162e44.cpp:
+    complete
+    .text       start:0x02162e44 end:0x02162e54
+
+src/auto/func_ov000_02162e74.cpp:
+    complete
+    .text       start:0x02162e74 end:0x02162e84
+
+src/auto/func_ov000_02162e84.cpp:
+    complete
+    .text       start:0x02162e84 end:0x02162e94
+
+src/auto/func_ov000_02162e94.cpp:
+    complete
+    .text       start:0x02162e94 end:0x02162ea4
+
+src/auto/func_ov000_02162ea4.cpp:
+    complete
+    .text       start:0x02162ea4 end:0x02162eb4
+
+src/auto/func_ov000_02162eb4.cpp:
+    complete
+    .text       start:0x02162eb4 end:0x02162ec4
+
+src/auto/func_ov000_02162ec4.cpp:
+    complete
+    .text       start:0x02162ec4 end:0x02162ed4
+
+src/auto/func_ov000_02163f98.cpp:
+    complete
+    .text       start:0x02163f98 end:0x02163fa8
+
+src/auto/func_ov000_02163fa8.cpp:
+    complete
+    .text       start:0x02163fa8 end:0x02163fb8
+
+src/auto/func_ov000_02163fb8.cpp:
+    complete
+    .text       start:0x02163fb8 end:0x02163fc8
+
+src/auto/func_ov000_02163fc8.cpp:
+    complete
+    .text       start:0x02163fc8 end:0x02163fd8
+
+src/auto/func_ov000_02163fd8.cpp:
+    complete
+    .text       start:0x02163fd8 end:0x02163fe8
+
+src/auto/func_ov000_02163fe8.cpp:
+    complete
+    .text       start:0x02163fe8 end:0x02163ff8
+
+src/auto/func_ov000_02169240.cpp:
+    complete
+    .text       start:0x02169240 end:0x02169250
+
+src/auto/func_ov000_02169250.cpp:
+    complete
+    .text       start:0x02169250 end:0x02169260
+
+src/auto/func_ov000_02169260.cpp:
+    complete
+    .text       start:0x02169260 end:0x02169270
+
+src/auto/func_ov000_02169270.cpp:
+    complete
+    .text       start:0x02169270 end:0x02169280
+
+src/auto/func_ov000_02169280.cpp:
+    complete
+    .text       start:0x02169280 end:0x02169290
+
+src/auto/func_ov000_02169290.cpp:
+    complete
+    .text       start:0x02169290 end:0x021692a0
+
+src/auto/func_ov000_021692a0.cpp:
+    complete
+    .text       start:0x021692a0 end:0x021692b0
+
+src/auto/func_ov000_0216a56c.cpp:
+    complete
+    .text       start:0x0216a56c end:0x0216a57c
+
+src/auto/func_ov000_0216a57c.cpp:
+    complete
+    .text       start:0x0216a57c end:0x0216a58c
+
+src/auto/func_ov000_0216a58c.cpp:
+    complete
+    .text       start:0x0216a58c end:0x0216a59c
+
+src/auto/func_ov000_0216a59c.cpp:
+    complete
+    .text       start:0x0216a59c end:0x0216a5ac
+
+src/auto/func_ov000_0216bb30.cpp:
+    complete
+    .text       start:0x0216bb30 end:0x0216bb40
+
+src/auto/func_ov000_0216c32c.cpp:
+    complete
+    .text       start:0x0216c32c end:0x0216c33c
+
+src/auto/func_ov000_0216c33c.cpp:
+    complete
+    .text       start:0x0216c33c end:0x0216c34c
+
+src/auto/func_ov000_0216c34c.cpp:
+    complete
+    .text       start:0x0216c34c end:0x0216c35c
+
+src/auto/func_ov000_0216c35c.cpp:
+    complete
+    .text       start:0x0216c35c end:0x0216c36c
+
+src/auto/func_ov000_0216d870.cpp:
+    complete
+    .text       start:0x0216d870 end:0x0216d880
+
+src/auto/func_ov000_0216d880.cpp:
+    complete
+    .text       start:0x0216d880 end:0x0216d890
+
+src/auto/func_ov000_0216d890.cpp:
+    complete
+    .text       start:0x0216d890 end:0x0216d8a0
+
+src/auto/func_ov000_0216d8c0.cpp:
+    complete
+    .text       start:0x0216d8c0 end:0x0216d8d0
+
+src/auto/func_ov000_0216e31c.cpp:
+    complete
+    .text       start:0x0216e31c end:0x0216e32c
+
+src/auto/func_ov000_0216e32c.cpp:
+    complete
+    .text       start:0x0216e32c end:0x0216e33c
+
+src/auto/func_ov000_0216ebf8.cpp:
+    complete
+    .text       start:0x0216ebf8 end:0x0216ec08
+
+src/auto/func_ov000_0216ec08.cpp:
+    complete
+    .text       start:0x0216ec08 end:0x0216ec18
+
+src/auto/func_ov000_02170ee0.cpp:
+    complete
+    .text       start:0x02170ee0 end:0x02170ef0
+
+src/auto/func_ov000_02170ef0.cpp:
+    complete
+    .text       start:0x02170ef0 end:0x02170f00
+
+src/auto/func_ov000_02170f00.cpp:
+    complete
+    .text       start:0x02170f00 end:0x02170f10
+
+src/auto/func_ov000_02170f10.cpp:
+    complete
+    .text       start:0x02170f10 end:0x02170f20
+
+src/auto/func_ov000_02171510.cpp:
+    complete
+    .text       start:0x02171510 end:0x02171520
+
+src/auto/func_ov000_02171520.cpp:
+    complete
+    .text       start:0x02171520 end:0x02171530
+
+src/auto/func_ov000_02171c64.cpp:
+    complete
+    .text       start:0x02171c64 end:0x02171c74
+
+src/auto/func_ov000_0217247c.cpp:
+    complete
+    .text       start:0x0217247c end:0x0217248c
+
+src/auto/func_ov000_0217248c.cpp:
+    complete
+    .text       start:0x0217248c end:0x0217249c
+
+src/auto/func_ov000_0217249c.cpp:
+    complete
+    .text       start:0x0217249c end:0x021724ac
+
+src/auto/func_ov000_021724ac.cpp:
+    complete
+    .text       start:0x021724ac end:0x021724bc
+
+src/auto/func_ov000_021724bc.cpp:
+    complete
+    .text       start:0x021724bc end:0x021724cc
+
+src/auto/func_ov000_02174968.cpp:
+    complete
+    .text       start:0x02174968 end:0x02174978
+
+src/auto/func_ov000_02174978.cpp:
+    complete
+    .text       start:0x02174978 end:0x02174988
+
+src/auto/func_ov000_0217517c.cpp:
+    complete
+    .text       start:0x0217517c end:0x0217518c
+
+src/auto/func_ov000_021757e0.cpp:
+    complete
+    .text       start:0x021757e0 end:0x021757f0
+
+src/auto/func_ov000_02176928.cpp:
+    complete
+    .text       start:0x02176928 end:0x02176938
+
+src/auto/func_ov000_02176938.cpp:
+    complete
+    .text       start:0x02176938 end:0x02176948
+
+src/auto/func_ov000_02177208.cpp:
+    complete
+    .text       start:0x02177208 end:0x02177218
+
+src/auto/func_ov000_021778f4.cpp:
+    complete
+    .text       start:0x021778f4 end:0x02177904
+
+src/auto/func_ov000_02178dc0.cpp:
+    complete
+    .text       start:0x02178dc0 end:0x02178dd0
+
+src/auto/func_ov000_02178dd0.cpp:
+    complete
+    .text       start:0x02178dd0 end:0x02178de0
+
+src/auto/func_ov000_02178de0.cpp:
+    complete
+    .text       start:0x02178de0 end:0x02178df0
+
+src/auto/func_ov000_02178df0.cpp:
+    complete
+    .text       start:0x02178df0 end:0x02178e00
+
+src/auto/func_ov000_02178e00.cpp:
+    complete
+    .text       start:0x02178e00 end:0x02178e10
+
+src/auto/func_ov000_02178e10.cpp:
+    complete
+    .text       start:0x02178e10 end:0x02178e20
+
+src/auto/func_ov000_02178e20.cpp:
+    complete
+    .text       start:0x02178e20 end:0x02178e30
+
+src/auto/func_ov000_02178e30.cpp:
+    complete
+    .text       start:0x02178e30 end:0x02178e40
+
+src/auto/func_ov000_02178e40.cpp:
+    complete
+    .text       start:0x02178e40 end:0x02178e50
+
+src/auto/func_ov000_0217a9cc.cpp:
+    complete
+    .text       start:0x0217a9cc end:0x0217a9dc
+
+src/auto/func_ov000_0217a9dc.cpp:
+    complete
+    .text       start:0x0217a9dc end:0x0217a9ec
+
+src/auto/func_ov000_0217d338.cpp:
+    complete
+    .text       start:0x0217d338 end:0x0217d348
+
+src/auto/func_ov000_0217d348.cpp:
+    complete
+    .text       start:0x0217d348 end:0x0217d358
+
+src/auto/func_ov000_0217d358.cpp:
+    complete
+    .text       start:0x0217d358 end:0x0217d368
+
+src/auto/func_ov000_0217d368.cpp:
+    complete
+    .text       start:0x0217d368 end:0x0217d378
+
+src/auto/func_ov000_0217d378.cpp:
+    complete
+    .text       start:0x0217d378 end:0x0217d388
+
+src/auto/func_ov000_0217d388.cpp:
+    complete
+    .text       start:0x0217d388 end:0x0217d398
+
+src/auto/func_ov000_0217d3b8.cpp:
+    complete
+    .text       start:0x0217d3b8 end:0x0217d3c8
+
+src/auto/func_ov000_0217d3c8.cpp:
+    complete
+    .text       start:0x0217d3c8 end:0x0217d3d8
+
+src/auto/func_ov000_0217d3d8.cpp:
+    complete
+    .text       start:0x0217d3d8 end:0x0217d3e8
+
+src/auto/func_ov000_0217d3e8.cpp:
+    complete
+    .text       start:0x0217d3e8 end:0x0217d3f8
+
+src/auto/func_ov000_0217d3f8.cpp:
+    complete
+    .text       start:0x0217d3f8 end:0x0217d408
+
+src/auto/func_ov000_0217e3a4.cpp:
+    complete
+    .text       start:0x0217e3a4 end:0x0217e3b4
+
+src/auto/func_ov000_0217e3b4.cpp:
+    complete
+    .text       start:0x0217e3b4 end:0x0217e3c4
+
+src/auto/func_ov000_0217e3c4.cpp:
+    complete
+    .text       start:0x0217e3c4 end:0x0217e3d4
+
+src/auto/func_ov000_0217e3d4.cpp:
+    complete
+    .text       start:0x0217e3d4 end:0x0217e3e4
+
+src/auto/func_ov000_0217ec8c.cpp:
+    complete
+    .text       start:0x0217ec8c end:0x0217ec9c
+
+src/auto/func_ov000_0217ec9c.cpp:
+    complete
+    .text       start:0x0217ec9c end:0x0217ecac
+
+src/auto/func_ov000_0217ecac.cpp:
+    complete
+    .text       start:0x0217ecac end:0x0217ecbc
+
+src/auto/func_ov000_0217ecbc.cpp:
+    complete
+    .text       start:0x0217ecbc end:0x0217eccc
+
+src/auto/func_ov000_0217ecdc.cpp:
+    complete
+    .text       start:0x0217ecdc end:0x0217ecec
+
+src/auto/func_ov000_0217f438.cpp:
+    complete
+    .text       start:0x0217f438 end:0x0217f448
+
+src/auto/func_ov000_0217f448.cpp:
+    complete
+    .text       start:0x0217f448 end:0x0217f458
+
+src/auto/func_ov000_0217f458.cpp:
+    complete
+    .text       start:0x0217f458 end:0x0217f468
+
+src/auto/func_ov000_0217f468.cpp:
+    complete
+    .text       start:0x0217f468 end:0x0217f478
+
+src/auto/func_ov000_0217fecc.cpp:
+    complete
+    .text       start:0x0217fecc end:0x0217fedc
+
+src/auto/func_ov000_0218103c.cpp:
+    complete
+    .text       start:0x0218103c end:0x0218104c
+
+src/auto/func_ov000_0218104c.cpp:
+    complete
+    .text       start:0x0218104c end:0x0218105c
+
+src/auto/func_ov000_0218105c.cpp:
+    complete
+    .text       start:0x0218105c end:0x0218106c
+
+src/auto/func_ov000_0218106c.cpp:
+    complete
+    .text       start:0x0218106c end:0x0218107c
+
+src/auto/func_ov000_0218107c.cpp:
+    complete
+    .text       start:0x0218107c end:0x0218108c
+
+src/auto/func_ov000_0218108c.cpp:
+    complete
+    .text       start:0x0218108c end:0x0218109c
+
+src/auto/func_ov000_021815f8.cpp:
+    complete
+    .text       start:0x021815f8 end:0x02181608
+
+src/auto/func_ov000_021827fc.cpp:
+    complete
+    .text       start:0x021827fc end:0x0218280c
+
+src/auto/func_ov000_02182d90.cpp:
+    complete
+    .text       start:0x02182d90 end:0x02182da0
+
+src/auto/func_ov000_02182ecc.cpp:
+    complete
+    .text       start:0x02182ecc end:0x02182edc
+
+src/auto/func_ov000_02183008.cpp:
+    complete
+    .text       start:0x02183008 end:0x02183018
+
+src/auto/func_ov000_021832ec.cpp:
+    complete
+    .text       start:0x021832ec end:0x021832fc
+
+src/auto/func_ov000_021832fc.cpp:
+    complete
+    .text       start:0x021832fc end:0x0218330c
+
+src/auto/func_ov000_02183460.cpp:
+    complete
+    .text       start:0x02183460 end:0x02183470
+
+src/auto/func_ov000_021835ac.cpp:
+    complete
+    .text       start:0x021835ac end:0x021835bc
+
+src/auto/func_ov000_02183774.cpp:
+    complete
+    .text       start:0x02183774 end:0x02183784
+
+src/auto/func_ov000_021838b0.cpp:
+    complete
+    .text       start:0x021838b0 end:0x021838c0
+
+src/auto/func_ov000_021839f0.cpp:
+    complete
+    .text       start:0x021839f0 end:0x02183a00
+
+src/auto/func_ov000_02183b30.cpp:
+    complete
+    .text       start:0x02183b30 end:0x02183b40
+
+src/auto/func_ov000_02183ee4.cpp:
+    complete
+    .text       start:0x02183ee4 end:0x02183ef4
+
+src/auto/func_ov000_02184684.cpp:
+    complete
+    .text       start:0x02184684 end:0x02184694
+
+src/auto/func_ov000_02184694.cpp:
+    complete
+    .text       start:0x02184694 end:0x021846a4
+
+src/auto/func_ov000_021860b4.cpp:
+    complete
+    .text       start:0x021860b4 end:0x021860c4
+
+src/auto/func_ov000_021860c4.cpp:
+    complete
+    .text       start:0x021860c4 end:0x021860d4
+
+src/auto/func_ov000_021860d4.cpp:
+    complete
+    .text       start:0x021860d4 end:0x021860e4
+
+src/auto/func_ov000_021860e4.cpp:
+    complete
+    .text       start:0x021860e4 end:0x021860f4
+
+src/auto/func_ov000_021860f4.cpp:
+    complete
+    .text       start:0x021860f4 end:0x02186104
+
+src/auto/func_ov000_02187414.cpp:
+    complete
+    .text       start:0x02187414 end:0x02187424
+
+src/auto/func_ov000_02187424.cpp:
+    complete
+    .text       start:0x02187424 end:0x02187434
+
+src/auto/func_ov000_02187434.cpp:
+    complete
+    .text       start:0x02187434 end:0x02187444
+
+src/auto/func_ov000_02187454.cpp:
+    complete
+    .text       start:0x02187454 end:0x02187464
+
+src/auto/func_ov000_02187464.cpp:
+    complete
+    .text       start:0x02187464 end:0x02187474
+
+src/auto/func_ov000_02187474.cpp:
+    complete
+    .text       start:0x02187474 end:0x02187484
+
+src/auto/func_ov000_02187484.cpp:
+    complete
+    .text       start:0x02187484 end:0x02187494
+
+src/auto/func_ov000_02187494.cpp:
+    complete
+    .text       start:0x02187494 end:0x021874a4
+
+src/auto/func_ov000_02187d6c.cpp:
+    complete
+    .text       start:0x02187d6c end:0x02187d7c
+
+src/auto/func_ov000_02187d7c.cpp:
+    complete
+    .text       start:0x02187d7c end:0x02187d8c
+
+src/auto/func_ov000_02188a00.cpp:
+    complete
+    .text       start:0x02188a00 end:0x02188a10
+
+src/auto/func_ov000_0218934c.cpp:
+    complete
+    .text       start:0x0218934c end:0x0218935c
+
+src/auto/func_ov000_0218935c.cpp:
+    complete
+    .text       start:0x0218935c end:0x0218936c
+
+src/auto/func_ov000_0218936c.cpp:
+    complete
+    .text       start:0x0218936c end:0x0218937c
+
+src/auto/func_ov000_0218937c.cpp:
+    complete
+    .text       start:0x0218937c end:0x0218938c
+
+src/auto/func_ov000_02189e38.cpp:
+    complete
+    .text       start:0x02189e38 end:0x02189e48
+
+src/auto/func_ov000_02189e48.cpp:
+    complete
+    .text       start:0x02189e48 end:0x02189e58
+
+src/auto/func_ov000_02189e58.cpp:
+    complete
+    .text       start:0x02189e58 end:0x02189e68
+
+src/auto/func_ov000_02189e68.cpp:
+    complete
+    .text       start:0x02189e68 end:0x02189e78
+
+src/auto/func_ov000_02189e78.cpp:
+    complete
+    .text       start:0x02189e78 end:0x02189e88
