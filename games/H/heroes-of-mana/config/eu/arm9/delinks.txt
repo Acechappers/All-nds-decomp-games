@@ -1650,7 +1650,6 @@ src/msl/w_pow.c:
     complete
     .text       start:0x0202a390 end:0x0202a39c
 
-
 src/msl/ansi_fp.c:
     complete
     .text       start:0x0202a458 end:0x0202a498
@@ -3199,7 +3198,6 @@ src/donor/func_0202fc28.c:
     complete
     .text       start:0x0202fc28 end:0x0202fc58
 
-
 src/auto/func_02008fb4.c:
     complete
     .text       start:0x02008fb4 end:0x02008ff0
@@ -3692,7 +3690,6 @@ src/donor/OSi_InsertAlarm.c:
     complete
     .text       start:0x0200f6ac end:0x0200f7d8
 
-
 src/donor/long2str.c:
     complete
     .text       start:0x02021a70 end:0x02021cbc
@@ -3877,9 +3874,9 @@ src/data/main_bss_0203860c.c:
     complete
     .bss        start:0x0203860c end:0x02038638
 
-src/data/main_bss_02038638.c:
+src/data/main_bss_0203863c.c:
     complete
-    .bss        start:0x02038638 end:0x02038660
+    .bss        start:0x0203863c end:0x02038660
 
 src/data/main_bss_02038660.c:
     complete
@@ -4929,7 +4926,6 @@ src/data/main_exception_0202fd44.c:
     complete
     .exception  start:0x0202fd44 end:0x0202fda0
 
-
 src/donor/OS_VSNPrintf.c:
     complete
     .text       start:0x0200cde4 end:0x0200d660
@@ -5119,3 +5115,16 @@ src/auto/MakeWaveData.c:
 src/auto/__ull2dec.c:
     complete
     .text       start:0x0202a498 end:0x0202a564
+
+src/auto/OS_GetInitArenaHi.c:
+    complete
+    .text       start:0x0200ea2c end:0x0200eb10
+
+src/auto/OS_InitThread.c:
+    complete
+    .text       start:0x0200d850 end:0x0200d998
+
+src/auto/OS_InitLock.c:
+    complete
+    .text       start:0x0200c914 end:0x0200c9e0
+    .bss        start:0x02038638 end:0x0203863c

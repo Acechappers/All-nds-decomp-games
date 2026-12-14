@@ -4020,3 +4020,6 @@ src/auto/MakeWaveData.c 1.2/sp3
 src/auto/PutSituationGageIcon.c 2.0/sp1p5 -profile
 src/auto/VXmovie_StartSoundStream.c 2.0/sp1p5 -profile
 src/auto/__ull2dec.c 2.0/sp1p5
+src/auto/OS_GetInitArenaHi.c 2.0/sp1p5
+src/auto/OS_InitThread.c 2.0/sp1p5
+src/auto/OS_InitLock.c 2.0/sp1p5

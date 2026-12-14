@@ -1641,7 +1641,7 @@ data_020385e0 kind:bss addr:0x020385e0
 data_02038608 kind:bss addr:0x02038608
 data_0203860c kind:bss addr:0x0203860c
 data_02038610 kind:bss addr:0x02038610
-data_02038638 kind:bss addr:0x02038638
+isInitialized$14 kind:bss addr:0x02038638 local
 OSi_SystemCallbackInSwitchThread kind:bss addr:0x0203863c
 data_02038648 kind:bss addr:0x02038648
 OSi_ThreadInfo kind:bss addr:0x02038660
