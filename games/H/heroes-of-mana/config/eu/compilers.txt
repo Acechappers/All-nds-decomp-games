@@ -4026,3 +4026,5 @@ src/auto/OS_InitLock.c 2.0/sp1p5
 src/auto/func_ov123_0207086c.c 1.2/sp2p3
 src/auto/null.cpp 2.0/sp1p5
 src/auto/i.c 2.0/sp1p5
+src/auto/func_ov123_020d4b78.cpp 2.0/sp1p5
+src/auto/func_ov004_020c20c8.cpp 2.0/sp1p5

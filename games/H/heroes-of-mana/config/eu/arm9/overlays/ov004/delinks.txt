@@ -5728,3 +5728,7 @@ src/auto/func_ov004_020cad84.c:
 src/auto/null.cpp:
     complete
     .text       start:0x020b9a20 end:0x020b9c64
+
+src/auto/func_ov004_020c20c8.cpp:
+    complete
+    .text       start:0x020c20c8 end:0x020c2378
