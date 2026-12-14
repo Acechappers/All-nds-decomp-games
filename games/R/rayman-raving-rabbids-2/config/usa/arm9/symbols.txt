@@ -632,7 +632,7 @@ func_02014ff4 kind:function(arm,size=0x10) addr:0x02014ff4
 func_02015004 kind:function(arm,size=0x10) addr:0x02015004
 func_02015014 kind:function(arm,size=0x10) addr:0x02015014
 func_02015024 kind:function(arm,size=0x10) addr:0x02015024
-func_02015034 kind:function(arm,size=0xbb654) addr:0x02015034
+func_02015034 kind:function(arm,size=0x89184) addr:0x02015034
 .L_02015100 kind:label(arm) addr:0x02015100
 .L_02015108 kind:label(arm) addr:0x02015108
 .L_020151fc kind:label(arm) addr:0x020151fc
