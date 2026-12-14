@@ -3,3 +3,87 @@
     .ctor       start:0x020c9000 end:0x020c9000 kind:rodata align:4
     .data       start:0x020c9020 end:0x020c9a60 kind:data align:32
     .bss        start:0x020c9a60 end:0x020c9a60 kind:bss align:32
+
+src/auto/func_ov009_020bf174.cpp:
+    complete
+    .text       start:0x020bf174 end:0x020bf184
+
+src/auto/func_ov009_020bf184.cpp:
+    complete
+    .text       start:0x020bf184 end:0x020bf194
+
+src/auto/func_ov009_020bf194.cpp:
+    complete
+    .text       start:0x020bf194 end:0x020bf1a4
+
+src/auto/func_ov009_020c473c.cpp:
+    complete
+    .text       start:0x020c473c end:0x020c474c
+
+src/auto/func_ov009_020c474c.cpp:
+    complete
+    .text       start:0x020c474c end:0x020c475c
+
+src/auto/func_ov009_020c797c.cpp:
+    complete
+    .text       start:0x020c797c end:0x020c798c
+
+src/auto/func_ov009_020c798c.cpp:
+    complete
+    .text       start:0x020c798c end:0x020c799c
+
+src/auto/func_ov009_020c799c.cpp:
+    complete
+    .text       start:0x020c799c end:0x020c79ac
+
+src/auto/func_ov009_020c79ac.cpp:
+    complete
+    .text       start:0x020c79ac end:0x020c79bc
+
+src/auto/func_ov009_020c79bc.cpp:
+    complete
+    .text       start:0x020c79bc end:0x020c79cc
+
+src/auto/func_ov009_020c79cc.cpp:
+    complete
+    .text       start:0x020c79cc end:0x020c79dc
+
+src/auto/func_ov009_020c79dc.cpp:
+    complete
+    .text       start:0x020c79dc end:0x020c79ec
+
+src/auto/func_ov009_020c79ec.cpp:
+    complete
+    .text       start:0x020c79ec end:0x020c79fc
+
+src/auto/func_ov009_020c79fc.cpp:
+    complete
+    .text       start:0x020c79fc end:0x020c7a0c
+
+src/auto/func_ov009_020c7a0c.cpp:
+    complete
+    .text       start:0x020c7a0c end:0x020c7a1c
+
+src/auto/func_ov009_020c7a1c.cpp:
+    complete
+    .text       start:0x020c7a1c end:0x020c7a2c
+
+src/auto/func_ov009_020c7a2c.cpp:
+    complete
+    .text       start:0x020c7a2c end:0x020c7a3c
+
+src/auto/func_ov009_020c7a3c.cpp:
+    complete
+    .text       start:0x020c7a3c end:0x020c7a4c
+
+src/auto/func_ov009_020c7a4c.cpp:
+    complete
+    .text       start:0x020c7a4c end:0x020c7a5c
+
+src/auto/func_ov009_020c7a5c.cpp:
+    complete
+    .text       start:0x020c7a5c end:0x020c7a6c
+
+src/auto/func_ov009_020c7a6c.cpp:
+    complete
+    .text       start:0x020c7a6c end:0x020c7a7c

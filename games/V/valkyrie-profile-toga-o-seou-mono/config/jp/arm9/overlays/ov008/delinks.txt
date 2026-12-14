@@ -4,3 +4,27 @@
     .ctor       start:0x020d2e54 end:0x020d2e6c kind:rodata align:4
     .data       start:0x020d2e80 end:0x020d3c40 kind:data align:32
     .bss        start:0x020d3c40 end:0x020d3c60 kind:bss align:32
+
+src/auto/func_ov008_020c5898.cpp:
+    complete
+    .text       start:0x020c5898 end:0x020c58a8
+
+src/auto/func_ov008_020c58a8.cpp:
+    complete
+    .text       start:0x020c58a8 end:0x020c58b8
+
+src/auto/func_ov008_020c58b8.cpp:
+    complete
+    .text       start:0x020c58b8 end:0x020c58c8
+
+src/auto/func_ov008_020c58c8.cpp:
+    complete
+    .text       start:0x020c58c8 end:0x020c58d8
+
+src/auto/func_ov008_020c6634.cpp:
+    complete
+    .text       start:0x020c6634 end:0x020c6644
+
+src/auto/func_ov008_020c6644.cpp:
+    complete
+    .text       start:0x020c6644 end:0x020c6654
