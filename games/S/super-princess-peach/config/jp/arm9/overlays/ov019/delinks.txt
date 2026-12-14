@@ -3,3 +3,11 @@
     .ctor       start:0x02206008 end:0x02206008 kind:rodata align:4
     .data       start:0x02206020 end:0x02206160 kind:data align:32
     .bss        start:0x02206160 end:0x02206160 kind:bss align:32
+
+src/auto/func_ov019_021edccc.cpp:
+    complete
+    .text       start:0x021edccc end:0x021edcdc
+
+src/auto/func_ov019_021edcdc.cpp:
+    complete
+    .text       start:0x021edcdc end:0x021edcec

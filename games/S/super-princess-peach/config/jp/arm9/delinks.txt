@@ -9,3 +9,119 @@
 src/nitro/init/module_params.c:
     complete
     .text       start:0x02000b00 end:0x02000b24
+
+src/auto/func_0200fd9c.cpp:
+    complete
+    .text       start:0x0200fd9c end:0x0200fdac
+
+src/auto/func_0200fdac.cpp:
+    complete
+    .text       start:0x0200fdac end:0x0200fdbc
+
+src/auto/func_02012038.cpp:
+    complete
+    .text       start:0x02012038 end:0x02012048
+
+src/auto/func_02012048.cpp:
+    complete
+    .text       start:0x02012048 end:0x02012058
+
+src/auto/func_02012058.cpp:
+    complete
+    .text       start:0x02012058 end:0x02012068
+
+src/auto/func_020146e8.cpp:
+    complete
+    .text       start:0x020146e8 end:0x020146f8
+
+src/auto/func_020146f8.cpp:
+    complete
+    .text       start:0x020146f8 end:0x02014708
+
+src/auto/func_02014708.cpp:
+    complete
+    .text       start:0x02014708 end:0x02014718
+
+src/auto/func_02014718.cpp:
+    complete
+    .text       start:0x02014718 end:0x02014728
+
+src/auto/func_02014728.cpp:
+    complete
+    .text       start:0x02014728 end:0x02014738
+
+src/auto/func_02014738.cpp:
+    complete
+    .text       start:0x02014738 end:0x02014748
+
+src/auto/func_0207296c.cpp:
+    complete
+    .text       start:0x0207296c end:0x0207297c
+
+src/auto/func_0207297c.cpp:
+    complete
+    .text       start:0x0207297c end:0x0207298c
+
+src/auto/func_0207ec70.cpp:
+    complete
+    .text       start:0x0207ec70 end:0x0207ec80
+
+src/auto/func_0207ec80.cpp:
+    complete
+    .text       start:0x0207ec80 end:0x0207ec90
+
+src/auto/func_0207ec90.cpp:
+    complete
+    .text       start:0x0207ec90 end:0x0207eca0
+
+src/auto/func_0207eca0.cpp:
+    complete
+    .text       start:0x0207eca0 end:0x0207ecb0
+
+src/auto/func_0207ecb0.cpp:
+    complete
+    .text       start:0x0207ecb0 end:0x0207ecc0
+
+src/auto/func_0207ecc0.cpp:
+    complete
+    .text       start:0x0207ecc0 end:0x0207ecd0
+
+src/auto/func_0207f7fc.cpp:
+    complete
+    .text       start:0x0207f7fc end:0x0207f80c
+
+src/auto/func_02081f64.cpp:
+    complete
+    .text       start:0x02081f64 end:0x02081f74
+
+src/auto/func_02081f74.cpp:
+    complete
+    .text       start:0x02081f74 end:0x02081f84
+
+src/auto/func_02083744.cpp:
+    complete
+    .text       start:0x02083744 end:0x02083754
+
+src/auto/func_02083754.cpp:
+    complete
+    .text       start:0x02083754 end:0x02083764
+
+src/auto/func_02083764.cpp:
+    complete
+    .text       start:0x02083764 end:0x02083774
+
+src/auto/func_020a7c54.cpp:
+    complete
+    .text       start:0x020a7c54 end:0x020a7c64
+
+src/auto/func_020a7c64.cpp:
+    complete
+    .text       start:0x020a7c64 end:0x020a7c74
+
+src/auto/func_020aa370.cpp:
+    complete
+    .text       start:0x020aa370 end:0x020aa380
+
+src/auto/func_020aa380.cpp:
+    complete
+    .text       start:0x020aa380 end:0x020aa390
