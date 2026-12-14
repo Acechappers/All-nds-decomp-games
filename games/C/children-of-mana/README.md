@@ -15,7 +15,7 @@ No game assets in this repository: see `extract/README.md`.
 | Reused from other decompilations, not merged into files yet | 141 | 141/141 | 1.39% |
 | Game code: `src/data/` | 966 | 0/0 | 0.00% |
 
-*Updated 2026-12-12 by `python ../../../tools/match.py progress` ([DS Decomp Studio](https://github.com/liolu/ds-decomp-studio)). A function counts only when it compiles to the exact same bytes and the ROM still rebuilds byte for byte.*
+*Updated 2026-12-14 by `python ../../../tools/match.py progress` ([DS Decomp Studio](https://github.com/liolu/ds-decomp-studio)). A function counts only when it compiles to the exact same bytes and the ROM still rebuilds byte for byte.*
 <!-- progress:end -->
 
 ```shell
