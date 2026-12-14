@@ -3150,9 +3150,6 @@ src/data/ov003_profrec_020ab208.c:
 
 
 
-src/data/ov003_profrec_020ab470.c:
-    complete
-    .data       start:0x020ab470 end:0x020ab484
 
 
 
@@ -10891,3 +10888,8 @@ src/auto/PutSituationGageIcon.c:
 src/data/ov003_profpad_020ab1c9.c:
     complete
     .data       start:0x020ab1c9 end:0x020ab1cc
+
+src/auto/Put_MissionGameOver.c:
+    complete
+    .text       start:0x02088800 end:0x02088ae8
+    .data       start:0x020ab470 end:0x020ab484

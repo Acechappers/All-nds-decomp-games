@@ -4043,3 +4043,7 @@ src/auto/func_ov123_020d0f74.cpp 2.0/sp1p5
 src/auto/func_ov123_020d1860.cpp 2.0/sp1p5
 src/auto/func_ov123_020d1870.cpp 2.0/sp1p5
 src/auto/func_ov123_020d1880.cpp 2.0/sp1p5
+src/auto/func_ov120_020eaa64.c 2.0/sp1p5
+src/auto/Put_MissionGameOver.c 2.0/sp1p5 -profile
+src/auto/func_ov123_0206b2e0.c 1.2/sp2p3
+src/auto/func_ov120_020ea1f0.c 2.0/sp1p5
