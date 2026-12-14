@@ -4012,3 +4012,11 @@ src/auto/objSetDistanceForOrder.c 2.0/sp1p5 -profile
 src/auto/DummyCall.c 2.0/sp1p5 -profile
 src/auto/VX_Malloc.c 2.0/sp1p5 -profile
 src/auto/func_02021cbc.c 2.0/sp1
+src/auto/CARDi_InitCommon.c 2.0/sp1p5
+src/auto/func_ov004_020cad84.c 1.2/sp4
+src/auto/func_ov123_020d13a8.cpp 2.0/sp1p5
+src/auto/func_ov123_020d17dc.cpp 2.0/sp1p5
+src/auto/MakeWaveData.c 1.2/sp3
+src/auto/PutSituationGageIcon.c 2.0/sp1p5 -profile
+src/auto/VXmovie_StartSoundStream.c 2.0/sp1p5 -profile
+src/auto/__ull2dec.c 2.0/sp1p5

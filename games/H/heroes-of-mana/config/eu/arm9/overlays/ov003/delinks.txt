@@ -3128,9 +3128,6 @@ src/data/ov003_profrec_020ab164.c:
 
 
 
-src/data/ov003_profrec_020ab1b4.c:
-    complete
-    .data       start:0x020ab1b4 end:0x020ab1cc
 
 
 
@@ -10885,3 +10882,8 @@ src/data/ov003_profpad_020aa291.c:
 src/data/ov003_profpad_020a82a7.c:
     complete
     .data       start:0x020a82a7 end:0x020a82a8
+
+src/auto/PutSituationGageIcon.c:
+    complete
+    .text       start:0x02086404 end:0x0208669c
+    .data       start:0x020ab1b4 end:0x020ab1cc

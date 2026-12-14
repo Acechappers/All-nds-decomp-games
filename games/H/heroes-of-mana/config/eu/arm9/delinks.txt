@@ -5107,3 +5107,15 @@ src/auto/__strtold.c:
 src/auto/func_02021cbc.c:
     complete
     .text       start:0x02021cbc end:0x02021f9c
+
+src/auto/CARDi_InitCommon.c:
+    complete
+    .text       start:0x02016f90 end:0x02017094
+
+src/auto/MakeWaveData.c:
+    complete
+    .text       start:0x0200676c end:0x02006ff8
+
+src/auto/__ull2dec.c:
+    complete
+    .text       start:0x0202a498 end:0x0202a564

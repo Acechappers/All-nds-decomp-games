@@ -153,3 +153,5 @@ data_ov003_020aaecc = 0x020aaecc;
 data_ov000_020504f0 = 0x020504f0;
 data_ov003_020aae9c = 0x020aae9c;
 _dfix = 0x0202c014;
+SDK_SYS_STACKSIZE = 0x00000000;
+data_ov003_020ab05b = 0x020ab05b;
