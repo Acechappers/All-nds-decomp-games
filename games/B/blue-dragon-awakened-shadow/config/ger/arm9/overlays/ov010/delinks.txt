@@ -99,3 +99,7 @@ src/data/ov010_data_021f93e4.c:
 src/auto/func_ov010_021f8864.c:
     complete
     .text       start:0x021f8864 end:0x021f8880
+
+src/auto/func_ov010_021f80b0.cpp:
+    complete
+    .text       start:0x021f80b0 end:0x021f80c0

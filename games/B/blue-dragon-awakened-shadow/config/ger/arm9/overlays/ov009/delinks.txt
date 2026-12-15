@@ -132,3 +132,15 @@ src/data/ov009_data_02206238.c:
 src/data/ov009_data_02206268.c:
     complete
     .data       start:0x02206268 end:0x02206298
+
+src/auto/func_ov009_021f8ac4.cpp:
+    complete
+    .text       start:0x021f8ac4 end:0x021f8ad4
+
+src/auto/func_ov009_021fcc7c.cpp:
+    complete
+    .text       start:0x021fcc7c end:0x021fcc8c
+
+src/auto/func_ov009_02205730.cpp:
+    complete
+    .text       start:0x02205730 end:0x02205740

@@ -176,3 +176,11 @@ src/data/ov007_data_021feccc.c:
 src/auto/func_ov007_021fe338.c:
     complete
     .text       start:0x021fe338 end:0x021fe344
+
+src/auto/func_ov007_021f840c.cpp:
+    complete
+    .text       start:0x021f840c end:0x021f841c
+
+src/auto/func_ov007_021fe344.cpp:
+    complete
+    .text       start:0x021fe344 end:0x021fe354
