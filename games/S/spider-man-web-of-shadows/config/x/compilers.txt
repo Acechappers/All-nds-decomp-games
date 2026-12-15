@@ -251,3 +251,28 @@ src/auto/func_01ffa8ac.c 2.0/sp1p5
 src/auto/func_01ffbf7c.c 2.0/sp1p5
 src/auto/func_020fc180.c 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
 src/auto/func_020fc418.c 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
+src/auto/func_02015728.cpp 2.0/sp1p5
+src/auto/func_02015738.cpp 2.0/sp1p5
+src/auto/func_02015748.cpp 2.0/sp1p5
+src/auto/func_02015768.cpp 2.0/sp1p5
+src/auto/func_020477b4.cpp 2.0/sp1p5
+src/auto/func_020477c4.cpp 2.0/sp1p5
+src/auto/func_020477d4.cpp 2.0/sp1p5
+src/auto/func_02047804.cpp 2.0/sp1p5
+src/auto/func_02047814.cpp 2.0/sp1p5
+src/auto/func_02047824.cpp 2.0/sp1p5
+src/auto/func_02047834.cpp 2.0/sp1p5
+src/auto/func_02047844.cpp 2.0/sp1p5
+src/auto/func_02047854.cpp 2.0/sp1p5
+src/auto/func_020478d4.cpp 2.0/sp1p5
+src/auto/func_020478e4.cpp 2.0/sp1p5
+src/auto/func_020489dc.cpp 2.0/sp1p5
+src/auto/func_020489fc.cpp 2.0/sp1p5
+src/auto/func_02048a0c.cpp 2.0/sp1p5
+src/auto/func_0204bf28.cpp 2.0/sp1p5
+src/auto/func_0204bf58.cpp 2.0/sp1p5
+src/auto/func_0204bf88.cpp 2.0/sp1p5
+src/auto/func_0204bf98.cpp 2.0/sp1p5
+src/auto/func_02077630.cpp 2.0/sp1p5
+src/auto/func_02077640.cpp 2.0/sp1p5
+src/auto/func_020d16c4.cpp 2.0/sp1p5
