@@ -5237,3 +5237,63 @@ src/auto/func_0200b160.c:
 src/auto/func_020b4ef8.c:
     complete
     .text       start:0x020b4ef8 end:0x020b4f08
+
+src/auto/func_0200254c.cpp:
+    complete
+    .text       start:0x0200254c end:0x0200255c
+
+src/auto/func_0200255c.cpp:
+    complete
+    .text       start:0x0200255c end:0x0200256c
+
+src/auto/func_0200256c.cpp:
+    complete
+    .text       start:0x0200256c end:0x0200257c
+
+src/auto/func_0200257c.cpp:
+    complete
+    .text       start:0x0200257c end:0x0200258c
+
+src/auto/func_0200258c.cpp:
+    complete
+    .text       start:0x0200258c end:0x0200259c
+
+src/auto/func_0200259c.cpp:
+    complete
+    .text       start:0x0200259c end:0x020025ac
+
+src/auto/func_0200d1cc.cpp:
+    complete
+    .text       start:0x0200d1cc end:0x0200d1dc
+
+src/auto/func_02045464.cpp:
+    complete
+    .text       start:0x02045464 end:0x02045474
+
+src/auto/func_02045474.cpp:
+    complete
+    .text       start:0x02045474 end:0x02045484
+
+src/auto/func_02045484.cpp:
+    complete
+    .text       start:0x02045484 end:0x02045494
+
+src/auto/func_02045494.cpp:
+    complete
+    .text       start:0x02045494 end:0x020454a4
+
+src/auto/func_020454a4.cpp:
+    complete
+    .text       start:0x020454a4 end:0x020454b4
+
+src/auto/func_020454b4.cpp:
+    complete
+    .text       start:0x020454b4 end:0x020454c4
+
+src/auto/func_020a86e0.cpp:
+    complete
+    .text       start:0x020a86e0 end:0x020a86f0
+
+src/auto/func_020a8700.cpp:
+    complete
+    .text       start:0x020a8700 end:0x020a8710
