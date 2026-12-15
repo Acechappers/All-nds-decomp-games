@@ -14084,3 +14084,63 @@ src/auto/func_ov123_020c2dac.c:
 src/auto/func_ov123_020c2f08.c:
     complete
     .text       start:0x020c2f08 end:0x020c2fa8
+
+src/auto/func_ov123_020cc240.cpp:
+    complete
+    .text       start:0x020cc240 end:0x020cc250
+
+src/auto/func_ov123_020cc250.cpp:
+    complete
+    .text       start:0x020cc250 end:0x020cc260
+
+src/auto/func_ov123_020cc260.cpp:
+    complete
+    .text       start:0x020cc260 end:0x020cc270
+
+src/auto/func_ov123_020cc3ac.cpp:
+    complete
+    .text       start:0x020cc3ac end:0x020cc3bc
+
+src/auto/func_ov123_020cc3bc.cpp:
+    complete
+    .text       start:0x020cc3bc end:0x020cc3cc
+
+src/auto/func_ov123_020cc3cc.cpp:
+    complete
+    .text       start:0x020cc3cc end:0x020cc3dc
+
+src/auto/func_ov123_020cc5fc.cpp:
+    complete
+    .text       start:0x020cc5fc end:0x020cc60c
+
+src/auto/func_ov123_020cc60c.cpp:
+    complete
+    .text       start:0x020cc60c end:0x020cc61c
+
+src/auto/func_ov123_020cc61c.cpp:
+    complete
+    .text       start:0x020cc61c end:0x020cc62c
+
+src/auto/func_ov123_020cc920.cpp:
+    complete
+    .text       start:0x020cc920 end:0x020cc930
+
+src/auto/func_ov123_020cc930.cpp:
+    complete
+    .text       start:0x020cc930 end:0x020cc940
+
+src/auto/func_ov123_020cc940.cpp:
+    complete
+    .text       start:0x020cc940 end:0x020cc950
+
+src/auto/func_ov123_020cd218.cpp:
+    complete
+    .text       start:0x020cd218 end:0x020cd228
+
+src/auto/func_ov123_020cd228.cpp:
+    complete
+    .text       start:0x020cd228 end:0x020cd238
+
+src/auto/func_ov123_020cd238.cpp:
+    complete
+    .text       start:0x020cd238 end:0x020cd248
