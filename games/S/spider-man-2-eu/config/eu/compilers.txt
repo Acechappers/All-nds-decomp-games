@@ -75,3 +75,9 @@ src/auto/func_020517bc.c 2.0/sp1p5
 src/auto/func_02051a40.c 2.0/sp1p5
 src/auto/func_02051ae8.c 2.0/sp1p5
 src/auto/func_020536d4.c 2.0/sp1p5
+src/auto/func_0204bfc4.cpp 2.0/sp1p5
+src/auto/func_0204bfd4.cpp 2.0/sp1p5
+src/auto/func_0204bfe4.cpp 2.0/sp1p5
+src/auto/func_0204bff4.cpp 2.0/sp1p5
+src/auto/func_0204c004.cpp 2.0/sp1p5
+src/auto/func_0204c014.cpp 2.0/sp1p5

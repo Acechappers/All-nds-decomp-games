@@ -2130,3 +2130,27 @@ src/auto/func_02051ae8.c:
 src/auto/func_020536d4.c:
     complete
     .text       start:0x020536d4 end:0x020536dc
+
+src/auto/func_0204bfc4.cpp:
+    complete
+    .text       start:0x0204bfc4 end:0x0204bfd4
+
+src/auto/func_0204bfd4.cpp:
+    complete
+    .text       start:0x0204bfd4 end:0x0204bfe4
+
+src/auto/func_0204bfe4.cpp:
+    complete
+    .text       start:0x0204bfe4 end:0x0204bff4
+
+src/auto/func_0204bff4.cpp:
+    complete
+    .text       start:0x0204bff4 end:0x0204c004
+
+src/auto/func_0204c004.cpp:
+    complete
+    .text       start:0x0204c004 end:0x0204c014
+
+src/auto/func_0204c014.cpp:
+    complete
+    .text       start:0x0204c014 end:0x0204c024
