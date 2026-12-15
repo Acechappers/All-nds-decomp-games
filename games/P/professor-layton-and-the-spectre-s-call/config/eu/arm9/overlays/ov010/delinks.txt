@@ -15,3 +15,19 @@ src/auto/func_ov010_020eff5c.c:
 src/auto/func_ov010_020f0080.c:
     complete
     .text       start:0x020f0080 end:0x020f0088
+
+src/auto/func_ov010_020f00c0.cpp:
+    complete
+    .text       start:0x020f00c0 end:0x020f00d0
+
+src/auto/func_ov010_020f00d0.cpp:
+    complete
+    .text       start:0x020f00d0 end:0x020f00e0
+
+src/auto/func_ov010_020f00f0.cpp:
+    complete
+    .text       start:0x020f00f0 end:0x020f0100
+
+src/auto/func_ov010_020f0110.cpp:
+    complete
+    .text       start:0x020f0110 end:0x020f0120

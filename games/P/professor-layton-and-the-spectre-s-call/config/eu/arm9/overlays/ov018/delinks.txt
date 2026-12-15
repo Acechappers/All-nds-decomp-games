@@ -6,3 +6,15 @@
 src/auto/func_ov018_02106454.c:
     complete
     .text       start:0x02106454 end:0x02106468
+
+src/auto/func_ov018_02108a6c.cpp:
+    complete
+    .text       start:0x02108a6c end:0x02108a7c
+
+src/auto/func_ov018_02108a7c.cpp:
+    complete
+    .text       start:0x02108a7c end:0x02108a8c
+
+src/auto/func_ov018_02108a8c.cpp:
+    complete
+    .text       start:0x02108a8c end:0x02108a9c

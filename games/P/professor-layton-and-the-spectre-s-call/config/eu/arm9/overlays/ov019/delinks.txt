@@ -7,3 +7,15 @@
 src/auto/func_ov019_02106458.c:
     complete
     .text       start:0x02106458 end:0x0210646c
+
+src/auto/func_ov019_02108b38.cpp:
+    complete
+    .text       start:0x02108b38 end:0x02108b48
+
+src/auto/func_ov019_02108b48.cpp:
+    complete
+    .text       start:0x02108b48 end:0x02108b58
+
+src/auto/func_ov019_02108b58.cpp:
+    complete
+    .text       start:0x02108b58 end:0x02108b68
