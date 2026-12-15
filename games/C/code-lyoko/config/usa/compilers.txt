@@ -1258,3 +1258,6 @@ src/auto/func_ov015_0215c6b8.c 2.0/sp1p5
 src/auto/func_ov015_0215d2e0.c 2.0/sp1p5
 src/auto/func_ov015_0215d2e8.c 2.0/sp1p5
 src/auto/func_ov015_0215daa8.c 2.0/sp1p5
+src/auto/func_ov001_0210b440.cpp 2.0/sp1p5
+src/auto/func_ov001_021356c8.cpp 2.0/sp1p5
+src/auto/func_ov001_0213bd94.cpp 2.0/sp1p5
