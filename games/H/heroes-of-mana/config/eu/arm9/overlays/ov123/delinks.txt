@@ -16568,3 +16568,39 @@ src/auto/func_ov123_020d1880.cpp:
 src/auto/func_ov123_0206b2e0.c:
     complete
     .text       start:0x0206b2e0 end:0x0206b428
+
+src/auto/func_ov123_020c8d2c.c:
+    complete
+    .text       start:0x020c8d2c end:0x020c8e38
+
+src/auto/func_ov123_02071a70.c:
+    complete
+    .text       start:0x02071a70 end:0x02071bc0
+
+src/auto/func_ov123_020b2ae4.c:
+    complete
+    .text       start:0x020b2ae4 end:0x020b2d90
+
+src/auto/func_ov123_020a9cb0.c:
+    complete
+    .text       start:0x020a9cb0 end:0x020a9de4
+
+src/auto/func_ov123_020ac0e4.c:
+    complete
+    .text       start:0x020ac0e4 end:0x020ac2b0
+
+src/auto/func_ov123_020b2478.c:
+    complete
+    .text       start:0x020b2478 end:0x020b2794
+
+src/auto/func_ov123_020a6144.c:
+    complete
+    .text       start:0x020a6144 end:0x020a62e4
+
+src/auto/func_ov123_0209d408.c:
+    complete
+    .text       start:0x0209d408 end:0x0209d7e4
+
+src/auto/func_ov123_020779c0.c:
+    complete
+    .text       start:0x020779c0 end:0x02077e14

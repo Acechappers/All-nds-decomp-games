@@ -4047,3 +4047,34 @@ src/auto/func_ov120_020eaa64.c 2.0/sp1p5
 src/auto/Put_MissionGameOver.c 2.0/sp1p5 -profile
 src/auto/func_ov123_0206b2e0.c 1.2/sp2p3
 src/auto/func_ov120_020ea1f0.c 2.0/sp1p5
+src/auto/func_ov111_020ea51c.c 2.0/sp1p5
+src/auto/func_ov112_020e6940.c 2.0/sp1p5 -O2,p
+src/auto/putOneSomeFrame.c 2.0/sp1p5 -profile
+src/auto/func_ov117_020e5f50.c 2.0/sp1p5 -O2,p
+src/auto/func_ov123_020c8d2c.c 1.2/sp3
+src/auto/func_ov123_02071a70.c 1.2/sp2p3
+src/auto/func_ov116_020e1b30.c 2.0/sp1p5
+src/auto/func_ov123_020b2ae4.c 1.2/sp3
+src/auto/SetOneFlyArmWork.c 2.0/sp1p5 -profile
+src/auto/func_ov122_02052ec0.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_ov123_020a9cb0.c 1.2/sp2p3 -thumb
+src/auto/func_ov123_020ac0e4.c 1.2/base -thumb
+src/auto/func_ov123_020b2478.c 1.2/sp4
+src/auto/PutEventTitle.c 2.0/sp1p5 -profile
+src/auto/func_ov119_020ebc54.c 2.0/sp1p5 -flag no-opt_strength_reduction -flag no-opt_dead_assignments
+src/auto/func_ov122_020553e8.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov119_020ea92c.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/GetHookAooNo.c 2.0/sp1p5 -profile
+src/auto/LeaveTouchPanelActionInShip.c 2.0/sp1p5 -profile
+src/auto/func_ov123_020a6144.c 1.2/sp3
+src/auto/PutStatusGra.c 2.0/sp1p5 -profile
+src/auto/func_ov004_020c3b10.cpp 2.0/sp1p5 -flag no-opt_dead_assignments
+src/auto/PutMessageEnd.c 2.0/sp1p5 -profile
+src/auto/setOneMojiChr1_x.c 2.0/sp1p5 -profile
+src/auto/func_ov123_0209d408.c 1.2/sp3
+src/auto/func_ov004_020bf9e0.cpp 2.0/sp1p5 -flag no-opt_dead_assignments
+src/auto/func_ov123_020779c0.c 1.2/sp2p3
+src/auto/MoveScreenRGB_Aengine.c 2.0/sp1p5 -profile
+src/auto/func_ov117_020e5228.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov121_020eb3e0.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov004_020c80c4.c 2.0/sp1p5

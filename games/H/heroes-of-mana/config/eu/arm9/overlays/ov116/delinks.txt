@@ -339,3 +339,7 @@ src/auto/func_ov116_020e4d2c.c:
 src/auto/func_ov116_020e5158.c:
     complete
     .text       start:0x020e5158 end:0x020e52d8
+
+src/auto/func_ov116_020e1b30.c:
+    complete
+    .text       start:0x020e1b30 end:0x020e1db8

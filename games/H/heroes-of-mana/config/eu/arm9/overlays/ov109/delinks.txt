@@ -182,9 +182,6 @@ src/data/ov109_profrec_020ea05c.c:
 
 
 
-src/data/ov109_profrec_020ea29c.c:
-    complete
-    .data       start:0x020ea29c end:0x020ea2b8
 
 
 
@@ -883,3 +880,8 @@ src/auto/SetUpUnit256Data.c:
 src/data/ov109_profpad_020e9e8d.c:
     complete
     .data       start:0x020e9e8d end:0x020e9e90
+
+src/auto/LeaveTouchPanelActionInShip.c:
+    complete
+    .text       start:0x020e8a24 end:0x020e9734
+    .data       start:0x020ea29c end:0x020ea2b8

@@ -5732,3 +5732,15 @@ src/auto/null.cpp:
 src/auto/func_ov004_020c20c8.cpp:
     complete
     .text       start:0x020c20c8 end:0x020c2378
+
+src/auto/func_ov004_020c3b10.cpp:
+    complete
+    .text       start:0x020c3b10 end:0x020c3c78
+
+src/auto/func_ov004_020bf9e0.cpp:
+    complete
+    .text       start:0x020bf9e0 end:0x020bfb5c
+
+src/auto/func_ov004_020c80c4.c:
+    complete
+    .text       start:0x020c80c4 end:0x020c820c

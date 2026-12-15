@@ -288,9 +288,6 @@ src/data/ov000_profrec_02050a2c.c:
 
 
 
-src/data/ov000_profrec_02051170.c:
-    complete
-    .data       start:0x02051170 end:0x02051180
 
 
 
@@ -304,9 +301,6 @@ src/data/ov000_profrec_02051220.c:
 
 
 
-src/data/ov000_profrec_02051254.c:
-    complete
-    .data       start:0x02051254 end:0x02051264
 
 src/data/ov000_profrec_02051264.c:
     complete
@@ -333,9 +327,6 @@ src/data/ov000_profrec_02051388.c:
     .data       start:0x02051388 end:0x02051398
 
 
-src/data/ov000_profrec_020513a8.c:
-    complete
-    .data       start:0x020513a8 end:0x020513bc
 
 
 
@@ -1082,3 +1073,18 @@ src/auto/RestoreLoadGameData.c:
     complete
     .text       start:0x02047fb8 end:0x0204888c
     .data       start:0x020509b4 end:0x020509c8
+
+src/auto/putOneSomeFrame.c:
+    complete
+    .text       start:0x0204a4d4 end:0x0204a654
+    .data       start:0x02051170 end:0x02051180
+
+src/auto/PutMessageEnd.c:
+    complete
+    .text       start:0x0204b27c end:0x0204b67c
+    .data       start:0x02051254 end:0x02051264
+
+src/auto/setOneMojiChr1_x.c:
+    complete
+    .text       start:0x0204e0c4 end:0x0204e488
+    .data       start:0x020513a8 end:0x020513bc

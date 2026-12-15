@@ -2660,9 +2660,6 @@ src/data/ov003_profrec_020a83b0.c:
 
 
 
-src/data/ov003_profrec_020a85fc.c:
-    complete
-    .data       start:0x020a85fc end:0x020a860c
 
 src/data/ov003_profrec_020a860c.c:
     complete
@@ -2984,9 +2981,6 @@ src/data/ov003_profrec_020a9f38.c:
 
 
 
-src/data/ov003_profrec_020aa33c.c:
-    complete
-    .data       start:0x020aa33c end:0x020aa354
 
 
 src/data/ov003_profrec_020aa368.c:
@@ -3163,9 +3157,6 @@ src/data/ov003_profrec_020ab208.c:
 
 
 
-src/data/ov003_profrec_020ab690.c:
-    complete
-    .data       start:0x020ab690 end:0x020ab6a4
 
 
 
@@ -3253,9 +3244,6 @@ src/data/ov003_profrec_020ab990.c:
 
 
 
-src/data/ov003_profrec_020abd28.c:
-    complete
-    .data       start:0x020abd28 end:0x020abd38
 
 
 
@@ -3334,9 +3322,6 @@ src/data/ov003_profrec_020abef4.c:
 
 
 
-src/data/ov003_profrec_020ac36c.c:
-    complete
-    .data       start:0x020ac36c end:0x020ac37c
 
 
 
@@ -10893,3 +10878,28 @@ src/auto/Put_MissionGameOver.c:
     complete
     .text       start:0x02088800 end:0x02088ae8
     .data       start:0x020ab470 end:0x020ab484
+
+src/auto/SetOneFlyArmWork.c:
+    complete
+    .text       start:0x02089d30 end:0x0208a058
+    .data       start:0x020ab690 end:0x020ab6a4
+
+src/auto/PutEventTitle.c:
+    complete
+    .text       start:0x0209a590 end:0x0209a964
+    .data       start:0x020ac36c end:0x020ac37c
+
+src/auto/GetHookAooNo.c:
+    complete
+    .text       start:0x020929dc end:0x02092cd0
+    .data       start:0x020abd28 end:0x020abd38
+
+src/auto/PutStatusGra.c:
+    complete
+    .text       start:0x0205de98 end:0x0205e1c8
+    .data       start:0x020a85fc end:0x020a860c
+
+src/auto/MoveScreenRGB_Aengine.c:
+    complete
+    .text       start:0x02078520 end:0x02078930
+    .data       start:0x020aa33c end:0x020aa354
