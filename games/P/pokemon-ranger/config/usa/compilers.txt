@@ -370,3 +370,41 @@ src/auto/func_0200231c.c 2.0/sp1p5 -thumb
 src/auto/func_02002320.c 2.0/sp1p5 -thumb
 src/auto/func_02002324.c 2.0/sp1p5 -thumb
 src/auto/func_02002328.c 2.0/sp1p5 -thumb
+src/auto/func_020140c8.cpp 2.0/sp1p5
+src/auto/func_020140d8.cpp 2.0/sp1p5
+src/auto/func_020140e8.cpp 2.0/sp1p5
+src/auto/func_020140f8.cpp 2.0/sp1p5
+src/auto/func_02014108.cpp 2.0/sp1p5
+src/auto/func_02014118.cpp 2.0/sp1p5
+src/auto/func_02014128.cpp 2.0/sp1p5
+src/auto/func_02014138.cpp 2.0/sp1p5
+src/auto/func_02014148.cpp 2.0/sp1p5
+src/auto/func_0201f89c.cpp 2.0/sp1p5
+src/auto/func_0201f8b8.cpp 2.0/sp1p5
+src/auto/func_0202de04.cpp 2.0/sp1p5
+src/auto/func_0202de20.cpp 2.0/sp1p5
+src/auto/func_0202de3c.cpp 2.0/sp1p5
+src/auto/func_0202de4c.cpp 2.0/sp1p5
+src/auto/func_0202de68.cpp 2.0/sp1p5
+src/auto/func_0202de84.cpp 2.0/sp1p5
+src/auto/func_0202dea0.cpp 2.0/sp1p5
+src/auto/func_0202deb0.cpp 2.0/sp1p5
+src/auto/func_0202decc.cpp 2.0/sp1p5
+src/auto/func_0202dee8.cpp 2.0/sp1p5
+src/auto/func_0202def8.cpp 2.0/sp1p5
+src/auto/func_0202df08.cpp 2.0/sp1p5
+src/auto/func_0202df18.cpp 2.0/sp1p5
+src/auto/func_020539e0.cpp 2.0/sp1p5
+src/auto/func_020539f0.cpp 2.0/sp1p5
+src/auto/func_02053a00.cpp 2.0/sp1p5
+src/auto/func_02053a10.cpp 2.0/sp1p5
+src/auto/func_02095138.cpp 2.0/sp1p5
+src/auto/func_02095148.cpp 2.0/sp1p5
+src/auto/func_02095158.cpp 2.0/sp1p5
+src/auto/func_02095168.cpp 2.0/sp1p5
+src/auto/func_02095178.cpp 2.0/sp1p5
+src/auto/func_02095188.cpp 2.0/sp1p5
+src/auto/func_02095198.cpp 2.0/sp1p5
+src/auto/func_020951a8.cpp 2.0/sp1p5
+src/auto/func_020951b8.cpp 2.0/sp1p5
+src/auto/func_020951c8.cpp 2.0/sp1p5
