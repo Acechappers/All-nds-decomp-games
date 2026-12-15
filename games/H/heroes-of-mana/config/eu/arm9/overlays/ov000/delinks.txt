@@ -1082,9 +1082,17 @@ src/auto/putOneSomeFrame.c:
 src/auto/PutMessageEnd.c:
     complete
     .text       start:0x0204b27c end:0x0204b67c
-    .data       start:0x02051254 end:0x02051264
+    .data       start:0x02051254 end:0x02051262
 
 src/auto/setOneMojiChr1_x.c:
     complete
     .text       start:0x0204e0c4 end:0x0204e488
-    .data       start:0x020513a8 end:0x020513bc
+    .data       start:0x020513a8 end:0x020513b9
+
+src/data/ov000_profpad_02051262.c:
+    complete
+    .data       start:0x02051262 end:0x02051264
+
+src/data/ov000_profpad_020513b9.c:
+    complete
+    .data       start:0x020513b9 end:0x020513bc

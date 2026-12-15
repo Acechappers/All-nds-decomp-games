@@ -10882,24 +10882,44 @@ src/auto/Put_MissionGameOver.c:
 src/auto/SetOneFlyArmWork.c:
     complete
     .text       start:0x02089d30 end:0x0208a058
-    .data       start:0x020ab690 end:0x020ab6a4
+    .data       start:0x020ab690 end:0x020ab6a1
 
 src/auto/PutEventTitle.c:
     complete
     .text       start:0x0209a590 end:0x0209a964
-    .data       start:0x020ac36c end:0x020ac37c
+    .data       start:0x020ac36c end:0x020ac37a
 
 src/auto/GetHookAooNo.c:
     complete
     .text       start:0x020929dc end:0x02092cd0
-    .data       start:0x020abd28 end:0x020abd38
+    .data       start:0x020abd28 end:0x020abd35
 
 src/auto/PutStatusGra.c:
     complete
     .text       start:0x0205de98 end:0x0205e1c8
-    .data       start:0x020a85fc end:0x020a860c
+    .data       start:0x020a85fc end:0x020a8609
 
 src/auto/MoveScreenRGB_Aengine.c:
     complete
     .text       start:0x02078520 end:0x02078930
-    .data       start:0x020aa33c end:0x020aa354
+    .data       start:0x020aa33c end:0x020aa352
+
+src/data/ov003_profpad_020ab6a1.c:
+    complete
+    .data       start:0x020ab6a1 end:0x020ab6a4
+
+src/data/ov003_profpad_020ac37a.c:
+    complete
+    .data       start:0x020ac37a end:0x020ac37c
+
+src/data/ov003_profpad_020abd35.c:
+    complete
+    .data       start:0x020abd35 end:0x020abd38
+
+src/data/ov003_profpad_020a8609.c:
+    complete
+    .data       start:0x020a8609 end:0x020a860c
+
+src/data/ov003_profpad_020aa352.c:
+    complete
+    .data       start:0x020aa352 end:0x020aa354
