@@ -4,3 +4,11 @@
     .ctor       start:0x0214af58 end:0x0214af5c kind:rodata align:4
     .data       start:0x0214af60 end:0x0214b0c0 kind:data align:32
     .bss        start:0x0214b0c0 end:0x0214b100 kind:bss align:32
+
+src/auto/func_ov008_0214ae58.cpp:
+    complete
+    .text       start:0x0214ae58 end:0x0214ae68
+
+src/auto/func_ov008_0214ae68.cpp:
+    complete
+    .text       start:0x0214ae68 end:0x0214ae78
