@@ -6,6 +6,18 @@ No game assets in this repository: see `extract/README.md`.
 
 From the root of All-nds-decomp-games:
 
+## Progress
+
+<!-- progress:start -->
+`░░░░░░░░░░░░░░░░░░░░` **1.00%** of the code matched · data 0.00% · 251/2869 functions
+
+| Part of the code | Files | Functions | Share of all code |
+|---|---|---|---|
+| Auto-matched (raw m2c output, to clean up) | 251 | 251/251 | 1.00% |
+
+*Updated 2026-12-15 by `python ../../../tools/match.py progress` ([DS Decomp Studio](https://github.com/liolu/ds-decomp-studio)). A function counts only when it compiles to the exact same bytes and the ROM still rebuilds byte for byte.*
+<!-- progress:end -->
+
 ```shell
 python nds.py build z151-everything-s-rosie
 python nds.py match z151-everything-s-rosie status
