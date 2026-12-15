@@ -608,3 +608,11 @@ src/data/ov002_data_020f7f9c.c:
 src/auto/func_ov002_020df244.c:
     complete
     .text       start:0x020df244 end:0x020df258
+
+src/auto/func_ov002_020df838.cpp:
+    complete
+    .text       start:0x020df838 end:0x020df848
+
+src/auto/func_ov002_020df848.cpp:
+    complete
+    .text       start:0x020df848 end:0x020df858
