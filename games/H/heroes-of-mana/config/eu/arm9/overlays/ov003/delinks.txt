@@ -2791,9 +2791,6 @@ src/data/ov003_profrec_020a8f5c.c:
 
 
 
-src/data/ov003_profrec_020a9164.c:
-    complete
-    .data       start:0x020a9164 end:0x020a9174
 
 
 
@@ -10923,3 +10920,8 @@ src/data/ov003_profpad_020a8609.c:
 src/data/ov003_profpad_020aa352.c:
     complete
     .data       start:0x020aa352 end:0x020aa354
+
+src/auto/compressPlane.c:
+    complete
+    .text       start:0x02068fcc end:0x02069110
+    .data       start:0x020a9164 end:0x020a9174

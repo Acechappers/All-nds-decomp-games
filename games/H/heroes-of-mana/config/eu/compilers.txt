@@ -4078,3 +4078,4 @@ src/auto/MoveScreenRGB_Aengine.c 2.0/sp1p5 -profile
 src/auto/func_ov117_020e5228.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_ov121_020eb3e0.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_ov004_020c80c4.c 2.0/sp1p5
+src/auto/compressPlane.c 2.0/sp1p5 -profile
