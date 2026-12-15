@@ -1,2 +1,20 @@
 # Source files built with another compiler than game.toml mwcc_version
 # <source path> <mwccarm version> [extra flags]
+src/auto/func_0207ca88.cpp 2.0/sp1p5
+src/auto/func_0207ca98.cpp 2.0/sp1p5
+src/auto/func_0207d8f8.cpp 2.0/sp1p5
+src/auto/func_0207e80c.cpp 2.0/sp1p5
+src/auto/func_020948e4.cpp 2.0/sp1p5
+src/auto/func_020948f4.cpp 2.0/sp1p5
+src/auto/func_0209dba4.cpp 2.0/sp1p5
+src/auto/func_020aae34.cpp 2.0/sp1p5
+src/auto/func_020b0894.cpp 2.0/sp1p5
+src/auto/func_ov000_021d49ac.cpp 2.0/sp1p5
+src/auto/func_ov000_021e6d1c.cpp 2.0/sp1p5
+src/auto/func_ov007_021f83ec.cpp 2.0/sp1p5
+src/auto/func_ov007_021fe324.cpp 2.0/sp1p5
+src/auto/func_ov009_021f8aa4.cpp 2.0/sp1p5
+src/auto/func_ov009_021fcc5c.cpp 2.0/sp1p5
+src/auto/func_ov009_02205710.cpp 2.0/sp1p5
+src/auto/func_ov010_021f805c.cpp 2.0/sp1p5
+src/auto/func_ov014_02212788.cpp 2.0/sp1p5
