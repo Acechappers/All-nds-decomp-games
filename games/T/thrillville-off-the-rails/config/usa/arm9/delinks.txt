@@ -11805,3 +11805,19 @@ src/auto/func_02017690.c:
 src/auto/func_02021810.c:
     complete
     .text       start:0x02021810 end:0x02021844
+
+src/auto/func_020a3c14.cpp:
+    complete
+    .text       start:0x020a3c14 end:0x020a3c24
+
+src/auto/func_020a3c30.cpp:
+    complete
+    .text       start:0x020a3c30 end:0x020a3c40
+
+src/auto/func_020bbc24.cpp:
+    complete
+    .text       start:0x020bbc24 end:0x020bbc34
+
+src/auto/func_020bbc40.cpp:
+    complete
+    .text       start:0x020bbc40 end:0x020bbc50

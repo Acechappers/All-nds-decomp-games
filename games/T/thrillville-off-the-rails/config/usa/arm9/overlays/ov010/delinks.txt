@@ -31,3 +31,11 @@ src/auto/func_ov010_0214453c.c:
 src/auto/func_ov010_021445a8.c:
     complete
     .text       start:0x021445a8 end:0x021445cc
+
+src/auto/func_ov010_021445cc.cpp:
+    complete
+    .text       start:0x021445cc end:0x021445dc
+
+src/auto/func_ov010_021445dc.cpp:
+    complete
+    .text       start:0x021445dc end:0x021445ec

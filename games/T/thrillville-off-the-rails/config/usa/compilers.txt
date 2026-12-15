@@ -1545,3 +1545,11 @@ src/auto/func_ov025_02147640.c 2.0/sp1p5
 src/auto/func_ov025_02147648.c 2.0/sp1p5
 src/auto/func_ov025_02147660.c 2.0/sp1p5
 src/auto/func_ov025_02147690.c 2.0/sp1p5
+src/auto/func_020a3c14.cpp 2.0/sp1p5
+src/auto/func_020a3c30.cpp 2.0/sp1p5
+src/auto/func_020bbc24.cpp 2.0/sp1p5
+src/auto/func_020bbc40.cpp 2.0/sp1p5
+src/auto/func_ov010_021445cc.cpp 2.0/sp1p5
+src/auto/func_ov010_021445dc.cpp 2.0/sp1p5
+src/auto/func_ov019_02149038.cpp 2.0/sp1p5
+src/auto/func_ov019_02149048.cpp 2.0/sp1p5
