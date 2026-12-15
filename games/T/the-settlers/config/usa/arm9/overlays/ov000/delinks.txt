@@ -27,3 +27,27 @@ src/auto/func_ov000_020b54d0.c:
 src/auto/func_ov000_020b56c4.c:
     complete
     .text       start:0x020b56c4 end:0x020b56d8
+
+src/auto/func_ov000_020b3de8.cpp:
+    complete
+    .text       start:0x020b3de8 end:0x020b3df8
+
+src/auto/func_ov000_020b3df8.cpp:
+    complete
+    .text       start:0x020b3df8 end:0x020b3e08
+
+src/auto/func_ov000_020b3e08.cpp:
+    complete
+    .text       start:0x020b3e08 end:0x020b3e18
+
+src/auto/func_ov000_020b3e18.cpp:
+    complete
+    .text       start:0x020b3e18 end:0x020b3e28
+
+src/auto/func_ov000_020b3e28.cpp:
+    complete
+    .text       start:0x020b3e28 end:0x020b3e38
+
+src/auto/func_ov000_020b3e38.cpp:
+    complete
+    .text       start:0x020b3e38 end:0x020b3e48

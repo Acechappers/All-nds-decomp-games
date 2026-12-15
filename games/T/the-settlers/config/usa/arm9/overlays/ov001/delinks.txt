@@ -43,3 +43,11 @@ src/auto/func_ov001_020b2514.c:
 src/auto/func_ov001_020b2534.c:
     complete
     .text       start:0x020b2534 end:0x020b255c
+
+src/auto/func_ov001_020b2720.cpp:
+    complete
+    .text       start:0x020b2720 end:0x020b2730
+
+src/auto/func_ov001_020b2730.cpp:
+    complete
+    .text       start:0x020b2730 end:0x020b2740
