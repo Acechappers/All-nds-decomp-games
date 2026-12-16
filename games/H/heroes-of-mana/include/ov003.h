@@ -1,0 +1,98 @@
+/* ov003 (battle map): types and globals shared by its source files. */
+#ifndef OV003_H
+#define OV003_H
+
+#include "m2c.h"
+
+/* ov003: one material entry (0x14 bytes) */
+typedef struct {
+    s8 blend;
+    s8 polyMode;
+    s8 alphaAlt;
+    s8 alphaMode;
+    s16 img;
+    s16 pal;
+    u8 unk_08[2];
+    s8 color[9];
+    s8 unk_13;
+} Ov003Material;
+
+typedef struct {
+    u8 unk_00[0x14];
+    Ov003Material *materials;
+    u8 unk_18[0x3c];
+    void *texAnime;
+} Ov003MaterialSet;
+
+/* ov003: material override state */
+typedef struct {
+    union {
+        struct {
+            u32 low4 : 4;
+        } x;
+        struct {
+            u32 p : 1;
+            u32 b1 : 1;
+            u32 b2 : 1;
+            u32 b3 : 1;
+        } y;
+    } u;
+    u8 unk_04[6];
+    u16 alphaFunc;
+} Ov003MatOverride;
+
+extern Ov003MaterialSet *data_ov003_020aea84;
+extern Ov003MatOverride *data_ov003_020aea80;
+extern s32 (*data_ov003_020a9b4c[])(s32, s32);
+
+/* from hdr */
+typedef struct {
+    s32 x;
+    s32 y;
+    s32 z;
+} Ov003Vec;
+
+extern Ov003Vec data_ov003_020a7c40[4];
+
+/* from hdr */
+typedef struct {
+    u8 unk_00[4];
+    u32 unk_04_0 : 30;
+    u32 flag04 : 1;
+    u32 unk_04_31 : 1;
+    u32 unk_08_0 : 23;
+    u32 flag08 : 1;
+    u32 unk_08_24 : 8;
+} Ov003Kind;
+
+typedef struct {
+    u32 active : 1;
+    u32 unk_00_1 : 2;
+    u32 mode : 3;
+    u32 shown : 1;
+    u32 unk_00_7 : 25;
+    u8 unk_004[4];
+    u32 unk_008_0 : 29;
+    u32 flag008 : 1;
+    u32 unk_008_30 : 2;
+    u8 unk_00c[0x2c - 0xc];
+    u16 unk_02c_0 : 1;
+    u16 flag02c : 1;
+    u16 unk_02c_2 : 14;
+    u8 unk_02e[0x74 - 0x2e];
+    s16 sx;
+    s16 sy;
+    s32 scale;
+    u8 unk_07c[0x88 - 0x7c];
+    u16 w;
+    u16 h;
+    s16 ox;
+    s16 oy;
+    u8 unk_090[0xe8 - 0x90];
+    Ov003Kind *kind;
+    u8 unk_0ec[0x110 - 0xec];
+} Ov003Unit;
+
+extern Ov003Unit data_ov003_020b0cf0[];
+
+#endif

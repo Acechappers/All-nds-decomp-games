@@ -4079,3 +4079,16 @@ src/auto/func_ov117_020e5228.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_ov121_020eb3e0.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_ov004_020c80c4.c 2.0/sp1p5
 src/auto/compressPlane.c 2.0/sp1p5 -profile
+src/auto/SetMaterial.c 2.0/sp1p5 -profile
+src/auto/PutKisekiRoadIn3D.c 2.0/sp1p5 -profile
+src/auto/func_ov004_020be4bc.cpp 2.0/sp1p5 -flag no-opt_dead_assignments
+src/auto/forShipHPbarMake.c 2.0/sp1p5 -profile
+src/auto/func_ov113_020e27ec.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov113_020e29e4.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov114_020e21b0.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov115_020e3700.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov118_020e1e48.c 2.0/sp1p5 -flag no-opt_strength_reduction -flag no-opt_dead_assignments
+src/auto/func_ov123_02069eac.c 1.2/sp3
+src/auto/getPolForKage.c 2.0/sp1p5 -profile
+src/auto/putMode2SelectRect_Obj.c 2.0/sp1p5 -profile
+src/auto/changeToModeOfGetSomeUNIT.c 2.0/sp1p5 -profile

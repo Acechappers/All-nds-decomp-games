@@ -2636,9 +2636,6 @@ src/data/ov003_profrec_020a8090.c:
 
 
 
-src/data/ov003_profrec_020a83a0.c:
-    complete
-    .data       start:0x020a83a0 end:0x020a83b0
 
 src/data/ov003_profrec_020a83b0.c:
     complete
@@ -2917,9 +2914,6 @@ src/data/ov003_profrec_020a9d44.c:
 
 
 
-src/data/ov003_profrec_020a9dc4.c:
-    complete
-    .data       start:0x020a9dc4 end:0x020a9dd8
 
 src/data/ov003_profrec_020a9dd8.c:
     complete
@@ -2935,9 +2929,6 @@ src/data/ov003_profrec_020a9dd8.c:
 
 
 
-src/data/ov003_profrec_020a9f38.c:
-    complete
-    .data       start:0x020a9f38 end:0x020a9f44
 
 
 
@@ -2980,9 +2971,6 @@ src/data/ov003_profrec_020a9f38.c:
 
 
 
-src/data/ov003_profrec_020aa368.c:
-    complete
-    .data       start:0x020aa368 end:0x020aa384
 
 src/data/ov003_profrec_020aa3b8.c:
     complete
@@ -3201,9 +3189,6 @@ src/data/ov003_profrec_020ab8f0.c:
 
 
 
-src/data/ov003_profrec_020ab990.c:
-    complete
-    .data       start:0x020ab990 end:0x020ab9a8
 
 
 
@@ -10925,3 +10910,28 @@ src/auto/compressPlane.c:
     complete
     .text       start:0x02068fcc end:0x02069110
     .data       start:0x020a9164 end:0x020a9174
+
+src/auto/SetMaterial.c:
+    complete
+    .text       start:0x02074938 end:0x02074bc0
+    .data       start:0x020a9f38 end:0x020a9f44
+
+src/auto/PutKisekiRoadIn3D.c:
+    complete
+    .text       start:0x020738d8 end:0x02073b84
+    .data       start:0x020a9dc4 end:0x020a9dd8
+
+src/auto/getPolForKage.c:
+    complete
+    .text       start:0x0205bf20 end:0x0205c054
+    .data       start:0x020a83a0 end:0x020a83b0
+
+src/auto/putMode2SelectRect_Obj.c:
+    complete
+    .text       start:0x0208ed8c end:0x0208ef30
+    .data       start:0x020ab990 end:0x020ab9a8
+
+src/auto/changeToModeOfGetSomeUNIT.c:
+    complete
+    .text       start:0x02078a2c end:0x020791e8
+    .data       start:0x020aa368 end:0x020aa384

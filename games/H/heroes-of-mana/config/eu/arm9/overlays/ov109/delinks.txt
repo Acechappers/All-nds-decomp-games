@@ -137,9 +137,6 @@ src/auto/changeMoveLeftOneChar.c:
 
 
 
-src/data/ov109_profrec_020e9de0.c:
-    complete
-    .data       start:0x020e9de0 end:0x020e9df4
 
 
 
@@ -885,3 +882,8 @@ src/auto/LeaveTouchPanelActionInShip.c:
     complete
     .text       start:0x020e8a24 end:0x020e9734
     .data       start:0x020ea29c end:0x020ea2b8
+
+src/auto/forShipHPbarMake.c:
+    complete
+    .text       start:0x020e4bb0 end:0x020e4d34
+    .data       start:0x020e9de0 end:0x020e9df4
