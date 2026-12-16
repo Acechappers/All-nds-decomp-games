@@ -221,4 +221,25 @@ typedef struct {
 
 extern Ov123Qr2 *data_ov123_020db5f4;
 
+/* from func_ov123_020bee9c */
+typedef struct {
+    u16 x;
+    u16 y;
+} Ov123Pos16;
+
+extern u8 data_ov123_020e4690;
+
+extern s32 *data_ov123_020e4694;
+
+extern u8 data_ov123_020d80fc[];
+
+extern Ov123Pos16 data_ov123_020d8128[];
+
+/* from func_ov123_02069a04 */
+typedef struct {
+    u32 attr01;
+    u16 attr2;
+    u16 attr3;
+} Ov123Oam;
+
 #endif

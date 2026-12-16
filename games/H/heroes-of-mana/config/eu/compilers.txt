@@ -4101,3 +4101,7 @@ src/auto/func_ov123_0208b298.c 1.2/sp3
 src/auto/func_ov123_0207f444.c 1.2/sp3
 src/auto/func_ov123_02087208.c 1.2/sp3
 src/auto/func_ov123_0208c36c.c 1.2/sp3
+src/auto/func_ov123_020bee9c.c 1.2/sp3
+src/auto/func_ov123_02069a04.c 1.2/sp3
+src/auto/func_ov122_02059678.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov122_0205929c.c 2.0/sp1p5 -flag no-opt_strength_reduction
