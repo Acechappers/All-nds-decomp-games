@@ -79,7 +79,9 @@ typedef struct {
     u16 unk_02c_0 : 1;
     u16 flag02c : 1;
     u16 unk_02c_2 : 14;
-    u8 unk_02e[0x74 - 0x2e];
+    u8 unk_02e[0x39 - 0x2e];
+    u8 iconIdx;
+    u8 unk_03a[0x74 - 0x3a];
     s16 sx;
     s16 sy;
     s32 scale;
@@ -94,5 +96,41 @@ typedef struct {
 } Ov003Unit;
 
 extern Ov003Unit data_ov003_020b0cf0[];
+
+/* from hdr */
+typedef struct {
+    u32 unk_00_0 : 2;
+    u32 kind : 9;
+    u32 unk_00_11 : 21;
+    u8 unk_04[0xC];
+    u16 hp;
+    u16 maxHp;
+    u8 unk_14[0x15];
+    s8 obj;
+    u8 unk_2A[0xA];
+} Ov003NikoUnit;
+
+typedef struct {
+    u32 unk_00;
+    u32 unk_04;
+    u32 unk_08_0 : 10;
+    u32 type : 4;
+    u32 unk_08_14 : 18;
+    u8 unk_0C[0x14];
+} Ov003NikoKind;
+
+typedef struct {
+    u32 unk_00;
+    Ov003NikoKind *kinds;
+    u8 unk_08[0x1C];
+    Ov003NikoUnit *units;
+} Ov003NikoGlobal;
+
+extern Ov003NikoGlobal *data_0203673c;
+
+extern u16 data_ov003_020a7bcc[];
+
+/* from HighLightUpDown */
+extern u16 data_ov003_020a648c[];
 
 #endif

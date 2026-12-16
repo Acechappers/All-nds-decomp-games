@@ -2544,9 +2544,6 @@ src/data/ov003_data_020ad768.c:
 
 
 
-src/data/ov003_profrec_020a79a0.c:
-    complete
-    .data       start:0x020a79a0 end:0x020a79b0
 
 
 
@@ -2745,9 +2742,6 @@ src/data/ov003_profrec_020a8d48.c:
     complete
     .data       start:0x020a8d48 end:0x020a8d5c
 
-src/data/ov003_profrec_020a8d5c.c:
-    complete
-    .data       start:0x020a8d5c end:0x020a8d70
 
 
 
@@ -10935,3 +10929,13 @@ src/auto/changeToModeOfGetSomeUNIT.c:
     complete
     .text       start:0x02078a2c end:0x020791e8
     .data       start:0x020aa368 end:0x020aa384
+
+src/auto/GetNikoCyanIconNo.c:
+    complete
+    .text       start:0x02065a3c end:0x02065b48
+    .data       start:0x020a8d5c end:0x020a8d70
+
+src/auto/HighLightUpDown.c:
+    complete
+    .text       start:0x02053b3c end:0x02053bac
+    .data       start:0x020a79a0 end:0x020a79b0

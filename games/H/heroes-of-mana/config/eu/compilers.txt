@@ -4092,3 +4092,12 @@ src/auto/func_ov123_02069eac.c 1.2/sp3
 src/auto/getPolForKage.c 2.0/sp1p5 -profile
 src/auto/putMode2SelectRect_Obj.c 2.0/sp1p5 -profile
 src/auto/changeToModeOfGetSomeUNIT.c 2.0/sp1p5 -profile
+src/auto/GetNikoCyanIconNo.c 2.0/sp1p5 -profile
+src/auto/HighLightUpDown.c 2.0/sp1p5 -profile
+src/auto/func_ov123_02090a5c.c 1.2/sp3
+src/auto/func_ov123_0209df2c.c 1.2/sp3
+src/auto/func_ov123_0206f04c.c 1.2/sp2p3
+src/auto/func_ov123_0208b298.c 1.2/sp3
+src/auto/func_ov123_0207f444.c 1.2/sp3
+src/auto/func_ov123_02087208.c 1.2/sp3
+src/auto/func_ov123_0208c36c.c 1.2/sp3
