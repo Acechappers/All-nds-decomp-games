@@ -4107,3 +4107,4 @@ src/auto/func_ov122_02059678.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_ov122_0205929c.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_02002474.c 2.0/sp1p5
 src/auto/func_ov123_020acf60.c 1.2/sp2p3 -thumb -flag no-opt_propagation
+src/auto/func_0202071c.c 2.0/sp1p5

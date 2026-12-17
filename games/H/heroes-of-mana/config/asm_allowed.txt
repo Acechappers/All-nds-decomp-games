@@ -263,3 +263,4 @@ func_01ffe980  writes callee-saved r10,r11,r5,r6,r7,r8,r9 without saving them
 func_01ffe9e8  saves ip on the stack (the compiler never does)
 func_01ffea58  writes callee-saved r7,r8,r9 without saving them
 func_01ffea88  instruction the compiler never emits; pc-relative address; saves ip on the stack (the compiler never does)
+func_0202071c  MATH_QSort: swp/swpb (instruction the compiler never emits); sp lowered by a clz-computed size and push in mid-function (the compiler fixes its frame in the prologue)
