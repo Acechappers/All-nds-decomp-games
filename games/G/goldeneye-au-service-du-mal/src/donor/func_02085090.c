@@ -1,0 +1,66 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* func_02084e10 from goldeneye-rogue-agent/src/auto/func_02084e10.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef unsigned short u16;
+typedef long s32;
+typedef s32 M2C_UNK;
+extern M2C_UNK func_0200692c();
+extern M2C_UNK func_0200c070();
+extern M2C_UNK func_020247ac();
+extern M2C_UNK func_0202e19c();
+extern M2C_UNK func_0202e888();
+extern M2C_UNK func_0202eab8();
+extern M2C_UNK func_0202ec88();
+extern M2C_UNK func_0202f6b4();
+extern M2C_UNK func_0202ffa0();
+extern M2C_UNK func_020325d0();
+extern M2C_UNK func_02032d54();
+extern M2C_UNK func_02039e14();
+extern M2C_UNK func_0204417c();
+extern M2C_UNK func_02046678();
+extern M2C_UNK func_0205dcb4();
+extern M2C_UNK func_0205e26c();
+extern M2C_UNK func_020749c4();
+extern M2C_UNK func_020993c8();
+extern M2C_UNK func_020a3ae8();
+extern M2C_UNK func_020abf78();
+extern s32 data_020c3034;
+extern s32 data_020c3fe4;
+extern s32 data_020df294;
+extern s32 data_020df2a0;
+extern s32 data_020df2a4;
+extern M2C_UNK data_020df2ac;
+void func_02085090(void) {
+    func_0200692c(0, 1, 0x7FFF, 0, 0);
+    *(s32 *) 0x04000540 = 2;
+    func_0202eab8(0xFFFF);
+    func_020993c8();
+    func_020abf78();
+    func_0205e26c();
+    func_0205dcb4();
+    func_0204417c();
+    func_020325d0();
+    func_020247ac();
+    func_02032d54();
+    func_02046678();
+    func_020749c4(0);
+    data_020df2a4 = 1;
+    data_020df2a0 = 0;
+    data_020df294 = 0;
+    func_0200c070(&data_020df2ac, 0, 8);
+    data_020c3fe4 = 0;
+    data_020c3034 = 0;
+    func_0202f6b4();
+    func_0202e888();
+    func_0202e19c();
+    func_0200692c(0, 1, 0x7FFF, 0, 0);
+    *(M2C_UNK *) 0x04000540 = 2;
+    func_020a3ae8();
+    *(u16 *) 0x04000008 = (*(u16 *) 0x04000008 & ~3) | 3;
+    *(u16 *) 0x0400000A &= ~3;
+    *(u16 *) 0x0400000C = (*(u16 *) 0x0400000C & ~3) | 1;
+    *(u16 *) 0x0400000E = (*(u16 *) 0x0400000E & ~3) | 2;
+    func_02039e14(1, 0, 2, 0, 0, 0x8000);
+    func_0202ffa0(0);
+    func_0202ec88();
+}
