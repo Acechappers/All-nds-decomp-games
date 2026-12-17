@@ -17,7 +17,7 @@ From the root of All-nds-decomp-games:
 | Reused from other decompilations, not merged into files yet | 564 | 564/564 | 8.32% |
 | Game code: `src/data/` | 632 | 0/0 | 0.00% |
 
-*Updated 2026-12-14 by `python ../../../tools/match.py progress` ([DS Decomp Studio](https://github.com/liolu/ds-decomp-studio)). A function counts only when it compiles to the exact same bytes and the ROM still rebuilds byte for byte.*
+*Updated 2026-12-17 by `python ../../../tools/match.py progress` ([DS Decomp Studio](https://github.com/liolu/ds-decomp-studio)). A function counts only when it compiles to the exact same bytes and the ROM still rebuilds byte for byte.*
 <!-- progress:end -->
 
 ```shell
