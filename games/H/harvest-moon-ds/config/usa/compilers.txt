@@ -262,3 +262,13 @@ src/auto/func_02138214.c 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_021473d0.c 2.0/sp1p5 -O2,p
 src/auto/func_02147d58.c 2.0/sp1p5 -flag no-opt_dead_assignments
 src/auto/func_0214f26c.c 2.0/sp1p5 -pid
+src/auto/func_0200e260.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0200fe4c.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02045b54.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0205a9c0.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0208f9a8.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020951bc.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02098a44.c 2.0/sp1p5 -O2,p
+src/auto/func_02099b60.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0209e9ac.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0209f084.c 2.0/sp1p5 -O2,p
