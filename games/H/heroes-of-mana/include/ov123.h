@@ -242,4 +242,11 @@ typedef struct {
     u16 attr3;
 } Ov123Oam;
 
+/* from func_ov123_020acf60 */
+extern s32 (*data_ov123_020e3034)(s32);
+extern s32 data_ov123_020e3070;
+extern s32 data_ov123_020e3084;
+extern s32 data_ov123_020e308c;
+extern s32 data_ov123_020e30a0;
+
 #endif

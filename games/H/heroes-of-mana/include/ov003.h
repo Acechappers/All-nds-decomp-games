@@ -99,13 +99,25 @@ extern Ov003Unit data_ov003_020b0cf0[];
 
 /* from hdr */
 typedef struct {
-    u32 unk_00_0 : 2;
+    u32 active : 1;
+    u32 unk_00_1 : 1;
     u32 kind : 9;
-    u32 unk_00_11 : 21;
-    u8 unk_04[0xC];
+    u32 unk_00_11 : 8;
+    u32 unk_00_19 : 12;
+    u32 unk_00_31 : 1;
+    u32 unk_04_0 : 4;
+    u32 unk_04_4 : 2;
+    u32 unk_04_6 : 2;
+    u32 unk_04_8 : 8;
+    u32 unk_04_16 : 16;
+    u32 unk_08_0 : 4;
+    u32 unk_08_4 : 9;
+    u32 unk_08_13 : 19;
+    u8 unk_0C[4];
     u16 hp;
     u16 maxHp;
-    u8 unk_14[0x15];
+    u16 unk_14[2];
+    u8 unk_18[0x11];
     s8 obj;
     u8 unk_2A[0xA];
 } Ov003NikoUnit;
@@ -113,16 +125,22 @@ typedef struct {
 typedef struct {
     u32 unk_00;
     u32 unk_04;
-    u32 unk_08_0 : 10;
+    u32 flag08 : 1;
+    u32 unk_08_1 : 9;
     u32 type : 4;
-    u32 unk_08_14 : 18;
-    u8 unk_0C[0x14];
+    u32 unk_08_14 : 10;
+    u32 unk_08_24 : 8;
+    u16 hp;
+    u8 unk_0E[2];
+    u16 unk_10[2];
+    u8 unk_14[0xC];
 } Ov003NikoKind;
 
 typedef struct {
     u32 unk_00;
     Ov003NikoKind *kinds;
-    u8 unk_08[0x1C];
+    u8 unk_08[0x18];
+    s32 unk_20;
     Ov003NikoUnit *units;
 } Ov003NikoGlobal;
 

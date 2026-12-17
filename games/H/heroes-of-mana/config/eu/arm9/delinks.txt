@@ -5128,3 +5128,7 @@ src/auto/OS_InitLock.c:
     complete
     .text       start:0x0200c914 end:0x0200c9e0
     .bss        start:0x02038638 end:0x0203863c
+
+src/auto/func_02002474.c:
+    complete
+    .text       start:0x02002474 end:0x02002650
