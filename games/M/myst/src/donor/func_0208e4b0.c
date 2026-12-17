@@ -1,0 +1,21 @@
+/* compiler: 2.0/sp1p5  */
+/* func_02001bf8 from children-of-mana/src/donor/func_02001bf8.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef unsigned char u8;
+typedef short s16;
+typedef long s32;
+s32 func_0208e4b0(s16 *arg0, u8 *arg1, s32 arg2) {
+    if (arg1 == ((void *) 0)) {
+        return 0;
+    }
+    if (arg2 == 0) {
+        return -1;
+    }
+    if (arg0 != ((void *) 0)) {
+        *arg0 = (s16) *arg1;
+    }
+    if (*arg1 == 0) {
+        return 0;
+    }
+    return 1;
+}
