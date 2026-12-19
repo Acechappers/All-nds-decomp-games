@@ -11129,3 +11129,7 @@ src/auto/func_02147a48.c:
 src/auto/func_02147a90.c:
     complete
     .text       start:0x02147a90 end:0x02147ab4
+
+src/auto/func_0212b52c.c:
+    complete
+    .text       start:0x0212b52c end:0x0212b578
