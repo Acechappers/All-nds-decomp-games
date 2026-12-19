@@ -41,6 +41,12 @@ KEYS = ("total_code", "matched_code", "fuzzy_match_percent", "total_data", "matc
         "matched_functions", "complete_code", "total_units", "complete_units")
 
 
+def nice_title(t: str) -> str:
+    """Catalogue title without (Region) (Languages), with the No-Intro "Sims 2, The" put back as "The Sims 2"."""
+    t = REGION_RE.sub("", t).strip()
+    return re.sub(r"^(.+?), (The|A|An)\b(.*)$", r"\2 \1\3", t)
+
+
 def git(repo: Path, *args: str, check: bool = True) -> str:
     r = subprocess.run(["git", *args], cwd=repo, capture_output=True, text=True, errors="replace")
     if r.returncode and check:
@@ -184,7 +190,7 @@ def collect_monorepo(by_folder, by_code) -> list[dict]:
         slug = rel.rsplit("/", 1)[1]
         code = game_code(folder, folder)
         cat = by_folder.get(rel) or by_code.get(code) or {}
-        meta = {"slug": slug, "title": REGION_RE.sub("", cat.get("title", "")) or slug,
+        meta = {"slug": slug, "title": nice_title(cat.get("title", "")) or slug,
                 "region": cat.get("region", ""), "code": code or cat.get("game_code", ""),
                 "repo": "liolu/All-nds-decomp-games", "path": rel, "bytematch": bytematch(folder, slug),
                 "lang": toml_value(folder.joinpath("game.toml").read_text(encoding="utf-8", errors="replace"), "lang")
@@ -211,13 +217,32 @@ def collect_external(clone: Path, by_code) -> list[dict]:
         sub = rdir.relative_to(clone).as_posix() if rdir != clone else ""
         code = rdir.name.split("-")[0] if sub else root_code
         cat = by_code.get(code, {})
-        name = REGION_RE.sub("", cat.get("title", "")) or slug
+        name = nice_title(cat.get("title", "")) or slug
         version = rdir.name if sub else ""
         meta = {"slug": f"{slug}-{version.lower()}" if sub else slug, "title": name, "region": cat.get("region", ""),
                 "code": code, "repo": gh, "path": sub, "external": True,
                 "bytematch": f"https://bytematch.dev/{bm}" if bm else ""}
         out.append(entry(clone, rel, hist[rel], meta))
     return out
+
+
+def write_badges(out: Path, games: list[dict]):
+    """Shields.io endpoint badges (https://shields.io/badges/endpoint-badge) for the READMEs:
+    https://img.shields.io/endpoint?url=https://liolu.github.io/All-nds-decomp-games/badges/<name>.json"""
+    out.mkdir(parents=True, exist_ok=True)
+    rep = [g for g in games if g["history"]]
+    tot = lambda k: sum(g.get(k, 0) for g in rep)
+    code = 100 * tot("matched_code") / max(1, tot("total_code"))
+    badges = {
+        "functions": ("functions matched", f"{tot('matched_functions'):,} / {tot('total_functions'):,}", "2b7bd6"),
+        "code": ("code matched", f"{code:.2f}%", "2b7bd6"),
+        "games": ("games", f"{sum(1 for g in rep if g['matched_code'] > 0)} with matched code", "3b5ba5"),
+        "complete": ("100% matched", f"{sum(1 for g in rep if g['total_code'] and g['matched_code'] >= g['total_code'])}"
+                     " games", "2e8b57"),
+    }
+    for name, (label, message, color) in badges.items():
+        (out / f"{name}.json").write_text(json.dumps({"schemaVersion": 1, "label": label, "message": message,
+                                                      "color": color}), encoding="utf-8")
 
 
 def main():
@@ -235,6 +260,7 @@ def main():
     data = {"generated": int(time.time()), "commit": git(REPO, "rev-parse", "HEAD").strip(),
             "catalog": sum(1 for _ in open(REPO / "catalog" / "games.tsv", encoding="utf-8")) - 1, "games": games}
     (out / "data.json").write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8")
+    write_badges(out / "badges", games)
     shutil.copyfile(PAGE, out / "index.html")
     (out / ".nojekyll").write_text("")
     with_report = sum(1 for g in games if g["history"])

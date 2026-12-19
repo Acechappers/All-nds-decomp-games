@@ -255,7 +255,7 @@ function lineChart(el, series, {height = 220, yMax, fmtY = v => v, tipFn, area =
   root.onmouseleave = () => { xh.style.display = "none"; dots.forEach(d => d.style.display = "none"); hideTip(); };
 }
 
-let DATA = null, sortKey = "codepct", sortAsc = false, filter = "started", open = new Set();
+let DATA = null, sortKey = "codepct", sortAsc = false, filter = "started", open = new Set(), only = null;
 
 function derive(g) {
   const has = g.history.length > 0;
@@ -297,6 +297,7 @@ function spark(g) {
 
 function rows() {
   const q = $("#q").value.trim().toLowerCase();
+  if (only) return DATA.games.filter(g => g.slug === only);
   let gs = DATA.games.filter(g =>
     filter === "all" ? true : filter === "report" ? g.history.length > 0 : g.history.length > 0 && g.matched_code > 0);
   if (q) gs = gs.filter(g => [g.title, g.code, g.region, g.slug, g.path].join(" ").toLowerCase().includes(q));
@@ -408,11 +409,12 @@ function render() {
   renderTable();
 }
 
-$("#q").oninput = renderTable;
+$("#q").oninput = () => { only = null; renderTable(); };
 $("#filter").onclick = e => {
   const b = e.target.closest("button");
   if (!b) return;
   filter = b.dataset.f;
+  only = null;
   document.querySelectorAll("#filter button").forEach(x => x.classList.toggle("on", x === b));
   renderTable();
 };
@@ -428,8 +430,14 @@ addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150
 fetch("data.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   DATA = d;
   d.games.forEach(derive);
-  const q = new URLSearchParams(location.search).get("q");
+  const params = new URLSearchParams(location.search), q = params.get("q"), game = params.get("game");
   if (q) $("#q").value = q;
+  if (game && d.games.some(g => g.slug === game)) {
+    only = game;
+    open.add(game);
+    $("#q").value = game;
+    setTimeout(() => document.querySelector("#table").scrollIntoView({block: "start"}), 50);
+  }
   render();
   $("#foot").innerHTML = `Built ${new Date(d.generated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC from
     <a href="https://github.com/liolu/All-nds-decomp-games/commit/${d.commit}">${d.commit.slice(0, 10)}</a>
