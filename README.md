@@ -1,9 +1,51 @@
+<div align="center">
+
 # All NDS decomp games
 
-Matching decompilations of Nintendo DS games, every game in one repository: C code that the original compiler
-(Metrowerks mwccarm) turns into exactly the bytes of the original game, until the whole ROM rebuilds byte for byte.
+**English** · [Français](README.fr.md)
+
+**Nintendo DS games, decompiled byte for byte. Then played natively on PC.**
+
+[![Games](https://img.shields.io/badge/games-100%2B-3b5ba5)](#games)
+[![Play them](https://img.shields.io/badge/play%20them-Nds%20Game%20Studio-2e8b57)](https://github.com/liolu/nds-game-studio)
+[![License CC0](https://img.shields.io/badge/license-CC0%201.0-2b2f3a)](LICENSE)
+
+<a href="https://github.com/liolu/nds-game-studio">
+<img src="https://github.com/liolu/nds-game-studio/raw/experimental/docs/media/native-grid.gif" alt="DS games running natively in Nds Game Studio" width="100%">
+</a>
+
+<sub>Games of this repository running natively on PC in <a href="https://github.com/liolu/nds-game-studio">Nds Game Studio</a>: no emulator.</sub>
+
+### [▶ Play them with Nds Game Studio](https://github.com/liolu/nds-game-studio)
+
+[Download Nds Game Studio](https://github.com/liolu/nds-game-studio/releases/latest) · [Work on a game](#work-on-one-game-without-downloading-the-others) · [Games](#games)
+
+</div>
+
+---
+
+## From a ROM to a native PC game
+
+```
+  your DS ROM  ──►  All NDS decomp games  ──►  Nds Game Studio  ──►  the game, native on PC
+                    C code that rebuilds        translates the game,
+                    the ROM byte for byte       runs it in full HD on two screens
+```
+
+1. **This repository** holds matching decompilations: C code that the original compiler (Metrowerks mwccarm)
+   turns into exactly the bytes of the original game, until the whole ROM rebuilds byte for byte.
+2. **[Nds Game Studio](https://github.com/liolu/nds-game-studio)** uses this work to run the games natively:
+   the launcher builds a native module from your ROM and plays it on PC, in full resolution, with controllers,
+   mods, saves, a jukebox of the games' music and a viewer for their 3D models and sprites.
+   Every function matched here makes the native version more solid.
 
 **No game in this repository**: no ROM, no asset, nothing extracted from a game. You build from your own ROM.
+
+## Play the games
+
+You don't need to build anything to play: install **[Nds Game Studio](https://github.com/liolu/nds-game-studio/releases/latest)**
+(Windows, macOS, Linux), drop your ROMs in its window and press **Play**. Its "Compatible games" button lists what
+starts today; most games are still experimental.
 
 ## Work on one game without downloading the others
 
