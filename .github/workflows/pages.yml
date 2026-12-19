@@ -1,0 +1,61 @@
+# Progress tracker on GitHub Pages (https://liolu.github.io/All-nds-decomp-games/): tools/tracker.py reads every
+# committed games/<LETTER>/<game>/progress/report.json.gz and its git history, plus the games kept in their own
+# repository, and publishes tools/tracker/index.html + data.json. Rebuilt on every report push, and every 6 hours for
+# the games in their own repository (their pushes do not trigger this repository).
+name: Progress tracker
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'games/*/*/progress/report.json.gz'
+      - 'games/*/*/game.toml'
+      - 'catalog/games.tsv'
+      - 'tools/tracker.py'
+      - 'tools/tracker/**'
+      - '.github/workflows/pages.yml'
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # Full history (blobs on demand) for the history of each report; no checkout of the games' sources
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            catalog
+            tools
+            games/*/*/game.toml
+            games/*/*/README.md
+          sparse-checkout-cone-mode: false
+      - name: Games in their own repository
+        run: |
+          mkdir -p ext
+          for r in lego-star-wars-ii-the-original-trilogy-decomp sims-2-the-decomp nintendogs; do
+            git clone -q --filter=blob:none --no-checkout "https://github.com/liolu/$r" "ext/$r"
+          done
+      - name: Build the page
+        run: python3 tools/tracker.py --out site --external ext/lego-star-wars-ii-the-original-trilogy-decomp --external ext/sims-2-the-decomp --external ext/nintendogs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

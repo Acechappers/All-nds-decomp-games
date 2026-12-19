@@ -74,6 +74,8 @@ Everything else (how to match a function, the rules of a pull request, how to st
 
 ## Games
 
+**Live progress of every game: [liolu.github.io/All-nds-decomp-games](https://liolu.github.io/All-nds-decomp-games/)** (code, functions and data matched, with the history of each game), rebuilt from the committed reports by `tools/tracker.py` on every push.
+
 Progress of each game (`python nds.py readme` rewrites this table). A game not in this list is not started yet:
 `python nds.py search <title>` finds it in the catalogue and `python nds.py new <your ROM>` starts it.
 
