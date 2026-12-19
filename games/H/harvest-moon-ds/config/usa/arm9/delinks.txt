@@ -11109,3 +11109,23 @@ src/auto/func_0209e9ac.c:
 src/auto/func_0209f084.c:
     complete
     .text       start:0x0209f084 end:0x0209f110
+
+src/auto/func_020c7c50.c:
+    complete
+    .text       start:0x020c7c50 end:0x020c7c80
+
+src/auto/func_020c7cb0.c:
+    complete
+    .text       start:0x020c7cb0 end:0x020c7d08
+
+src/auto/func_02140db0.c:
+    complete
+    .text       start:0x02140db0 end:0x02140e34
+
+src/auto/func_02147a48.c:
+    complete
+    .text       start:0x02147a48 end:0x02147a6c
+
+src/auto/func_02147a90.c:
+    complete
+    .text       start:0x02147a90 end:0x02147ab4
