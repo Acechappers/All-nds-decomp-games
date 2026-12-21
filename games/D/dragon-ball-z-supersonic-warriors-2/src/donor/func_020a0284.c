@@ -1,0 +1,16 @@
+/* compiler: 2.0/sp1p5  */
+/* func_020744b0 from children-of-mana/src/auto/func_020744b0.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef signed char s8;
+typedef short s16;
+void func_020a0284(void **arg0, s16 arg1, s16 arg2) {
+    void *temp_ip;
+
+    temp_ip = *arg0;
+    if (temp_ip == ((void *) 0)) {
+        return;
+    }
+    (*(s16 *) ((s8 *) (temp_ip) + (0x34))) = 2;
+    (*(s16 *) ((s8 *) (*arg0) + (0x38)))   = arg1;
+    (*(s16 *) ((s8 *) (*arg0) + (0x3A)))   = arg2;
+}
