@@ -1,0 +1,7 @@
+[INFO ] Loading ROM from extract/eu/config.yaml
+[WARN ] Local function call from 0x0201648c in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
+[WARN ] Local function call from 0x020487b8 in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
+[WARN ] Local function call from 0x02078284 in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
+[WARN ] Local function call from 0x020b7c04 in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
+[WARN ] Local function call from 0x020b812c in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
+[WARN ] Local function call from 0x020b8da0 in ARM9 main to 0x020fc6fc goes to middle of function 'func_020fc6ec' at 0x020fc6ec, adding an external label symbol
