@@ -8,6 +8,8 @@ Nintendo DS, game code `AHEP`. Matching decompilation with Metrowerks mwccarm (c
 
 No game assets in this repository: see `extract/README.md`.
 
+Modding guide: [docs/modding.md](docs/modding.md) (English) · [docs/modding.fr.md](docs/modding.fr.md) (français).
+
 ## Progress
 
 <!-- progress:start -->
