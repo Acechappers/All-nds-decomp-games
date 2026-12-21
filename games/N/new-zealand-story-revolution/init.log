@@ -1,0 +1,2 @@
+[INFO ] Loading ROM from extract/eu/config.yaml
+[WARN ] Local function call from 0x020119d0 in ARM9 main to 0x02011bfc goes to middle of function 'func_02011bf4' at 0x02011bf4, adding an external label symbol
