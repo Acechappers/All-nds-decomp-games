@@ -1,0 +1,9 @@
+/* compiler: 2.0/sp1p5  */
+/* NNS_SndPlayerStopSeq from blue-dragon-awakened-shadow/src/auto/NNS_SndPlayerStopSeq.c (same code in another game of this
+ * workspace), reused by tools/donor_match.py */
+typedef long s32;
+typedef s32 M2C_UNK;
+extern M2C_UNK func_0201cf08(s32);
+void func_0201c9f0(s32 *arg0) {
+    func_0201cf08(*arg0);
+}

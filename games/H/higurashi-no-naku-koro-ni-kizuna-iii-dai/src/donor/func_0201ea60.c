@@ -1,0 +1,28 @@
+/* compiler: 2.0/sp1p5  */
+/* LoadSeq from blue-dragon-awakened-shadow/src/auto/LoadSeq.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef long s32;
+typedef s32 M2C_UNK;
+extern s32 func_0201dd48();
+extern s32 func_0201e14c();
+extern M2C_UNK func_0201e174(M2C_UNK, s32);
+extern s32 func_0201e87c(M2C_UNK, M2C_UNK *, s32, M2C_UNK, s32);
+extern M2C_UNK func_0201ec84;
+s32 func_0201ea60(M2C_UNK arg0, s32 arg1, s32 arg2) {
+    s32 var_r2;
+    s32 var_r4;
+
+    var_r4 = func_0201e14c();
+    if (var_r4 == 0) {
+        if (arg2 == 0) {
+            var_r2 = 0;
+        } else {
+            var_r2 = func_0201dd48();
+        }
+        var_r4 = func_0201e87c(arg0, &func_0201ec84, var_r2, arg0, arg1);
+        if ((arg2 != 0) && (var_r4 != 0)) {
+            func_0201e174(arg0, var_r4);
+        }
+    }
+    return var_r4;
+}
