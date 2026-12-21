@@ -1,0 +1,10 @@
+data_027e0000 kind:data(any) addr:0x027e0000
+data_027e0008 kind:data(any) addr:0x027e0008
+data_027e0021 kind:data(any) addr:0x027e0021
+data_027e0060 kind:data(any) addr:0x027e0060
+data_027e027f kind:data(any) addr:0x027e027f
+data_027e0fce kind:data(any) addr:0x027e0fce
+data_027e1074 kind:data(any) addr:0x027e1074
+data_027e1078 kind:data(any) addr:0x027e1078
+data_027e107c kind:data(any) addr:0x027e107c
+data_027e1080 kind:data(any) addr:0x027e1080
