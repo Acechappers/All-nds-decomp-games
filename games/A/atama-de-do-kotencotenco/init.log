@@ -1,0 +1,18 @@
+[INFO ] Loading ROM from extract/jp/config.yaml
+[INFO ] Function at 0x0200c888 was adjusted to include pre-code constant pool at 0x0200c874
+[WARN ] Local function call from 0x02003554 in ARM9 main to 0x0201874c goes to middle of function 'func_0201873c' at 0x0201873c, adding an external label symbol
+[WARN ] Local function call from 0x020035f4 in ARM9 main to 0x0201874c goes to middle of function 'func_0201873c' at 0x0201873c, adding an external label symbol
+[WARN ] Local function call from 0x0200366c in ARM9 main to 0x0201874c goes to middle of function 'func_0201873c' at 0x0201873c, adding an external label symbol
+[WARN ] Local function call from 0x02011454 in ARM9 main to 0x02018908 goes to middle of function 'func_020188fc' at 0x020188fc, adding an external label symbol
+[WARN ] Local function call from 0x02015b6c in ARM9 main to 0x02018908 goes to middle of function 'func_020188fc' at 0x020188fc, adding an external label symbol
+[WARN ] Local function call from 0x0201892c in ARM9 main to 0x02018b58 goes to middle of function 'func_02018b50' at 0x02018b50, adding an external label symbol
+[WARN ] Local function call from 0x0201f600 in ARM9 main to 0x0201874c goes to middle of function 'func_0201873c' at 0x0201873c, adding an external label symbol
+[WARN ] Local function call from 0x01ff84f8 in ITCM to 0x01ff84ac goes to middle of function 'func_01ff847c' at 0x01ff847c, adding an external label symbol
+[WARN ] Local function call from 0x01ff9a10 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ff9a58 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ff9e44 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ff9e8c in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ffae30 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ffae68 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ffb2e8 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
+[WARN ] Local function call from 0x01ffb320 in ITCM to 0x01ffd490 leads to a label, updating the label to be external
