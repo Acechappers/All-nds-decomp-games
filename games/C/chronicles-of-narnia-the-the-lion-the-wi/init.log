@@ -1,0 +1,16 @@
+[INFO ] Loading ROM from extract/usa/config.yaml
+[INFO ] Function at 0x02000ed8 was adjusted to include pre-code constant pool at 0x02000ed4
+[WARN ] Local function call from 0x020aca44 in ARM9 main to 0x020b0428 goes to middle of function 'func_020b041c' at 0x020b041c, adding an external label symbol
+[WARN ] Local function call from 0x020ae52c in ARM9 main to 0x020b0428 goes to middle of function 'func_020b041c' at 0x020b041c, adding an external label symbol
+[WARN ] Local function call from 0x020afb1c in ARM9 main to 0x020afab0 goes to middle of function 'func_020afa9c' at 0x020afa9c, adding an external label symbol
+[WARN ] Local function call from 0x020afcc4 in ARM9 main to 0x020afc44 goes to middle of function 'func_020afc30' at 0x020afc30, adding an external label symbol
+[WARN ] Local function call from 0x020afe6c in ARM9 main to 0x020afdec goes to middle of function 'func_020afdd8' at 0x020afdd8, adding an external label symbol
+[WARN ] Local function call from 0x020b044c in ARM9 main to 0x020b0838 goes to middle of function 'func_020b0830' at 0x020b0830, adding an external label symbol
+[INFO ] Function at 0x01ff8638 was adjusted to include pre-code constant pool at 0x01ff8634
+[INFO ] Function at 0x01ff89b8 was adjusted to include pre-code constant pool at 0x01ff89b4
+[WARN ] Local function call from 0x01ff8c08 in ITCM to 0x01ff8af8 goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
+[WARN ] Local function call from 0x01ff8c30 in ITCM to 0x01ff8af8 goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
+[WARN ] Local function call from 0x01ff8c50 in ITCM to 0x01ff8af8 goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
+[WARN ] Local function call from 0x01ff8c58 in ITCM to 0x01ff8af8 goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
+[WARN ] Local function call from 0x01ff8cb0 in ITCM to 0x01ff8af8 goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
+[WARN ] Local function call from 0x01ff8cd0 in ITCM to 0x01ff8b8c goes to middle of function 'func_01ff8ab0' at 0x01ff8ab0, adding an external label symbol
