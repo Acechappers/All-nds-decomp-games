@@ -4,3 +4,4 @@ mwcc_version = "2.0/sp1p5"   # default compiler; single files can differ in conf
 opt = "-O4,p"
 lang = "c"                   # "c++" for C++ games
 extra_cc_flags = []
+bytematch = "liolu/blue-dragon-awakened-shadow-decomp"   # ByteMatch page: this region is a version of the German project
