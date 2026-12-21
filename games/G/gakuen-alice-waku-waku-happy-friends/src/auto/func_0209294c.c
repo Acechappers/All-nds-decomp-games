@@ -1,0 +1,11 @@
+#include "m2c.h"
+
+s32 func_0209294c(void *arg0) {
+    u8 temp_r1;
+
+    temp_r1 = M2C_FIELD(M2C_FIELD(arg0, void **, 4), u8 *, 3);
+    if (((s32) temp_r1 <= -1) || ((u32) temp_r1 >= 7U)) {
+        return 0;
+    }
+    return temp_r1 + 0xE4;
+}

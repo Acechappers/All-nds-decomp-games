@@ -1,0 +1,68 @@
+#include "m2c.h"
+
+M2C_UNK func_0205aef8(M2C_UNK);                     /* extern */
+M2C_UNK func_0205af14(M2C_UNK, M2C_UNK, M2C_UNK);   /* extern */
+M2C_UNK func_0205af20(M2C_UNK);                     /* extern */
+M2C_UNK func_0205af58();                            /* extern */
+M2C_UNK func_0205af80(M2C_UNK);                     /* extern */
+M2C_UNK func_0205b03c();                            /* extern */
+M2C_UNK func_0205b064(M2C_UNK);                     /* extern */
+M2C_UNK func_0205de78(s32, s32);                    /* extern */
+s32 func_0205dfbc();                                /* extern */
+s32 func_0205e418();                                /* extern */
+M2C_UNK func_0205f238(s32);                         /* extern */
+s32 func_020618a0();                                /* extern */
+s32 func_02062d74(M2C_UNK);                         /* extern */
+M2C_UNK func_02064464();                            /* extern */
+M2C_UNK func_0206456c();                            /* extern */
+M2C_UNK func_020645e0(M2C_UNK);                     /* extern */
+M2C_UNK func_020645ec(M2C_UNK);                     /* extern */
+M2C_UNK func_02064610(M2C_UNK);                     /* extern */
+M2C_UNK func_0206461c(M2C_UNK);                     /* extern */
+M2C_UNK func_02064640(M2C_UNK);                     /* extern */
+M2C_UNK func_0206464c(M2C_UNK);                     /* extern */
+extern s32 data_0215d0ec;
+extern s32 data_0215d0f0;
+
+void func_0208d6b8(void) {
+    s32 var_r0;
+    s32 var_r0_2;
+    s32 var_r4;
+
+    var_r4 = func_02062d74(0xC);
+    if (var_r4 != 0) {
+        var_r4 = func_020618a0();
+    }
+    if (data_0215d0ec == 0) {
+        var_r0 = func_02062d74(0xCC);
+        if (var_r0 != 0) {
+            var_r0 = func_0205dfbc();
+        }
+        data_0215d0ec = var_r0;
+    }
+    func_0205de78(data_0215d0ec, var_r4);
+    func_0205af14(1, 0, 1);
+    func_0205af20(0);
+    func_0205aef8(1);
+    func_0205af58();
+    func_0205b03c();
+    func_0205af80(1);
+    func_0205af80(0x10);
+    func_0205b064(0x10);
+    func_02064464();
+    func_0206456c();
+    func_020645e0(1);
+    func_02064610(4);
+    func_020645ec(0x60);
+    func_0206461c(8);
+    func_02064640(2);
+    func_0206464c(0x10);
+    if (data_0215d0f0 == 0) {
+        var_r0_2 = func_02062d74(0x70);
+        if (var_r0_2 != 0) {
+            var_r0_2 = func_0205e418();
+        }
+        data_0215d0f0 = var_r0_2;
+    }
+    func_0205f238(data_0215d0f0);
+}

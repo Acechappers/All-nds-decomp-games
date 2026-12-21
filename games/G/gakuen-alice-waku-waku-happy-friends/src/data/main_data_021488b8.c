@@ -1,0 +1,118 @@
+#include "m2c.h"
+extern u8 data_021485d8[];
+extern u8 data_021485f8[];
+extern u8 data_021485e8[];
+extern u8 data_02148608[];
+extern u8 data_02148618[];
+extern u8 data_02148638[];
+extern u8 data_02148628[];
+extern u8 data_02148648[];
+extern u8 data_02148684[];
+extern u8 data_0214865c[];
+extern u8 data_02148670[];
+extern u8 data_02148698[];
+extern u8 data_021486ac[];
+extern u8 data_021486c0[];
+extern u8 data_021486d4[];
+extern u8 data_021486e8[];
+extern u8 data_021486fc[];
+extern u8 data_02148724[];
+extern u8 data_02148738[];
+extern u8 data_02148710[];
+extern u8 data_0214874c[];
+extern u8 data_02148764[];
+extern u8 data_0214877c[];
+extern u8 data_02148794[];
+extern u8 data_021487ac[];
+extern u8 data_021487c4[];
+extern u8 data_021487dc[];
+extern u8 data_021487f4[];
+extern u8 data_02148810[];
+extern u8 data_0214882c[];
+extern u8 data_02148848[];
+extern u8 data_02148864[];
+extern u8 data_02148880[];
+extern u8 data_0214889c[];
+extern u8 data_020ca6cc[];
+extern u8 data_020ca6e8[];
+extern u8 data_020ca6ec[];
+extern u8 data_020ca708[];
+extern u8 data_020ca720[];
+extern u8 data_020ca740[];
+extern u8 data_020ca75c[];
+extern u8 data_020ca778[];
+extern u8 data_020ca790[];
+extern u8 data_020ca7ac[];
+extern u8 data_020ca7c8[];
+extern u8 data_020ca7e0[];
+extern u8 data_020ca7f8[];
+extern u8 data_020ca80c[];
+extern u8 data_020ca824[];
+extern u8 data_020ca83c[];
+extern u8 data_020ca854[];
+extern u8 data_020ca870[];
+extern u8 data_020ca88c[];
+extern u8 data_020ca8a8[];
+extern u8 data_020ca8c4[];
+extern u8 data_020ca8dc[];
+extern u8 data_020ca8f4[];
+extern u8 data_020ca90c[];
+extern u8 data_020ca928[];
+extern u8 data_020ca940[];
+extern u8 data_020ca958[];
+extern u8 data_020ca984[];
+extern u8 data_020ca998[];
+extern u8 data_020ca9a8[];
+extern u8 data_020ca9b8[];
+extern u8 data_020ca9c8[];
+extern u8 data_020ca9dc[];
+extern u8 data_020ca9f0[];
+extern u8 data_020caa04[];
+extern u8 data_020caa1c[];
+extern u8 data_020caa34[];
+extern u8 data_020caa48[];
+extern u8 data_020caa5c[];
+extern u8 data_020caa70[];
+extern u8 data_020caa88[];
+extern u8 data_020caa9c[];
+extern u8 data_020caab0[];
+extern u8 data_020caac8[];
+extern u8 data_020caad8[];
+extern u8 data_020caaec[];
+extern u8 data_020cab04[];
+extern u8 data_020cab18[];
+extern u8 data_020cab2c[];
+extern u8 data_020cab40[];
+extern u8 data_020cab50[];
+extern u8 data_020cab64[];
+extern u8 data_020cab7c[];
+extern u8 data_020cab94[];
+extern u8 data_020cabac[];
+extern u8 data_020cabc4[];
+extern u8 data_020cabd8[];
+extern u8 data_020cabf0[];
+extern u8 data_020cac0c[];
+extern u8 data_020cac24[];
+extern u8 data_020cac3c[];
+extern u8 data_020cac50[];
+extern u8 data_020cac68[];
+extern u8 data_020cac84[];
+extern u8 data_020caca0[];
+extern u8 data_020cacbc[];
+extern u8 data_020cacd4[];
+extern u8 data_020cacec[];
+extern u8 data_020cad04[];
+extern u8 data_020cad18[];
+extern u8 data_020cad2c[];
+extern u8 data_020cad40[];
+extern u8 data_020cad58[];
+u32 data_021488b8[43] = {
+    0x455F4D57,           0x4F435252,           0x495F4544,           0x4C41564E,           0x505F4449,
+    0x424C4C4F,           0x414D5449,           0x00000050,           (u32) &data_02148618, (u32) &data_021485d8,
+    (u32) &data_021485f8, (u32) &data_02148628, (u32) &data_02148670, (u32) &data_021485e8, (u32) &data_02148648,
+    (u32) &data_02148638, (u32) &data_02148608, (u32) &data_021486ac, (u32) &data_02148684, (u32) &data_021486c0,
+    (u32) &data_021486d4, (u32) &data_0214865c, (u32) &data_0214874c, (u32) &data_02148810, (u32) &data_02148764,
+    (u32) &data_0214877c, (u32) &data_0214882c, (u32) &data_02148724, (u32) &data_02148794, (u32) &data_02148698,
+    (u32) &data_02148864, (u32) &data_021486fc, (u32) &data_02148848, (u32) &data_021488b8, (u32) &data_021486e8,
+    (u32) &data_021487c4, (u32) &data_02148738, (u32) &data_02148880, (u32) &data_021487f4, (u32) &data_021487ac,
+    (u32) &data_021487dc, (u32) &data_0214889c, (u32) &data_02148710};

@@ -1,0 +1,40 @@
+#include "m2c.h"
+extern u8 func_02068e28[];
+extern u8 func_02068f08[];
+extern u8 func_02069144[];
+extern u8 func_02068ff0[];
+extern u8 func_020690bc[];
+extern u8 func_02069208[];
+extern u8 func_02067bb0[];
+extern u8 func_02067bd4[];
+extern u8 func_02067b90[];
+extern u8 func_0206920c[];
+extern u8 func_020ad3bc[];
+extern u8 func_020ad438[];
+extern u8 func_020ad534[];
+extern u8 func_020ad540[];
+extern u8 func_020ad55c[];
+extern u8 func_020ad5dc[];
+extern u8 func_020ad75c[];
+extern u8 func_020ad7f0[];
+extern u8 func_020ad884[];
+extern u8 func_020ad8a4[];
+extern u8 func_020ad8cc[];
+extern u8 func_020ad8dc[];
+extern u8 func_020ad8e8[];
+extern u8 func_020ad918[];
+extern u8 func_020ad928[];
+extern u8 func_020ad954[];
+extern u8 func_020ad970[];
+extern u8 func_020adaf0[];
+extern u8 func_020adb5c[];
+extern u8 func_020adbcc[];
+extern u8 func_020adc40[];
+extern u8 func_020adc78[];
+extern u8 func_020adc88[];
+extern u8 func_020add78[];
+extern u8 func_020adddc[];
+extern u8 func_020af204[];
+u32 data_02149fd8[12] = {(u32) &func_02068e28, (u32) &func_02068f08, (u32) &func_020690bc, (u32) &func_02069144,
+                         (u32) &func_02069208, (u32) &func_02067b90, (u32) &func_02067bb0, (u32) &func_0206920c,
+                         (u32) &func_02067bd4, (u32) &func_02068ff0, 0x00000000,           0x00000000};

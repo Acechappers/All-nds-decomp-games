@@ -1,0 +1,2 @@
+#include "m2c.h"
+char data_02148d3c[40] = "WM_STATECODE_DISCONNECTED_FROM_MYSELF";

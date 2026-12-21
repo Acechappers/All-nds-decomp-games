@@ -1,0 +1,43 @@
+#include "m2c.h"
+
+M2C_UNK func_0202d480(void *);                      /* extern */
+M2C_UNK func_0202e2d4(void *);                      /* extern */
+M2C_UNK func_02062d8c(void *);                      /* extern */
+extern M2C_UNK data_0213d7dc;
+extern M2C_UNK data_0213d7ec;
+extern M2C_UNK data_0213d85c;
+
+void *func_0202e010(void *arg0) {
+    void *temp_r5;
+    void *temp_r6;
+    void *temp_r6_2;
+
+    M2C_FIELD(arg0, M2C_UNK **, 0) = &data_0213d85c;
+    temp_r5                        = M2C_FIELD(arg0, void **, 4);
+    if (temp_r5 != NULL) {
+        if (temp_r5 != NULL) {
+            M2C_FIELD(temp_r5, M2C_UNK **, 8) = &data_0213d7dc;
+            temp_r6                           = M2C_FIELD(temp_r5, void **, 0xC);
+            if (temp_r6 != NULL) {
+                if (temp_r6 != NULL) {
+                    func_0202e2d4(temp_r6);
+                    func_02062d8c(temp_r6);
+                }
+                M2C_FIELD(temp_r5, void **, 0xC) = NULL;
+            }
+            M2C_FIELD(temp_r5, M2C_UNK **, 0) = &data_0213d7ec;
+            temp_r6_2                         = M2C_FIELD(temp_r5, void **, 4);
+            if (temp_r6_2 != NULL) {
+                if (temp_r6_2 != NULL) {
+                    func_0202d480(temp_r6_2);
+                    func_02062d8c(temp_r6_2);
+                }
+                M2C_FIELD(temp_r5, void **, 4) = NULL;
+            }
+            func_02062d8c(temp_r5);
+        }
+        M2C_FIELD(arg0, void **, 4) = NULL;
+    }
+    func_02062d8c(arg0);
+    return arg0;
+}

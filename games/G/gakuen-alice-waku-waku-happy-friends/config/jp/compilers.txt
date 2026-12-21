@@ -1,2 +1,330 @@
 # Source files built with another compiler than tools/configure.py MWCC_VERSION
 # <source path> <mwccarm version> [extra flags]
+src/auto/func_02001164.c 1.2/sp2p3
+src/auto/func_02001180.c 1.2/sp2p3
+src/auto/func_02001590.c 1.2/sp2p3
+src/auto/func_020015e0.c 1.2/sp2p3
+src/auto/func_020018cc.c 1.2/sp2p3
+src/auto/func_02001b28.c 1.2/sp2p3
+src/auto/func_020034fc.c 1.2/sp2p3
+src/auto/func_020037a0.c 1.2/sp2p3
+src/auto/func_02003ea4.c 1.2/sp2p3
+src/auto/func_02003f64.c 1.2/sp2p3
+src/auto/func_02003f88.c 1.2/sp2p3
+src/auto/func_02004048.c 1.2/sp2p3
+src/auto/func_0200406c.c 1.2/sp2p3
+src/auto/func_02004138.c 1.2/sp2p3
+src/auto/func_020041a8.c 1.2/sp2p3
+src/auto/func_02004390.c 1.2/sp2p3
+src/auto/func_020043f8.c 1.2/sp2p3
+src/auto/func_02004460.c 1.2/sp2p3
+src/auto/func_020044c8.c 1.2/sp2p3
+src/auto/func_02004530.c 1.2/sp2p3
+src/auto/func_02004598.c 1.2/sp2p3
+src/auto/func_02004600.c 1.2/sp2p3
+src/auto/func_02004668.c 1.2/sp2p3
+src/auto/func_020046d0.c 1.2/sp2p3
+src/auto/func_02004738.c 1.2/sp2p3
+src/auto/func_020047a0.c 1.2/sp2p3
+src/auto/func_02004808.c 1.2/sp2p3
+src/auto/func_02004870.c 1.2/sp2p3
+src/auto/func_020048d8.c 1.2/sp2p3
+src/auto/func_02004940.c 1.2/sp2p3
+src/auto/func_020049a8.c 1.2/sp2p3
+src/auto/func_02004ad0.c 1.2/sp2p3
+src/auto/func_02004b38.c 1.2/sp2p3
+src/auto/func_02004b94.c 1.2/sp2p3
+src/auto/func_02004bfc.c 1.2/sp2p3
+src/auto/func_02004c64.c 1.2/sp2p3
+src/auto/func_02004ccc.c 1.2/sp2p3
+src/auto/func_02004d28.c 1.2/sp2p3
+src/auto/func_02004f2c.c 1.2/sp2p3
+src/auto/func_02004ff8.c 1.2/sp2p3
+src/auto/func_02005040.c 1.2/sp2p3
+src/auto/func_020057f8.c 1.2/sp2p3
+src/auto/func_02005888.c 1.2/sp2p3
+src/auto/func_02005928.c 1.2/sp2p3
+src/auto/func_02006444.c 1.2/sp2p3
+src/auto/func_020065e4.c 1.2/sp2p3
+src/auto/func_02006630.c 1.2/sp2p3
+src/auto/func_020066e4.c 1.2/sp2p3
+src/auto/func_02006738.c 1.2/sp2p3
+src/auto/func_020067dc.c 1.2/sp2p3
+src/auto/func_0200684c.c 1.2/sp2p3
+src/auto/func_020070e4.c 1.2/sp2p3
+src/auto/func_020071d0.c 1.2/sp2p3
+src/auto/func_02007288.c 1.2/sp2p3
+src/auto/func_02007314.c 1.2/sp2p3
+src/auto/func_0200742c.c 1.2/sp2p3
+src/auto/func_02007770.c 1.2/sp2p3
+src/auto/func_020077f0.c 1.2/sp2p3
+src/auto/func_02007ca8.c 1.2/sp2p3
+src/auto/func_02007e9c.c 1.2/sp2p3
+src/auto/func_02007f1c.c 1.2/sp2p3
+src/auto/func_02007f4c.c 1.2/sp2p3
+src/auto/func_02007f90.c 1.2/sp2p3
+src/auto/func_020081dc.c 1.2/sp2p3
+src/auto/func_020083f4.c 1.2/sp2p3
+src/auto/func_02008a34.c 1.2/sp2p3
+src/auto/func_02008a58.c 1.2/sp2p3
+src/auto/func_02008ab0.c 1.2/sp2p3
+src/auto/func_02008ae4.c 1.2/sp2p3
+src/auto/func_02008b9c.c 1.2/sp2p3
+src/auto/func_02008c20.c 1.2/sp2p3
+src/auto/func_02008cac.c 1.2/sp2p3
+src/auto/func_02008d60.c 1.2/sp2p3
+src/auto/func_02008d94.c 1.2/sp2p3
+src/auto/func_02008df8.c 1.2/sp2p3
+src/auto/func_02008e24.c 1.2/sp2p3
+src/auto/func_02008e58.c 1.2/sp2p3
+src/auto/func_02008eac.c 1.2/sp2p3
+src/auto/func_02008ef8.c 1.2/sp2p3
+src/auto/func_02008f98.c 1.2/sp2p3
+src/auto/func_02008fcc.c 1.2/sp2p3
+src/auto/func_02009038.c 1.2/sp2p3
+src/auto/func_02009068.c 1.2/sp2p3
+src/auto/func_02009108.c 1.2/sp2p3
+src/auto/func_0200915c.c 1.2/sp2p3
+src/auto/func_0200919c.c 1.2/sp2p3
+src/auto/func_020093ec.c 1.2/sp2p3
+src/auto/func_02009434.c 1.2/sp2p3
+src/auto/func_0200971c.c 1.2/sp2p3
+src/auto/func_0200987c.c 1.2/sp2p3
+src/auto/func_020098b0.c 1.2/sp2p3
+src/auto/func_020099a4.c 1.2/sp2p3
+src/auto/func_02009bdc.c 1.2/sp2p3
+src/auto/func_02009f88.c 1.2/sp2p3
+src/auto/func_0200af00.c 1.2/sp2p3
+src/auto/func_0200b088.c 1.2/sp2p3
+src/auto/func_0200b27c.c 1.2/sp2p3
+src/auto/func_0200b560.c 1.2/sp2p3
+src/auto/func_0200b584.c 1.2/sp2p3
+src/auto/func_0200b5b0.c 1.2/sp2p3
+src/auto/func_0200b6b8.c 1.2/sp2p3 -flag no-opt_common_subs
+src/auto/func_0200b7d4.c 1.2/sp2p3
+src/auto/func_0200b8e8.c 1.2/sp2p3
+src/auto/func_0200b940.c 1.2/sp2p3 -flag no-opt_common_subs
+src/auto/func_0200bb6c.c 1.2/sp2p3
+src/auto/func_0200bb9c.c 1.2/sp2p3
+src/auto/func_0200bda8.c 1.2/sp2p3
+src/auto/func_0200be8c.c 1.2/sp2p3
+src/auto/func_0200bf44.c 1.2/sp2p3
+src/auto/func_0200c614.c 1.2/sp2p3
+src/auto/func_0200c9c4.c 1.2/sp2p3
+src/auto/func_0200ca40.c 1.2/sp2p3
+src/auto/func_0200ca9c.c 1.2/sp2p3
+src/auto/func_0200ce08.c 1.2/sp2p3
+src/auto/func_0200ceb0.c 1.2/sp2p3
+src/auto/func_0200cf9c.c 1.2/sp2p3
+src/auto/func_0200d068.c 1.2/sp2p3
+src/auto/func_0200d0a4.c 1.2/sp2p3
+src/auto/func_0200d10c.c 1.2/sp2p3
+src/auto/func_0200d4f8.c 1.2/sp2p3
+src/auto/func_0200d538.c 1.2/sp2p3
+src/auto/func_0200dbb4.c 1.2/sp2p3
+src/auto/func_0200dbf8.c 1.2/sp2p3
+src/auto/func_0200dc88.c 1.2/sp2p3
+src/auto/func_0200dccc.c 1.2/sp2p3
+src/auto/func_0200dd48.c 1.2/sp2p3
+src/auto/func_0200dd8c.c 1.2/sp2p3
+src/auto/func_0200de8c.c 1.2/sp2p3
+src/auto/func_0200e050.c 1.2/sp2p3
+src/auto/func_0200e06c.c 1.2/sp2p3
+src/auto/func_0200e120.c 1.2/sp2p3
+src/auto/func_0200e140.c 1.2/sp2p3
+src/auto/func_0200e174.c 1.2/sp2p3
+src/auto/func_0200e1fc.c 1.2/sp2p3
+src/auto/func_0200f42c.c 1.2/sp2p3
+src/auto/func_0200f62c.c 1.2/sp2p3
+src/auto/func_0200f700.c 1.2/sp2p3
+src/auto/func_0200f788.c 1.2/sp2p3
+src/auto/func_0200f808.c 1.2/sp2p3
+src/auto/func_0200f894.c 1.2/sp2p3
+src/auto/func_0200f8c8.c 1.2/sp2p3
+src/auto/func_0200fda4.c 1.2/sp2p3
+src/auto/func_0200fe2c.c 1.2/sp2p3
+src/auto/func_0200ff5c.c 1.2/sp2p3
+src/auto/func_0200ffe8.c 1.2/sp2p3
+src/auto/func_020103e0.c 1.2/sp2p3
+src/auto/func_02010488.c 1.2/sp2p3
+src/auto/func_020104b4.c 1.2/sp2p3
+src/auto/func_0201059c.c 1.2/sp2p3
+src/auto/func_020106f4.c 1.2/sp2p3
+src/auto/func_02010740.c 1.2/sp2p3 -pid
+src/auto/func_02010924.c 1.2/sp2p3
+src/auto/func_02010a6c.c 1.2/sp2p3
+src/auto/func_02010ac4.c 1.2/sp2p3
+src/auto/func_02010c8c.c 1.2/sp2p3
+src/auto/func_02010cd4.c 1.2/sp2p3
+src/auto/func_02010d14.c 1.2/sp2p3
+src/auto/func_02010d7c.c 1.2/sp2p3
+src/auto/func_02010e08.c 1.2/sp2p3
+src/auto/func_02011154.c 1.2/sp2p3
+src/auto/func_02011bb4.c 1.2/sp2p3
+src/auto/func_02011e90.c 1.2/sp2p3
+src/auto/func_02011f3c.c 1.2/sp2p3
+src/auto/func_02012004.c 1.2/sp2p3
+src/auto/func_02012088.c 1.2/sp2p3
+src/auto/func_020120dc.c 1.2/sp2p3
+src/auto/func_02012140.c 1.2/sp2p3
+src/auto/func_02012398.c 1.2/sp2p3
+src/auto/func_020123d4.c 1.2/sp2p3
+src/auto/func_02012428.c 1.2/sp2p3
+src/auto/func_02012448.c 1.2/sp2p3
+src/auto/func_020124c8.c 1.2/sp2p3
+src/auto/func_0201271c.c 1.2/sp2p3
+src/auto/func_020128ec.c 1.2/sp2p3
+src/auto/func_0201a8d8.c 1.2/sp2p3
+src/auto/func_0201a940.c 1.2/sp2p3
+src/auto/func_0201abd4.c 1.2/sp2p3
+src/auto/func_0201ac58.c 1.2/sp2p3
+src/auto/func_0201ad9c.c 2.0/sp1p5 -O4,s
+src/auto/func_0201aee4.c 1.2/sp2p3
+src/auto/func_0201af54.c 1.2/sp2p3
+src/auto/func_0201b208.c 1.2/sp2p3
+src/auto/func_0201bad0.c 1.2/sp2p3
+src/auto/func_0201ca38.c 1.2/sp2p3
+src/auto/func_0201ca58.c 1.2/sp2p3
+src/auto/func_0201ca74.c 1.2/sp2p3
+src/auto/func_0201d5ec.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02020748.c 1.2/sp2p3
+src/auto/func_020208e0.c 1.2/sp2p3
+src/auto/func_020208f4.c 1.2/sp2p3
+src/auto/func_02021650.c 1.2/sp2p3
+src/auto/func_02021b10.c 1.2/sp2p3
+src/auto/func_02021f20.c 2.0/sp1p5 -flag opt_repositioncode
+src/auto/func_020222dc.c 1.2/sp2p3
+src/auto/func_02024464.c 2.0/sp1p5 -O1,p
+src/auto/func_0202578c.c 1.2/sp2p3
+src/auto/func_02025cd4.c 2.0/sp1p5 -O1,p
+src/auto/func_02025d00.c 1.2/sp2p3
+src/auto/func_02026f4c.c 2.0/sp1p5 -O4,s
+src/auto/func_02028b30.c 2.0/sp1p5 -flag no-opt_dead_assignments
+src/auto/func_02029c30.c 2.0/sp1p5 -O4,s
+src/auto/func_0202bdc0.c 2.0/sp1p5 -O4,s
+src/auto/func_0202ecd8.c 2.0/sp1p5 -O2,p
+src/auto/func_02033abc.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0203a488.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0203a52c.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0203a5c4.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0203e45c.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020401cc.c 2.0/sp1p5 -O4,s
+src/auto/func_02041418.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0204978c.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
+src/auto/func_0204a708.c 2.0/sp1p5 -O4,s
+src/auto/func_0204a760.c 2.0/sp1p5 -O4,s
+src/auto/func_0204dc6c.c 2.0/sp1p5 -O4,s
+src/auto/func_0204e890.c 2.0/sp1p5 -O4,s
+src/auto/func_0204f4e0.c 2.0/sp1p5 -O2,p
+src/auto/func_02050370.c 2.0/sp1p5 -O2,p
+src/auto/func_02051244.c 2.0/sp1p5 -O4,s
+src/auto/func_020570d0.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
+src/auto/func_0205b0f4.c 1.2/sp2p3
+src/auto/func_0205b13c.c 1.2/sp2p3
+src/auto/func_020669c8.c 2.0/sp1p5 -O2,p
+src/auto/func_02066a40.c 2.0/sp1p5 -O4,s
+src/auto/func_0206c858.c 2.0/sp1p5 -flag opt_repositioncode
+src/auto/func_02072ca4.c 2.0/sp1p5 -O4,s
+src/auto/func_02072ee0.c 2.0/sp1p5 -O4,s
+src/auto/func_02077e68.c 2.0/sp1p5 -O4,s
+src/auto/func_0207a7dc.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0207a910.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0207ab34.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0208fc50.c 2.0/sp1p5 -O2,p
+src/auto/func_0209fe40.c 2.0/sp1p5 -O2,p
+src/auto/func_020a5ddc.c 2.0/sp1p5 -O2,p
+src/auto/func_020a9578.c 2.0/sp1p5 -O2,p
+src/auto/func_020ae3e4.c 2.0/sp1p5 -O4,s
+src/auto/func_020aea68.c 2.0/sp1p5 -O4,s
+src/auto/func_020b53cc.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
+src/auto/func_020ba888.c 2.0/sp1p5 -O4,s
+src/auto/func_020bb800.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020bb8d4.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020bc708.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020bc918.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020beda4.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020bf18c.c 2.0/sp1p5 -O1,p
+src/auto/func_020c46e0.c 2.0/sp1p5 -O4,s
+src/auto/func_020c4ea0.c 2.0/sp1p5 -O4,s
+src/auto/func_020c562c.c 2.0/sp1p5 -O4,s
+src/auto/func_020c5680.c 2.0/sp1p5 -O4,s
+src/auto/func_020c8b14.c 2.0/sp1p5 -O4,s
+src/auto/func_020c8c58.c 2.0/sp1p5 -O4,s
+src/auto/func_020cbea0.c 2.0/sp1p5 -O4,s
+src/auto/func_020cce2c.c 2.0/sp1p5 -O4,s
+src/auto/func_020cce68.c 2.0/sp1p5 -O4,s
+src/auto/func_020cd05c.c 2.0/sp1p5 -O4,s
+src/auto/func_020cd09c.c 2.0/sp1p5 -O4,s
+src/auto/func_020d462c.c 2.0/sp1p5 -O2,p
+src/auto/func_020dad3c.c 2.0/sp1p5 -O4,s
+src/auto/func_020df70c.c 2.0/sp1p5 -O4,s
+src/auto/func_020df974.c 2.0/sp1p5 -O4,s
+src/auto/func_020e26a8.c 2.0/sp1p5 -O4,s
+src/auto/func_020e2930.c 2.0/sp1p5 -O4,s
+src/auto/func_020ea714.c 1.2/sp2p3
+src/auto/func_020efe34.c 2.0/sp1p5 -O4,s
+src/auto/func_020efed8.c 2.0/sp1p5 -O4,s
+src/auto/func_020f0f88.c 2.0/sp1p5 -O4,s
+src/auto/func_020f40fc.c 2.0/sp1p5 -O4,s
+src/auto/func_020f62d8.c 2.0/sp1p5 -O2,p
+src/auto/func_020f6450.c 2.0/sp1p5 -O4,s
+src/auto/func_020f680c.c 2.0/sp1p5 -O4,s
+src/auto/func_020f6844.c 2.0/sp1p5 -O4,s
+src/auto/func_020f6f1c.c 2.0/sp1p5 -O4,s
+src/auto/func_020f7d40.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020fae24.c 2.0/sp1p5 -O4,s
+src/auto/func_020fae60.c 2.0/sp1p5 -O4,s
+src/auto/func_020fbaa8.c 2.0/sp1p5 -O4,s
+src/auto/func_020fbc7c.c 2.0/sp1p5 -O4,s
+src/auto/func_020fbe7c.c 2.0/sp1p5 -O4,s
+src/auto/func_020fcda0.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020fec3c.c 2.0/sp1p5 -O4,s
+src/auto/func_020fee34.c 2.0/sp1p5 -O4,s
+src/auto/func_020ff260.c 2.0/sp1p5 -O4,s
+src/auto/func_020ff360.c 2.0/sp1p5 -O4,s
+src/auto/func_020ff380.c 2.0/sp1p5 -O4,s
+src/auto/func_02103f1c.c 2.0/sp1p5 -O4,s
+src/auto/func_021040d8.c 2.0/sp1p5 -O4,s
+src/auto/func_021044dc.c 2.0/sp1p5 -O4,s
+src/auto/func_02104b44.c 2.0/sp1p5 -O4,s
+src/auto/func_021050c4.c 2.0/sp1p5 -O4,s
+src/auto/func_021050ec.c 2.0/sp1p5 -O4,s
+src/auto/func_020037d0.c 1.2/sp2p3
+src/auto/func_020055c0.c 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto
+src/auto/func_020064e8.c 1.2/sp3
+src/auto/func_02008384.c 1.2/sp2p3
+src/auto/func_02008668.c 1.2/sp2p3
+src/auto/func_02008b18.c 1.2/sp2p3
+src/auto/func_02008b44.c 1.2/sp2p3
+src/auto/func_02008b70.c 1.2/sp2p3
+src/auto/func_02008bf4.c 1.2/sp2p3
+src/auto/func_02008c54.c 1.2/sp2p3
+src/auto/func_02008c80.c 1.2/sp2p3
+src/auto/func_020097cc.c 1.2/sp2p3
+src/auto/func_02009fb0.c 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto
+src/auto/func_0200a2a4.c 1.2/sp2p3
+src/auto/func_0200a784.c 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto
+src/auto/func_0200e7e8.c 1.2/sp2p3
+src/auto/func_0200f394.c 1.2/sp2p3
+src/auto/func_0200f5dc.c 1.2/sp2p3
+src/auto/func_02010264.c 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto
+src/auto/func_02012264.c 1.2/sp2p3
+src/auto/func_02019d34.c 1.2/sp2p3
+src/auto/func_02019db8.c 1.2/sp3
+src/auto/func_02019e20.c 1.2/sp3
+src/auto/func_02019e94.c 1.2/sp3
+src/auto/func_02019ef0.c 1.2/sp3
+src/auto/func_02019f50.c 1.2/sp2p3
+src/auto/func_0201a7a4.c 1.2/sp2p3
+src/auto/func_0201a88c.c 1.2/sp3
+src/auto/func_0201ec04.c 1.2/sp3
+src/auto/func_020214bc.c 1.2/sp3
+src/auto/func_020224ec.c 1.2/sp3
+src/auto/func_020225e0.c 1.2/sp3
+src/auto/func_02022e24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02022e88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02022f50.c 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
+src/auto/func_02022fb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02023018.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025334.c 1.2/sp3
+src/auto/WaitByLoop.c 2.0/sp1p5 -thumb
