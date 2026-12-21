@@ -1,0 +1,6 @@
+func_01ff8000 kind:function(arm,size=0x58) addr:0x01ff8000
+func_01ff8058 kind:function(arm,size=0x15c) addr:0x01ff8058
+func_01ff81b4 kind:function(thumb,size=0x28) addr:0x01ff81b4
+func_01ff81dc kind:function(thumb,size=0x40) addr:0x01ff81dc
+func_01ff821c kind:function(thumb,size=0x34) addr:0x01ff821c
+func_01ff8250 kind:function(thumb,size=0x74) addr:0x01ff8250
