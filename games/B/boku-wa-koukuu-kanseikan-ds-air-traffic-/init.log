@@ -1,0 +1,7 @@
+[INFO ] Loading ROM from extract/jp/config.yaml
+[WARN ] Local function call from 0x02003730 in ARM9 main to 0x02017a90 goes to middle of function 'func_02017a80' at 0x02017a80, adding an external label symbol
+[WARN ] Local function call from 0x020037d0 in ARM9 main to 0x02017a90 goes to middle of function 'func_02017a80' at 0x02017a80, adding an external label symbol
+[WARN ] Local function call from 0x02003848 in ARM9 main to 0x02017a90 goes to middle of function 'func_02017a80' at 0x02017a80, adding an external label symbol
+[WARN ] Local function call from 0x02013664 in ARM9 main to 0x02017c4c goes to middle of function 'func_02017c40' at 0x02017c40, adding an external label symbol
+[WARN ] Local function call from 0x02015914 in ARM9 main to 0x02017c4c goes to middle of function 'func_02017c40' at 0x02017c40, adding an external label symbol
+[WARN ] Local function call from 0x02017c70 in ARM9 main to 0x02017e9c goes to middle of function 'func_02017e94' at 0x02017e94, adding an external label symbol
