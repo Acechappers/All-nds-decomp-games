@@ -1,0 +1,8 @@
+    .text       start:0x02000000 end:0x020b4c0c kind:code align:32
+    .exception  start:0x020b4c0c end:0x020b89b8 kind:rodata align:1
+    .exceptix   start:0x020b89b8 end:0x020c7ebc kind:rodata align:4
+    .init       start:0x020c7ebc end:0x020c8ce8 kind:code align:4
+    .rodata     start:0x020c8ce8 end:0x020cf14c kind:rodata align:4
+    .ctor       start:0x020cf14c end:0x020cf3ac kind:rodata align:4
+    .data       start:0x020cf3c0 end:0x020d8540 kind:data align:32
+    .bss        start:0x020d8540 end:0x020e2340 kind:bss align:32
