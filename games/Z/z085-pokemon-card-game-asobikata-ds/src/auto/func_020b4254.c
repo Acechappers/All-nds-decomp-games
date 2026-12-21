@@ -1,0 +1,9 @@
+/* compiler: 1.2/sp2p3 -proc arm7tdmi */
+#include "m2c.h"
+
+M2C_UNK func_020b4124(M2C_UNK *);                   /* extern */
+extern M2C_UNK data_020f200c;
+
+void func_020b4254(void) {
+    func_020b4124(&data_020f200c);
+}

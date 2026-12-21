@@ -1,0 +1,8 @@
+#include "m2c.h"
+
+s32 func_02065628(s32 arg0, void *arg1) {
+    if (M2C_FIELD(arg1, u16 *, 4) == 0) {
+        return 1;
+    }
+    return 0;
+}

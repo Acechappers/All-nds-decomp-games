@@ -1,2 +1,149 @@
 # Source files built with another compiler than tools/configure.py MWCC_VERSION
 # <source path> <mwccarm version> [extra flags]
+src/auto/func_02003bc0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201587c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020160c8.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_0201c650.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c720.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c78c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c7d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c850.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c864.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c8a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201c8ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201d744.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201d8b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ec28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ec64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ed84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201f2b4.c 1.2/sp2p3
+src/auto/func_02020938.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02023bbc.c 2.0/sp1p5 -O4,s
+src/auto/func_020252dc.c 2.0/sp1p5 -O1,p
+src/auto/func_02025694.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025eb4.c 1.2/sp2p3
+src/auto/func_0202671c.c 2.0/sp1p5 -O4,s
+src/auto/func_02027324.c 2.0/sp1p5 -O4,s
+src/auto/func_02027b5c.c 2.0/sp1p5 -O4,s
+src/auto/func_02027bb0.c 2.0/sp1p5 -O4,s
+src/auto/func_020288d8.c 2.0/sp1p5 -O4,s
+src/auto/func_0202bec8.c 2.0/sp1p5 -proc arm7tdmi
+src/auto/func_0202cd60.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202cfbc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202cfcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202d3fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202d40c.c 2.0/sp1p5 -O4,s
+src/auto/func_0202e2d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202e2e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202e2f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202e744.c 2.0/sp1p5 -O4,s
+src/auto/func_0202ee2c.c 2.0/sp1p5 -O4,s
+src/auto/func_02031e94.c 2.0/sp1p5 -O4,s
+src/auto/func_02034ac4.c 2.0/sp1p5 -O4,s
+src/auto/func_02035084.c 2.0/sp1p5 -O4,s
+src/auto/func_0203bb40.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02040444.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02040490.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02041b4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204bd24.c 1.2/sp2p3
+src/auto/func_0204d79c.c 2.0/sp1p5 -O4,s
+src/auto/func_0204d7cc.c 1.2/sp2p3
+src/auto/func_0204d828.c 1.2/sp2p3
+src/auto/func_0204dfb4.c 2.0/sp1p5 -O4,s
+src/auto/func_0204f5ac.c 1.2/sp2p3
+src/auto/func_02051034.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020516d8.c 2.0/sp1p5 -pid
+src/auto/func_02052ce8.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02056800.c 2.0/sp1p5 -O4,s
+src/auto/func_02056848.c 2.0/sp1p5 -O4,s
+src/auto/func_020570e8.c 2.0/sp1p5 -O4,s
+src/auto/func_02057310.c 2.0/sp1p5 -proc arm7tdmi
+src/auto/func_020586bc.c 2.0/sp1p5 -O4,s
+src/auto/func_0205e7e8.c 2.0/sp1p5 -O4,s
+src/auto/func_0205e8b4.c 2.0/sp1p5 -O4,s
+src/auto/func_0205e8ec.c 2.0/sp1p5 -O4,s
+src/auto/func_02062324.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_02066d3c.c 2.0/sp1p5 -O4,s
+src/auto/func_02066f04.c 2.0/sp1p5 -O4,s
+src/auto/func_02066fe0.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
+src/auto/func_020671e4.c 2.0/sp1p5 -O4,s
+src/auto/func_02067220.c 2.0/sp1p5 -O4,s
+src/auto/func_0206733c.c 2.0/sp1p5 -O4,s
+src/auto/func_02067378.c 2.0/sp1p5 -O4,s
+src/auto/func_02068c7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206a61c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206eb98.c 2.0/sp1p5 -O4,s
+src/auto/func_0207083c.c 1.2/sp2p3
+src/auto/func_020713a8.c 1.2/sp2p3
+src/auto/func_020713f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02071b7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02072e6c.c 2.0/sp1p5 -O4,s
+src/auto/func_020730bc.c 2.0/sp1p5 -pid
+src/auto/func_02073748.c 2.0/sp1p5 -O4,s
+src/auto/func_02076c20.c 2.0/sp1p5 -O2,p
+src/auto/func_02076dcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02076de0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207a0d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207ad48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207ad58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207ae68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b86c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d7bc.c 2.0/sp1p5 -O4,s
+src/auto/func_0207e148.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_02080320.c 2.0/sp1p5 -O4,s
+src/auto/func_02080444.c 2.0/sp1p5 -O4,s
+src/auto/func_020815a0.c 2.0/sp1p5 -O4,s
+src/auto/func_02081958.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_020819c8.c 2.0/sp1p5 -O4,s
+src/auto/func_02081a14.c 2.0/sp1p5 -O4,s
+src/auto/func_02081df0.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_02081e60.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_02086038.c 2.0/sp1p5 -proc arm7tdmi
+src/auto/func_02089278.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208a110.c 1.2/sp2p3
+src/auto/func_02090338.c 2.0/sp1p5 -O1,p
+src/auto/func_0209144c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092848.c 2.0/sp1p5 -O1,p
+src/auto/func_020941d0.c 2.0/sp1p5 -flag no-opt_rebuildlogicals
+src/auto/func_020a7460.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020abb14.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
+src/auto/func_020adc30.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020adec0.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_020af8c0.c 1.2/sp2p3
+src/auto/func_020b1010.c 1.2/sp2p3
+src/auto/func_020b104c.c 1.2/sp2p3
+src/auto/func_020b1088.c 1.2/sp2p3
+src/auto/func_020b4014.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4028.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4084.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4098.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b40ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b40c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b41e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b41f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4254.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4268.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b427c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4290.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b42a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ba4cc.c 2.0/sp1p5 -O4,s
+src/auto/func_020ba7a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ba7c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bca20.c 2.0/sp1p5 -flag opt_repositioncode
+src/auto/func_020bda08.c 2.0/sp1p5 -O4,s
+src/auto/func_020bdfb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bdfc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020be6b8.c 2.0/sp1p5 -O4,s
+src/auto/func_020bf528.c 2.0/sp1p5 -O2,p
+src/auto/func_020c03b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c03d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c0828.c 1.2/sp2p3
+src/auto/func_020c1ad4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c301c.c 2.0/sp1p5 -O4,s
+src/auto/func_020af808.c 2.0/sp1p5 -O4,s
+src/auto/func_020b8dd8.c 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
+src/auto/func_020ba1ac.c 2.0/sp1p5 -O2,s
+src/auto/func_020ba2cc.c 2.0/sp1p5 -O3,s
+src/auto/func_020bd2cc.c 2.0/sp1p5 -O2,p
+src/auto/func_020d091c.c 1.2/sp2p3
+src/auto/WaitByLoop.c 2.0/sp1p5 -thumb

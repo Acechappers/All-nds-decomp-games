@@ -1,0 +1,8 @@
+/* compiler: 1.2/sp2p3 -proc arm7tdmi */
+#include "m2c.h"
+
+M2C_UNK func_02016394(s32, s32);                    /* extern */
+
+void func_0201c7d0(void *arg0, void *arg1) {
+    func_02016394(M2C_FIELD(arg0, s32 *, 8), M2C_FIELD(arg1, s32 *, 0x24));
+}
