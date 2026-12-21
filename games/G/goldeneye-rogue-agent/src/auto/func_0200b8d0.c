@@ -1,0 +1,7 @@
+#include "m2c.h"
+
+M2C_UNK func_0200c104(s32, M2C_UNK, M2C_UNK);       /* extern */
+
+void func_0200b8d0(M2C_UNK arg0) {
+    func_0200c104(0x027FFCF4, arg0, 6);
+}

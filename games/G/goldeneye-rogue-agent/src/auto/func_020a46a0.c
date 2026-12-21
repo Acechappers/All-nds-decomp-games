@@ -1,0 +1,13 @@
+/* compiler: 1.2/sp2p3  */
+#include "m2c.h"
+
+M2C_UNK func_0202439c();                            /* extern */
+M2C_UNK func_02043bc0(M2C_UNK);                     /* extern */
+
+void func_020a46a0(M2C_UNK arg0, s32 arg1) {
+    if (arg1 == 0) {
+        return;
+    }
+    func_0202439c();
+    func_02043bc0(arg0);
+}
