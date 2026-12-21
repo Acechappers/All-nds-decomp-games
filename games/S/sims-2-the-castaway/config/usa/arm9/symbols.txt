@@ -1922,7 +1922,7 @@ func_0205f10c kind:function(arm,size=0x14) addr:0x0205f10c
 func_0205f120 kind:function(arm,size=0x4) addr:0x0205f120
 func_0205f124 kind:function(arm,size=0xfc) addr:0x0205f124
 func_0205f220 kind:function(arm,size=0x94) addr:0x0205f220
-func_0205f2b4 kind:function(arm,size=0x14) addr:0x0205f2b4
+_ZN7Battles4Save22InitialiseSaveChecksumEPj kind:function(arm,size=0x14) addr:0x0205f2b4
 func_0205f2c8 kind:function(arm,size=0x37c) addr:0x0205f2c8
 func_0205f644 kind:function(arm,size=0x54) addr:0x0205f644
 func_0205f698 kind:function(arm,size=0x1c) addr:0x0205f698
@@ -2609,10 +2609,10 @@ func_02079f5c kind:function(arm,size=0x4) addr:0x02079f5c
 func_02079f60 kind:function(arm,size=0x34) addr:0x02079f60
 func_02079f94 kind:function(arm,size=0x34) addr:0x02079f94
 func_02079fc8 kind:function(arm,size=0x48) addr:0x02079fc8
-func_0207a010 kind:function(arm,size=0x38) addr:0x0207a010
+_Z24EnableSpecificInterruptsj kind:function(arm,size=0x38) addr:0x0207a010
 func_0207a048 kind:function(arm,size=0x34) addr:0x0207a048
-func_0207a07c kind:function(arm,size=0x4c) addr:0x0207a07c
-func_0207a0c8 kind:function(arm,size=0x4c) addr:0x0207a0c8
+_Z24SetTimerOverflowCallbackiPFviEi kind:function(arm,size=0x4c) addr:0x0207a07c
+_Z24SetDMACompletionCallbackiPFviEi kind:function(arm,size=0x4c) addr:0x0207a0c8
 func_0207a114 kind:function(arm,size=0x90) addr:0x0207a114
 func_0207a1a4 kind:function(arm,size=0x18) addr:0x0207a1a4
 func_0207a1bc kind:function(arm,size=0xc) addr:0x0207a1bc
@@ -2626,11 +2626,11 @@ func_0207a290 kind:function(arm,size=0x18) addr:0x0207a290
 func_0207a2a8 kind:function(arm,size=0x18) addr:0x0207a2a8
 func_0207a2c0 kind:function(arm,size=0x20) addr:0x0207a2c0
 func_0207a2e0 kind:function(arm,size=0x20) addr:0x0207a2e0
-func_0207a300 kind:function(arm,size=0x80) addr:0x0207a300
+_Z22TryLockGamecardBusLocktP15GamecardBusLockPFvvEb kind:function(arm,size=0x80) addr:0x0207a300
 func_0207a380 kind:function(arm,size=0x10) addr:0x0207a380
 func_0207a390 kind:function(arm,size=0x90) addr:0x0207a390
 func_0207a420 kind:function(arm,size=0x10) addr:0x0207a420
-func_0207a430 kind:function(arm,size=0x54) addr:0x0207a430
+_Z19LockGamecardBusLocktP15GamecardBusLockPFvvEb kind:function(arm,size=0x54) addr:0x0207a430
 func_0207a484 kind:function(arm,size=0xf0) addr:0x0207a484
 func_0207a574 kind:function(arm,size=0x8) addr:0x0207a574
 func_0207a57c kind:function(arm,size=0x38) addr:0x0207a57c
@@ -2923,8 +2923,8 @@ func_0208417c kind:function(arm,size=0x10) addr:0x0208417c
 func_0208418c kind:function(arm,size=0x50) addr:0x0208418c
 func_020841dc kind:function(arm,size=0x34) addr:0x020841dc
 func_02084210 kind:function(arm,size=0x8) addr:0x02084210
-func_02084218 kind:function(arm,size=0x8c) addr:0x02084218
-func_020842a4 kind:function(arm,size=0x8c) addr:0x020842a4
+_Z20__DecodeSignedNumberPcPl kind:function(arm,size=0x8c) addr:0x02084218
+_Z22__DecodeUnsignedNumberPcPm kind:function(arm,size=0x8c) addr:0x020842a4
 func_02084330 kind:function(arm,size=0x64) addr:0x02084330
 func_02084394 kind:function(arm,size=0x108) addr:0x02084394
 func_0208449c kind:function(arm,size=0x1c) addr:0x0208449c
@@ -2955,10 +2955,10 @@ func_02085a68 kind:function(arm,size=0x34) addr:0x02085a68
 func_02085a9c kind:function(arm,size=0x38) addr:0x02085a9c
 func_02085ad4 kind:function(arm,size=0x4) addr:0x02085ad4
 func_02085ad8 kind:function(arm,size=0x1c) addr:0x02085ad8
-.L_02085adc kind:label(arm) addr:0x02085adc local
+lbl_02085adc kind:label(arm) addr:0x02085adc
 func_02085af4 kind:function(arm,size=0x20) addr:0x02085af4
 func_02085b14 kind:function(arm,size=0x1b0) addr:0x02085b14
-func_02085cc4 kind:function(arm,size=0x5c) addr:0x02085cc4
+_Z15__PopStackFrameP12ThrowContextP13ExceptionInfo kind:function(arm,size=0x5c) addr:0x02085cc4
 func_02085d20 kind:function(arm,size=0xa0) addr:0x02085d20
 func_02085dc0 kind:function(arm,size=0x20) addr:0x02085dc0
 func_02085de0 kind:function(arm,size=0x30) addr:0x02085de0
@@ -2973,7 +2973,7 @@ func_02087208 kind:function(arm,size=0x460) addr:0x02087208
 func_02087668 kind:function(arm,size=0x48) addr:0x02087668
 func_020876b0 kind:function(arm,size=0x388) addr:0x020876b0
 func_02087a38 kind:function(arm,size=0x9c) addr:0x02087a38
-func_02087ad4 kind:function(arm,size=0x8c) addr:0x02087ad4
+_deq kind:function(arm,size=0x8c) addr:0x02087ad4
 func_02087b60 kind:function(arm,size=0x238) addr:0x02087b60
 func_02087d98 kind:function(arm,size=0x38) addr:0x02087d98
 func_02087dd0 kind:function(arm,size=0x38) addr:0x02087dd0
@@ -2989,10 +2989,10 @@ func_020887cc kind:function(arm,size=0x1ec) addr:0x020887cc
 func_02088cb8 kind:function(arm,size=0x448) addr:0x02088cb8
 func_02089100 kind:function(arm,size=0x1c0) addr:0x02089100
 .L_02089110 kind:label(arm) addr:0x02089110
-func_020892c0 kind:function(arm,size=0x48) addr:0x020892c0
+_ll_udiv kind:function(arm,size=0x48) addr:0x020892c0
 .L_020892cc kind:label(arm) addr:0x020892cc
 func_02089308 kind:function(arm,size=0x20c) addr:0x02089308
-func_02089514 kind:function(arm,size=0x1e4) addr:0x02089514
+_u32_div_f kind:function(arm,size=0x1e4) addr:0x02089514
 .L_0208951c kind:label(arm) addr:0x0208951c
 func_020896f8 kind:function(arm,size=0x28) addr:0x020896f8
 func_02089720 kind:function(arm,size=0x34) addr:0x02089720
@@ -3290,7 +3290,7 @@ func_0209082c kind:function(arm,size=0xc) addr:0x0209082c
 func_02090838 kind:function(arm,size=0x14) addr:0x02090838
 func_0209084c kind:function(arm,size=0x10) addr:0x0209084c
 func_0209085c kind:function(arm,size=0x24) addr:0x0209085c
-func_02090880 kind:function(arm,size=0xc) addr:0x02090880
+_ZN12CFontManager10setSpacingEii kind:function(arm,size=0xc) addr:0x02090880
 func_0209088c kind:function(arm,size=0x6c) addr:0x0209088c
 func_020908f8 kind:function(arm,size=0x70) addr:0x020908f8
 func_02090968 kind:function(arm,size=0x48) addr:0x02090968
@@ -5963,3 +5963,4 @@ data_020d6c80 kind:bss addr:0x020d6c80
 data_020d7080 kind:bss addr:0x020d7080
 data_020d708c kind:bss addr:0x020d708c
 data_020d7090 kind:bss addr:0x020d7090
+data_020c49a0 kind:bss addr:0x020c49a0

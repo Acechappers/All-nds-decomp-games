@@ -1,0 +1,65 @@
+/* compiler: 1.2/sp2p3  */
+/* func_020139c8 from code-lyoko/src/auto/func_020139c8.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef signed char s8;
+typedef long s32;
+typedef s32 M2C_UNK;
+extern M2C_UNK func_0207a8a4(M2C_UNK);
+extern M2C_UNK func_0207b398(s32 *, M2C_UNK);
+extern M2C_UNK func_0207b3d0(s32 *, M2C_UNK);
+extern M2C_UNK func_0207b3f4();
+extern s32 func_0207c148();
+extern M2C_UNK func_0207c15c(s32);
+extern M2C_UNK func_0207c1b8(M2C_UNK);
+extern s32 func_0207c498(M2C_UNK, s32 *, M2C_UNK);
+extern s32 func_0207c54c(M2C_UNK, M2C_UNK);
+s32 func_02075174(void *arg0, s32 *arg1, s32 arg2) {
+    s32 *temp_r10;
+    s32 temp_r0;
+    s32 temp_r10_2;
+    s32 var_r4;
+
+    var_r4 = arg2;
+    if (!((*(volatile s32 *) ((s8 *) (arg0) + (0x114))) & 2)) {
+        (*(volatile s32 *) ((s8 *) (arg0) + (0x114))) = (s32) ((*(volatile s32 *) ((s8 *) (arg0) + (0x114))) | 2);
+        if (func_0207c54c(0xB, 1) == 0) {
+            do {
+                func_0207c1b8(0x64);
+            } while (func_0207c54c(0xB, 1) == 0);
+        }
+        func_02075174(arg0, ((void *) 0), 1);
+    }
+    func_0207b3d0((*(s32 **) ((s8 *) (arg0) + (0))), 0x60);
+    func_0207b3f4();
+loop_6:
+    (*(s32 **) ((s8 *) (arg0) + (4)))             = arg1;
+    (*(volatile s32 *) ((s8 *) (arg0) + (0x114))) = (s32) ((*(volatile s32 *) ((s8 *) (arg0) + (0x114))) | 0x20);
+    do {
+
+    } while (func_0207c498(0xB, arg1, 1) < 0);
+    if (arg1 == ((void *) 0)) {
+        temp_r10 = (*(s32 **) ((s8 *) (arg0) + (0)));
+        do {
+
+        } while (func_0207c498(0xB, temp_r10, 1) < 0);
+    }
+    temp_r10_2 = func_0207c148();
+    if ((*(volatile s32 *) ((s8 *) (arg0) + (0x114))) & 0x20) {
+        do {
+            func_0207a8a4(0);
+        } while ((*(volatile s32 *) ((s8 *) (arg0) + (0x114))) & 0x20);
+    }
+    func_0207c15c(temp_r10_2);
+    func_0207b398((*(s32 **) ((s8 *) (arg0) + (0))), 0x60);
+    temp_r0 = *(*(s32 **) ((s8 *) (arg0) + (0)));
+    if (temp_r0 == 4) {
+        var_r4 -= 1;
+        if (var_r4 > 0) {
+            goto loop_6;
+        }
+    }
+    if (temp_r0 == 0) {
+        return 1;
+    }
+    return 0;
+}
