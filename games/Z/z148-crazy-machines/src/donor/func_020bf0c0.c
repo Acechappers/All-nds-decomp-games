@@ -1,0 +1,64 @@
+/* compiler: 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto */
+/* func_0202e400 from simcity-creator/src/donor/func_0202e400.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef signed char s8;
+typedef struct NNSG2dCharWidths {
+    s8 left;
+    u8 glyphWidth;
+    s8 charWidth;
+} NNSG2dCharWidths;
+typedef struct NNSG2dFontCodeMap {
+    u16 ccodeBegin;
+    u16 ccodeEnd;
+    u16 mappingMethod;
+    u16 reserved;
+    struct NNSG2dFontCodeMap *pNext;
+    u16 mapInfo[];
+} NNSG2dFontCodeMap;
+typedef struct NNSG2dFontGlyph {
+    u8 cellWidth;
+    u8 cellHeight;
+    u16 cellSize;
+    s8 baselinePos;
+    u8 maxCharWidth;
+    u8 bpp;
+    u8 flags;
+    u8 glyphTable[];
+} NNSG2dFontGlyph;
+typedef struct NNSG2dFontWidth {
+    u16 indexBegin;
+    u16 indexEnd;
+    struct NNSG2dFontWidth *pNext;
+    NNSG2dCharWidths widthTable[];
+} NNSG2dFontWidth;
+typedef struct NNSG2dFontInformation {
+    u8 fontType;
+    s8 linefeed;
+    u16 alterCharIndex;
+    NNSG2dCharWidths defaultWidth;
+    u8 encoding;
+    NNSG2dFontGlyph *pGlyph;
+    NNSG2dFontWidth *pWidth;
+    NNSG2dFontCodeMap *pMap;
+} NNSG2dFontInformation;
+typedef u16 (*NNSiG2dSplitCharCallback)(const void **ppChar);
+typedef struct NNSG2dFont {
+    NNSG2dFontInformation *pRes;
+    NNSiG2dSplitCharCallback cbCharSpliter;
+} NNSG2dFont;
+extern int func_020bf014(const NNSG2dFont *pFont, int hSpace, const void *str, const void **pPos);
+extern int func_020bf014(const NNSG2dFont *pFont, int hSpace, const void *str, const void **pPos);
+int func_020bf0c0(const NNSG2dFont *pFont, int hSpace, const void *txt) {
+    int width = 0;
+
+    while (txt != ((void *) 0)) {
+        const int line_width = func_020bf014(pFont, hSpace, txt, &txt);
+        if (line_width > width) {
+            width = line_width;
+        }
+    }
+
+    return width;
+}
