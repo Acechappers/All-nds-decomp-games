@@ -10,7 +10,7 @@
     python nds.py build GAME               configure + ninja (downloads dsd, objdiff, the compilers the first time)
     python nds.py match GAME ARGS...       tools/match.py for the game: status, worklist, check FUNC, verify, progress
     python nds.py new ROM.nds [...]        start a game that is not here yet (tools/new_game.py)
-    python nds.py readme                   rewrite the table of games in README.md (from the games on your disk)
+    python nds.py readme [data.json]       rewrite the games in README.md + README.fr.md (progress tracker data)
 
 GAME is the folder name (heroes-of-mana) or a game code (AHEP).
 """
@@ -21,6 +21,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
@@ -227,42 +228,99 @@ def cmd_new(args):
     sys.exit(subprocess.run([sys.executable, str(TOOLS / "new_game.py"), *args], cwd=REPO).returncode)
 
 
+TRACKER = "https://liolu.github.io/All-nds-decomp-games/"
+README_TEXT = {
+    "README.md": {
+        "summary": "**{fn}** functions matched of {tfn} · **{code}** of all code · **{started}** games with matched code"
+                   " · **{full}** at 100%",
+        "head": "| Game | Code matched | Functions | Data | Pages |",
+        "more": "All {n} games with matched code",
+        "setup": "{n} games set up, no matched code yet",
+        "own": "own repository",
+        "of": "of",
+        "tracker": "history",
+        "built": "Numbers of the [progress tracker]({url}) on {date} (`python nds.py readme` rewrites this part).",
+    },
+    "README.fr.md": {
+        "summary": "**{fn}** fonctions matchées sur {tfn} · **{code}** de tout le code · **{started}** jeux avec du"
+                   " code matché · **{full}** à 100 %",
+        "head": "| Jeu | Code matché | Fonctions | Données | Pages |",
+        "more": "Les {n} jeux avec du code matché",
+        "setup": "{n} jeux installés, sans code matché pour l'instant",
+        "own": "dépôt à part",
+        "of": "sur",
+        "tracker": "historique",
+        "built": "Chiffres du [suivi d'avancement]({url}) au {date} (`python nds.py readme` réécrit cette partie).",
+    },
+}
+
+
+def bar(v: float, width: int = 10) -> str:
+    full = round(v / 100 * width)
+    if 0 < v < 100:
+        full = min(width - 1, max(1, full))
+    return "`" + "▰" * full + "▱" * (width - full) + "`"
+
+
 def cmd_readme(args):
-    """The table between <!-- games:start --> and <!-- games:end --> in README.md."""
-    rows = []
-    names = {}  # folder -> catalogue title without the (Region) (Languages) parts
-    for e in catalog():
-        if e.get("folder", "").startswith("games/") and e["folder"] not in names:
-            names[e["folder"]] = re.sub(r"\s*\((?:[^)]*,[^)]*|USA|Europe|Japan|Korea|France|Germany|Spain|Italy|"
-                                        r"Australia|Netherlands|China|World|En|Ja|Fr|De|Es|It)\)", "", e["title"])
-    for rel in tracked_games():
-        d = REPO / rel
-        readme = d / "README.md"
-        text = readme.read_text(encoding="utf-8", errors="replace") if readme.exists() else ""
-        title = names.get(rel) or (re.match(r"#\s*(.+?) decompilation", text) or [None, rel.rsplit("/", 1)[1]])[1]
-        code = re.search(r"game code `(\w{4})`", text)
-        m = re.search(r"\*\*([\d.]+)%\*\* of the code matched(?: · data ([\d.]+)%)?(?: · (\d+)/(\d+) functions)?", text)
-        pct = float(m.group(1)) if m else 0.0
-        rows.append((pct, title, code.group(1) if code else "", m, rel))
-    rows.sort(key=lambda r: (-r[0], r[1].lower()))
-    lines = ["| Game | Code | Code matched | Data | Functions | Progress page |", "|---|---|---|---|---|---|"]
-    for pct, title, code, m, rel in rows:
-        data = f"{m.group(2)}%" if m and m.group(2) else ""
-        fn = f"{m.group(3)}/{m.group(4)}" if m and m.group(3) else ""
-        bm = bytematch_link(REPO / rel)
-        lines.append(f"| [{title}]({rel}) | {code} | {pct:.2f}% | {data} | {fn} | {bm} |" if m else
-                     f"| [{title}]({rel}) | {code} | set up | | | {bm} |")
-    for slug, (title, url) in ELSEWHERE.items():
-        bm = f"[ByteMatch](https://bytematch.dev/{ELSEWHERE_BYTEMATCH[slug]})" if slug in ELSEWHERE_BYTEMATCH else ""
-        lines.append(f"| [{title}]({url}) (own repository) | | | | | {bm} |")
-    started = sum(1 for r in rows if r[3])
-    head = f"{len(rows)} games in this repository ({started} with matched code), {len(ELSEWHERE)} in their own repository."
-    block = "<!-- games:start -->\n" + head + "\n\n" + "\n".join(lines) + "\n<!-- games:end -->"
-    p = REPO / "README.md"
-    text = p.read_text(encoding="utf-8")
-    text = re.sub(r"<!-- games:start -->.*?<!-- games:end -->", lambda _: block, text, flags=re.S)
-    p.write_text(text, encoding="utf-8", newline="\n")
-    print(head)
+    """The part between <!-- games:start --> and <!-- games:end --> in README.md and README.fr.md, from the data of
+    the progress tracker (the committed progress/report.json.gz of every game): `readme [data.json]`."""
+    import json
+    import urllib.request
+    if args:
+        data = json.loads(Path(args[0]).read_text(encoding="utf-8"))
+    else:
+        with urllib.request.urlopen(TRACKER + "data.json", timeout=60) as r:
+            data = json.load(r)
+    games = data["games"]
+    for g in games:  # No-Intro "Sims 2, The" -> "The Sims 2" (data.json written before tracker.py did it)
+        g["title"] = re.sub(r"^(.+?), (The|A|An)\b(.*)$", r"\2 \1\3", g["title"])
+    rep = [g for g in games if g["history"]]
+    pct = lambda a, b: 100 * a / b if b else 0.0
+    tot = lambda k: sum(g.get(k, 0) for g in rep)
+    started = sorted((g for g in rep if g["matched_code"] > 0),
+                     key=lambda g: (-pct(g["matched_code"], g["total_code"]), g["title"].lower()))
+    idle = sorted((g for g in games if g not in started), key=lambda g: g["title"].lower())
+    date = time.strftime("%Y-%m-%d", time.gmtime(data["generated"]))
+    for name, t in README_TEXT.items():
+        def link(g):
+            url = f"https://github.com/{g['repo']}" + (f"/tree/main/{g['path']}" if g.get("path") else "")
+            if not g.get("external"):
+                url = g["path"]
+            return f"[{g['title']}]({url})" + (f" <sub>({t['own']})</sub>" if g.get("external") else "")
+
+        def row(g):
+            c = pct(g["matched_code"], g["total_code"])
+            done = " ✅" if g["matched_code"] >= g["total_code"] else ""
+            pages = f"[📈&nbsp;{t['tracker']}]({TRACKER}?game={g['slug']})" + (
+                f"<br>[ByteMatch]({g['bytematch']})" if g.get("bytematch") else "")
+            where = " · ".join(x for x in (g["region"], g["code"]) if x)
+            return (f"| **{link(g)}**{done}<br><sub>{where}</sub> | **{c:.2f}%**<br>{bar(c)} | "
+                    f"{g['matched_functions']:,}<br><sub>{t['of']} {g['total_functions']:,}</sub> | "
+                    f"{pct(g['matched_data'], g['total_data']):.1f}% | {pages} |")
+
+        table = [t["head"], "|:---|:---|---:|---:|:---|"]
+        lines = [t["summary"].format(fn=f"{tot('matched_functions'):,}", tfn=f"{tot('total_functions'):,}",
+                                     code=f"{pct(tot('matched_code'), tot('total_code')):.2f}%",
+                                     started=len(started),
+                                     full=sum(1 for g in started if g["matched_code"] >= g["total_code"])),
+                 "", *table, *map(row, started[:15]), ""]
+        if len(started) > 15:
+            lines += ["<details>", f"<summary><b>{t['more'].format(n=len(started))}</b></summary>", "",
+                      *table, *map(row, started), "", "</details>", ""]
+        lines += ["<details>", f"<summary>{t['setup'].format(n=len(idle))}</summary>", "",
+                  " · ".join(link(g) + (f" <sub>{g['region']}</sub>" if g["region"] else "") for g in idle), "",
+                  "</details>", "",
+                  "<sub>" + t["built"].format(url=TRACKER, date=date) + "</sub>"]
+        block = "<!-- games:start -->\n" + "\n".join(lines) + "\n<!-- games:end -->"
+        p = REPO / name
+        text = p.read_text(encoding="utf-8")
+        if "<!-- games:start -->" not in text:
+            print(f"{name}: no <!-- games:start --> marker, skipped")
+            continue
+        text = re.sub(r"<!-- games:start -->.*?<!-- games:end -->", lambda _: block, text, flags=re.S)
+        p.write_text(text, encoding="utf-8", newline="\n")
+        print(f"{name}: {len(started)} games with matched code, {len(idle)} without")
 
 
 COMMANDS = {"list": cmd_list, "search": cmd_search, "get": cmd_get, "drop": cmd_drop, "setup": cmd_setup,

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All NDS decomp games — progress</title>
+<meta name="description" content="Progress of every Nintendo DS matching decompilation of liolu/All-nds-decomp-games, read from the committed objdiff reports.">
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f6f6f4;
+  --surface-1: #ffffff;
+  --border: #e3e3e0;
+  --grid: #ececea;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --series-1: #257de0;
+  --series-1-soft: #cce3fd;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --good: #008a17;
+  --track: #ececea;
+  --link: #1b64be;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111;
+    --surface-1: #191919;
+    --border: #2e2e2e;
+    --grid: #262626;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --series-1: #338ced;
+    --series-1-soft: #0e3d7e;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --good: #0aac23;
+    --track: #2a2a2a;
+    --link: #6aabf1;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e; --grid: #262626;
+  --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --series-1: #338ced; --series-1-soft: #0e3d7e; --series-2: #e76624; --series-3: #00a888;
+  --good: #0aac23; --track: #2a2a2a; --link: #6aabf1;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body.viz-root { background: var(--surface-0); color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); margin: 0; max-width: 720px; }
+.theme { background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 6px; padding: 5px 10px; cursor: pointer; font: inherit; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 22px 0; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tile .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .l { color: var(--text-secondary); font-size: 12.5px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 18px; }
+.card h2 { font-size: 15px; margin: 0 0 2px; }
+.card .note { color: var(--text-secondary); font-size: 12.5px; margin: 0 0 10px; }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.axis text { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.gridline { stroke: var(--grid); stroke-width: 1; }
+.tip { position: absolute; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 6px; padding: 6px 9px; font-size: 12px; white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12); display: none; z-index: 5; font-variant-numeric: tabular-nums; }
+.tip b { font-weight: 600; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.controls input[type=search] { flex: 1 1 240px; padding: 7px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-0); color: var(--text-primary); font: inherit; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.seg button { background: transparent; border: 0; padding: 6px 11px; color: var(--text-secondary); cursor: pointer; font: inherit; }
+.seg button.on { background: var(--series-1); color: #fff; }
+.count { color: var(--text-secondary); font-size: 12.5px; margin-left: auto; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 8px; text-align: left; border-bottom: 1px solid var(--grid); vertical-align: middle; }
+th { font-size: 12px; color: var(--text-secondary); font-weight: 600; cursor: pointer; user-select: none; white-space: nowrap; }
+th.sorted::after { content: " ▼"; font-size: 9px; }
+th.sorted.asc::after { content: " ▲"; }
+th.num, td.num { text-align: right; white-space: nowrap; }
+tr.game { cursor: pointer; }
+tr.game:hover td { background: var(--surface-0); }
+td.title { min-width: 220px; }
+td.title .t { font-weight: 550; }
+td.title .m { color: var(--text-secondary); font-size: 12px; }
+.tag { display: inline-block; font-size: 10.5px; border: 1px solid var(--border); border-radius: 4px; padding: 0 4px;
+  color: var(--text-secondary); margin-left: 4px; vertical-align: 1px; }
+.bar { display: flex; align-items: center; gap: 8px; min-width: 150px; }
+.bar .track { flex: 1; height: 8px; background: var(--track); border-radius: 4px; overflow: hidden; }
+.bar .fill { height: 100%; background: var(--series-1); border-radius: 4px; }
+.bar.data .fill { background: var(--series-3); }
+.bar.done .fill { background: var(--good); }
+.bar .pct { width: 54px; text-align: right; font-size: 12.5px; }
+.muted { color: var(--text-secondary); }
+tr.detail td { background: var(--surface-0); padding: 12px 14px 16px; }
+.detail-head { display: flex; gap: 18px; flex-wrap: wrap; font-size: 12.5px; margin-bottom: 6px; }
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--text-secondary); margin: 4px 0 6px; }
+.legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 5px; }
+footer { color: var(--text-secondary); font-size: 12px; margin-top: 18px; }
+.spark { width: 90px; height: 22px; display: block; }
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <header>
+    <div>
+      <h1>All NDS decomp games</h1>
+      <p class="sub">Progress of every matching decompilation of
+        <a href="https://github.com/liolu/All-nds-decomp-games">liolu/All-nds-decomp-games</a> (and the games kept in
+        their own repository). Each number is read from the game's committed <code>progress/report.json.gz</code>
+        (objdiff), and its history from the git history of that file: no number is written by hand.</p>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">◐ Theme</button>
+  </header>
+
+  <section class="tiles" id="tiles" aria-label="Totals"></section>
+
+  <section class="card">
+    <h2>Matched functions, every game together</h2>
+    <p class="note">Sum over all games of the matched functions in each game's latest report at that date.</p>
+    <div class="chart" id="overall"></div>
+  </section>
+
+  <section class="card">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search a game, a game code (AHEP), a region…" aria-label="Search">
+      <div class="seg" id="filter" role="group" aria-label="Which games">
+        <button data-f="started" class="on">With matched code</button>
+        <button data-f="report">With a report</button>
+        <button data-f="all">All</button>
+      </div>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="tablewrap">
+      <table id="table">
+        <thead><tr>
+          <th data-k="title">Game</th>
+          <th data-k="code">Code</th>
+          <th data-k="codepct" class="sorted">Code matched</th>
+          <th data-k="fnpct">Functions</th>
+          <th data-k="datapct">Data</th>
+          <th data-k="trend">Last 30 days</th>
+          <th data-k="updated" class="num">Report</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <footer id="foot"></footer>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const tip = $("#tip");
+const fmt = n => n.toLocaleString("en-US");
+const pct = (a, b) => b > 0 ? 100 * a / b : 0;
+const p2 = v => v.toFixed(2) + "%";
+const day = ts => new Date(ts * 1000).toISOString().slice(0, 10);
+const DAY = 86400;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"}[c]));
+const kib = b => b >= 1048576 ? (b / 1048576).toFixed(2) + " MiB" : (b / 1024).toFixed(1) + " KiB";
+
+// Theme toggle: the stamp wins over the OS setting both ways
+(function () {
+  const saved = localStorage.getItem("theme");
+  if (saved) document.documentElement.dataset.theme = saved;
+  $("#theme").onclick = () => {
+    const dark = document.documentElement.dataset.theme
+      ? document.documentElement.dataset.theme === "dark"
+      : matchMedia("(prefers-color-scheme: dark)").matches;
+    const t = dark ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+    localStorage.setItem("theme", t);
+    render();
+  };
+})();
+
+function showTip(html, x, y, box) {
+  tip.innerHTML = html;
+  tip.style.display = "block";
+  const r = box.getBoundingClientRect();
+  let left = r.left + window.scrollX + x + 14, top = r.top + window.scrollY + y - 10;
+  const w = tip.offsetWidth;
+  if (left + w > window.scrollX + document.documentElement.clientWidth - 8) left -= w + 28;
+  tip.style.left = left + "px";
+  tip.style.top = top + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+
+/* Line chart with one y axis (0..max), a crosshair and a tooltip.
+   series: [{name, color, pts: [[t, v]], step}] ; fmtY for axis, tipFn(t, values) for the tooltip */
+function lineChart(el, series, {height = 220, yMax, fmtY = v => v, tipFn, area = false} = {}) {
+  const W = el.clientWidth || 800, H = height, m = {l: 54, r: 14, t: 10, b: 24};
+  const all = series.flatMap(s => s.pts);
+  if (!all.length) { el.innerHTML = '<p class="muted">No report yet.</p>'; return; }
+  let t0 = Math.min(...all.map(p => p[0])), t1 = Math.max(Math.floor(Date.now() / 1000), ...all.map(p => p[0]));
+  if (t1 - t0 < DAY) t0 = t1 - DAY;
+  const top = yMax ?? Math.max(1, ...all.map(p => p[1])) * 1.05;
+  const x = t => m.l + (t - t0) / (t1 - t0) * (W - m.l - m.r);
+  const y = v => H - m.b - v / top * (H - m.t - m.b);
+  const ticks = [0, .25, .5, .75, 1].map(f => f * top);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(series.map(s => s.name).join(", "))} over time">`;
+  svg += '<g class="axis">';
+  for (const v of ticks) svg += `<line class="gridline" x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${fmtY(v)}</text>`;
+  const n = Math.max(2, Math.min(6, Math.floor((W - m.l - m.r) / 120)));
+  for (let i = 0; i <= n; i++) {
+    const t = t0 + (t1 - t0) * i / n;
+    svg += `<text x="${x(t)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === n ? "end" : "middle"}">${day(t).slice(5)}</text>`;
+  }
+  svg += "</g>";
+  // step lines: a value holds until the next report, then up to today
+  const path = s => {
+    let d = "";
+    s.pts.forEach((p, i) => {
+      d += (i ? `H${x(p[0])}V${y(p[1])}` : `M${x(p[0])},${y(p[1])}`);
+    });
+    return d + `H${x(t1)}`;
+  };
+  for (const s of series) {
+    if (area && s.pts.length) svg += `<path d="${path(s)}V${y(0)}H${x(s.pts[0][0])}Z" fill="${s.color}" opacity=".12"/>`;
+    svg += `<path d="${path(s)}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round"/>`;
+  }
+  svg += `<line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3" style="display:none"/>`;
+  svg += series.map((s, i) => `<circle class="dot" data-i="${i}" r="4.5" fill="${s.color}" stroke="var(--surface-1)" stroke-width="2" style="display:none"/>`).join("");
+  svg += `<rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
+  el.innerHTML = svg;
+  const root = el.querySelector("svg"), xh = root.querySelector("#xh"), dots = root.querySelectorAll(".dot");
+  const at = (s, t) => { let v = null; for (const p of s.pts) { if (p[0] <= t) v = p; else break; } return v; };
+  root.onmousemove = e => {
+    const r = root.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width;
+    const t = Math.max(t0, Math.min(t1, t0 + (px - m.l) / (W - m.l - m.r) * (t1 - t0)));
+    // snap to the nearest report date of any series
+    let best = null;
+    for (const p of all) if (best === null || Math.abs(p[0] - t) < Math.abs(best - t)) best = p[0];
+    const ts = best ?? t;
+    xh.setAttribute("x1", x(ts)); xh.setAttribute("x2", x(ts)); xh.style.display = "";
+    const vals = series.map(s => at(s, ts));
+    dots.forEach((d, i) => {
+      if (!vals[i]) { d.style.display = "none"; return; }
+      d.setAttribute("cx", x(ts)); d.setAttribute("cy", y(vals[i][1])); d.style.display = "";
+    });
+    showTip(tipFn(ts, vals), x(ts) * r.width / W, (e.clientY - r.top), root);
+  };
+  root.onmouseleave = () => { xh.style.display = "none"; dots.forEach(d => d.style.display = "none"); hideTip(); };
+}
+
+let DATA = null, sortKey = "codepct", sortAsc = false, filter = "started", open = new Set(), only = null;
+
+function derive(g) {
+  const has = g.history.length > 0;
+  g.codepct = has ? pct(g.matched_code, g.total_code) : -1;
+  g.fnpct = has ? pct(g.matched_functions, g.total_functions) : -1;
+  g.datapct = has ? pct(g.matched_data, g.total_data) : -1;
+  const cut = Math.floor(Date.now() / 1000) - 30 * DAY;
+  let before = null;
+  for (const p of g.history) if (p[0] <= cut) before = p;
+  g.trend = has ? g.codepct - (before ? pct(before[1], before[2]) : 0) : -1;
+  g.url = g.external
+    ? `https://github.com/${g.repo}${g.path ? "/tree/main/" + g.path : ""}`
+    : `https://github.com/${g.repo}/tree/main/${g.path}`;
+}
+
+function bar(v, cls) {
+  if (v < 0) return '<span class="muted">—</span>';
+  const done = v >= 99.995 ? " done" : "";
+  return `<div class="bar ${cls}${done}"><div class="track"><div class="fill" style="width:${Math.min(100, v)}%"></div></div><span class="pct">${p2(v)}</span></div>`;
+}
+
+function spark(g) {
+  const cut = Math.floor(Date.now() / 1000) - 30 * DAY, now = Math.floor(Date.now() / 1000);
+  const pts = [];
+  let before = null;
+  for (const p of g.history) { if (p[0] <= cut) before = p; else pts.push(p); }
+  const series = (before ? [[cut, before[1], before[2]]] : []).concat(pts.map(p => [p[0], p[1], p[2]]));
+  if (!series.length) return '<span class="muted">—</span>';
+  const W = 90, H = 22, x = t => (Math.max(cut, t) - cut) / (now - cut) * (W - 2) + 1, y = v => H - 2 - v / 100 * (H - 4);
+  let d = "";
+  series.forEach((p, i) => { const v = pct(p[1], p[2]); d += i ? `H${x(p[0]).toFixed(1)}V${y(v).toFixed(1)}` : `M${x(p[0]).toFixed(1)},${y(v).toFixed(1)}`; });
+  d += `H${W - 1}`;
+  const delta = g.trend;
+  const lbl = delta > 0.005 ? `+${delta.toFixed(2)} pts` : "no change";
+  return `<span title="Code matched over the last 30 days: ${lbl}" style="display:flex;align-items:center;gap:6px">
+    <svg class="spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${H - 2}" y2="${H - 2}" stroke="var(--grid)"/><path d="${d}" fill="none" stroke="var(--series-1)" stroke-width="1.5"/></svg>
+    <span class="${delta > 0.005 ? "" : "muted"}" style="font-size:12px;min-width:56px">${delta > 0.005 ? "+" + delta.toFixed(2) : "—"}</span></span>`;
+}
+
+function rows() {
+  const q = $("#q").value.trim().toLowerCase();
+  if (only) return DATA.games.filter(g => g.slug === only);
+  let gs = DATA.games.filter(g =>
+    filter === "all" ? true : filter === "report" ? g.history.length > 0 : g.history.length > 0 && g.matched_code > 0);
+  if (q) gs = gs.filter(g => [g.title, g.code, g.region, g.slug, g.path].join(" ").toLowerCase().includes(q));
+  const k = sortKey, dir = sortAsc ? 1 : -1;
+  gs.sort((a, b) => {
+    const va = a[k] ?? "", vb = b[k] ?? "";
+    const c = typeof va === "string" ? va.localeCompare(vb) : va - vb;
+    return c * dir || b.codepct - a.codepct || a.title.localeCompare(b.title);
+  });
+  return gs;
+}
+
+function renderTable() {
+  const gs = rows(), tb = $("#table tbody");
+  $("#count").textContent = `${gs.length} of ${DATA.games.length} games`;
+  tb.innerHTML = gs.map(g => {
+    const has = g.history.length > 0;
+    const tags = (g.external ? '<span class="tag">own repository</span>' : "") + (g.lang === "c++" ? '<span class="tag">C++</span>' : "");
+    const links = `<a href="${g.url}" onclick="event.stopPropagation()">code</a>` +
+      (g.bytematch ? ` · <a href="${g.bytematch}" onclick="event.stopPropagation()">ByteMatch</a>` : "");
+    const fn = has ? `${bar(g.fnpct, "fn")}<div class="muted" style="font-size:11.5px">${fmt(g.matched_functions)} / ${fmt(g.total_functions)}</div>` : bar(-1);
+    const tr = `<tr class="game" data-s="${esc(g.slug)}" aria-expanded="${open.has(g.slug)}">
+      <td class="title"><div class="t">${esc(g.title)}${tags}</div><div class="m">${esc(g.region || "")}${g.region ? " · " : ""}${links}</div></td>
+      <td>${esc(g.code || "")}</td>
+      <td>${has ? bar(g.codepct, "code") + `<div class="muted" style="font-size:11.5px">${kib(g.matched_code)} / ${kib(g.total_code)}</div>` : '<span class="muted">no report yet</span>'}</td>
+      <td>${fn}</td>
+      <td>${bar(g.datapct, "data")}</td>
+      <td>${has ? spark(g) : '<span class="muted">—</span>'}</td>
+      <td class="num">${has ? `<a href="https://github.com/${g.repo}/commit/${g.commit}" onclick="event.stopPropagation()" title="Commit of this report">${day(g.updated)}</a>` : ""}</td></tr>`;
+    return tr + (open.has(g.slug) ? `<tr class="detail"><td colspan="7"><div class="detail-head">
+        <span>${g.history.length} report${g.history.length > 1 ? "s" : ""} since ${has ? day(g.history[0][0]) : "—"}</span>
+        ${has ? `<span>Fuzzy match ${p2(g.fuzzy_match_percent)}</span><span>Units complete ${fmt(g.complete_units)} / ${fmt(g.total_units)}</span>` : ""}
+        <span>Folder <code>${esc(g.path || g.repo)}</code></span></div>
+        <div class="legend"><span><i style="background:var(--series-1)"></i>Code matched</span><span><i style="background:var(--series-2)"></i>Functions matched</span><span><i style="background:var(--series-3)"></i>Data matched</span></div>
+        <div class="chart" data-chart="${esc(g.slug)}"></div></td></tr>` : "");
+  }).join("");
+  tb.querySelectorAll("tr.game").forEach(tr => tr.onclick = () => {
+    const s = tr.dataset.s;
+    open.has(s) ? open.delete(s) : open.add(s);
+    renderTable();
+  });
+  tb.querySelectorAll("[data-chart]").forEach(el => {
+    const g = DATA.games.find(x => x.slug === el.dataset.chart);
+    const css = getComputedStyle(document.body);
+    const c = n => css.getPropertyValue(n).trim();
+    const h = g.history;
+    lineChart(el, [
+      {name: "Code matched", color: c("--series-1"), pts: h.map(p => [p[0], pct(p[1], p[2])])},
+      {name: "Functions matched", color: c("--series-2"), pts: h.map(p => [p[0], pct(p[3], p[4])])},
+      {name: "Data matched", color: c("--series-3"), pts: h.map(p => [p[0], pct(p[5], p[6])])},
+    ], {height: 200, yMax: 100, fmtY: v => v + "%",
+      tipFn: (t, v) => {
+        const p = h.filter(q => q[0] <= t).pop();
+        return `<b>${day(t)}</b><br>Code ${v[0] ? p2(v[0][1]) : "—"} · Functions ${v[1] ? p2(v[1][1]) : "—"}${p ? ` (${fmt(p[3])})` : ""} · Data ${v[2] ? p2(v[2][1]) : "—"}`;
+      }});
+  });
+  document.querySelectorAll("th").forEach(th => {
+    th.classList.toggle("sorted", th.dataset.k === sortKey);
+    th.classList.toggle("asc", th.dataset.k === sortKey && sortAsc);
+  });
+}
+
+function renderTotals() {
+  const gs = DATA.games.filter(g => g.history.length);
+  const sum = k => gs.reduce((a, g) => a + (g[k] || 0), 0);
+  const started = gs.filter(g => g.matched_code > 0).length;
+  const full = gs.filter(g => g.total_code > 0 && g.matched_code >= g.total_code).length;
+  const week = Math.floor(Date.now() / 1000) - 7 * DAY;
+  let weekFn = 0;
+  for (const g of gs) {
+    let before = null;
+    for (const p of g.history) if (p[0] <= week) before = p;
+    weekFn += g.matched_functions - (before ? before[3] : 0);
+  }
+  const tiles = [
+    [fmt(sum("matched_functions")), `functions matched of ${fmt(sum("total_functions"))}`],
+    [p2(pct(sum("matched_code"), sum("total_code"))), `of all code (${kib(sum("matched_code"))} / ${kib(sum("total_code"))})`],
+    [`${started}`, `games with matched code (${DATA.games.length} started, ${fmt(DATA.catalog)} DS games in the catalogue)`],
+    [`${full}`, "games at 100 % code"],
+    [(weekFn >= 0 ? "+" : "") + fmt(weekFn), "functions matched in the last 7 days"],
+  ];
+  $("#tiles").innerHTML = tiles.map(([v, l]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+}
+
+function renderOverall() {
+  // every report date of every game -> running sum of the latest matched_functions per game
+  const ev = [];
+  for (const g of DATA.games) {
+    let prev = 0;
+    for (const p of g.history) { ev.push([p[0], p[3] - prev, g.title]); prev = p[3]; }
+  }
+  ev.sort((a, b) => a[0] - b[0]);
+  const pts = [];
+  let total = 0;
+  for (const [t, d] of ev) {
+    total += d;
+    if (pts.length && t - pts[pts.length - 1][0] < 3600) pts[pts.length - 1] = [pts[pts.length - 1][0], total];
+    else pts.push([t, total]);
+  }
+  const c = getComputedStyle(document.body).getPropertyValue("--series-1").trim();
+  lineChart($("#overall"), [{name: "Matched functions", color: c, pts}], {
+    height: 230, area: true, fmtY: v => v >= 1000 ? (v / 1000).toFixed(v >= 10000 ? 0 : 1) + "k" : Math.round(v),
+    tipFn: (t, v) => `<b>${day(t)}</b><br>${v[0] ? fmt(v[0][1]) : "—"} functions matched`});
+}
+
+function render() {
+  renderTotals();
+  renderOverall();
+  renderTable();
+}
+
+$("#q").oninput = () => { only = null; renderTable(); };
+$("#filter").onclick = e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  filter = b.dataset.f;
+  only = null;
+  document.querySelectorAll("#filter button").forEach(x => x.classList.toggle("on", x === b));
+  renderTable();
+};
+document.querySelectorAll("th").forEach(th => th.onclick = () => {
+  const k = th.dataset.k;
+  if (k === sortKey) sortAsc = !sortAsc;
+  else { sortKey = k; sortAsc = k === "title" || k === "code"; }
+  renderTable();
+});
+let rt;
+addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+
+fetch("data.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+  DATA = d;
+  d.games.forEach(derive);
+  const params = new URLSearchParams(location.search), q = params.get("q"), game = params.get("game");
+  if (q) $("#q").value = q;
+  if (game && d.games.some(g => g.slug === game)) {
+    only = game;
+    open.add(game);
+    $("#q").value = game;
+    setTimeout(() => document.querySelector("#table").scrollIntoView({block: "start"}), 50);
+  }
+  render();
+  $("#foot").innerHTML = `Built ${new Date(d.generated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC from
+    <a href="https://github.com/liolu/All-nds-decomp-games/commit/${d.commit}">${d.commit.slice(0, 10)}</a>
+    by <code>tools/tracker.py</code>. A game's numbers change when its report is committed
+    (<code>python tools/match.py progress --rebuild</code>, then gzip to <code>progress/report.json.gz</code>).
+    <a href="data.json">data.json</a>`;
+}).catch(e => { $("#tiles").innerHTML = `<p>Could not load data.json: ${esc(e)}</p>`; });
+</script>
+</body>
+</html>
