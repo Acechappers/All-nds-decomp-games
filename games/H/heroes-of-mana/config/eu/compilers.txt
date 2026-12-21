@@ -4108,3 +4108,14 @@ src/auto/func_ov122_0205929c.c 2.0/sp1p5 -flag no-opt_strength_reduction
 src/auto/func_02002474.c 2.0/sp1p5
 src/auto/func_ov123_020acf60.c 1.2/sp2p3 -thumb -flag no-opt_propagation
 src/auto/func_0202071c.c 2.0/sp1p5
+src/auto/func_ov116_020e288c.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov117_020e5034.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov121_020eaec4.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov120_020ec2c8.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov120_020ec554.c 2.0/sp1p5 -flag no-opt_strength_reduction
+src/auto/func_ov123_020aba64.c 1.2/base -thumb
+src/auto/func_ov123_020ac884.c 1.2/base -thumb -flag no-opt_dead_assignments
+src/auto/func_ov123_020ac2b0.c 1.2/base -thumb
+src/auto/commandToMove.c 2.0/sp1p5 -profile
+src/auto/GetUnitForAttack.c 2.0/sp1p5 -profile
+src/auto/func_ov123_020b0668.c 1.2/sp3

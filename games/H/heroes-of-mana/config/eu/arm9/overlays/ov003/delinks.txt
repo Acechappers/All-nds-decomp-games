@@ -2759,9 +2759,6 @@ src/data/ov003_profrec_020a8d48.c:
 
 
 
-src/data/ov003_profrec_020a8f5c.c:
-    complete
-    .data       start:0x020a8f5c end:0x020a8f70
 
 
 
@@ -2998,9 +2995,6 @@ src/data/ov003_profrec_020aa3b8.c:
 
 
 
-src/data/ov003_profrec_020aa7bc.c:
-    complete
-    .data       start:0x020aa7bc end:0x020aa7cc
 
 
 src/data/ov003_profrec_020aa834.c:
@@ -10939,3 +10933,13 @@ src/auto/HighLightUpDown.c:
     complete
     .text       start:0x02053b3c end:0x02053bac
     .data       start:0x020a79a0 end:0x020a79b0
+
+src/auto/commandToMove.c:
+    complete
+    .text       start:0x0207be68 end:0x0207c754
+    .data       start:0x020aa7bc end:0x020aa7cc
+
+src/auto/GetUnitForAttack.c:
+    complete
+    .text       start:0x02066ee4 end:0x02067510
+    .data       start:0x020a8f5c end:0x020a8f70
