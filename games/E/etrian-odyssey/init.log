@@ -1,0 +1,8 @@
+[INFO ] Loading ROM from extract/usa/config.yaml
+[WARN ] Local function call from 0x020038f8 in ARM9 main to 0x020148f4 goes to middle of function 'func_020148e4' at 0x020148e4, adding an external label symbol
+[WARN ] Local function call from 0x02003998 in ARM9 main to 0x020148f4 goes to middle of function 'func_020148e4' at 0x020148e4, adding an external label symbol
+[WARN ] Local function call from 0x02003a10 in ARM9 main to 0x020148f4 goes to middle of function 'func_020148e4' at 0x020148e4, adding an external label symbol
+[WARN ] Local function call from 0x02003c68 in ARM9 main to 0x020148f4 goes to middle of function 'func_020148e4' at 0x020148e4, adding an external label symbol
+[WARN ] Local function call from 0x020104b0 in ARM9 main to 0x02014ab0 goes to middle of function 'func_02014aa4' at 0x02014aa4, adding an external label symbol
+[WARN ] Local function call from 0x020125bc in ARM9 main to 0x02014ab0 goes to middle of function 'func_02014aa4' at 0x02014aa4, adding an external label symbol
+[WARN ] Local function call from 0x02014ad4 in ARM9 main to 0x02014d00 goes to middle of function 'func_02014cf8' at 0x02014cf8, adding an external label symbol
