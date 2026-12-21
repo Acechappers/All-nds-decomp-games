@@ -1,0 +1,3 @@
+data_027c0000 kind:data(any) addr:0x027c0000
+data_027c0058 kind:data(any) addr:0x027c0058
+data_027c0c60 kind:bss addr:0x027c0c60
