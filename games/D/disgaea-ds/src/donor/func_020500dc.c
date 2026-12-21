@@ -1,0 +1,248 @@
+/* compiler: 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto */
+/* FSi_GetPathCommand from blue-dragon-awakened-shadow/src/auto/FSi_GetPathCommand.c (same code in another game of this
+ * workspace), reused by tools/donor_match.py */
+typedef unsigned int u32;
+typedef unsigned short u16;
+typedef unsigned char u8;
+typedef int s32;
+typedef s32 BOOL;
+typedef enum {
+    FS_RESULT_SUCCESS = 0,
+    FS_RESULT_FAILURE = 1,
+} FSResult;
+enum {
+    FALSE = 0,
+    TRUE  = 1,
+};
+enum {
+    FS_COMMAND_READDIR = 3,
+};
+enum {
+    FS_FILE_STATUS_IS_DIR = 0x20,
+};
+enum {
+    FS_INVALID_ID = 0x10000,
+};
+enum {
+    ARC_NAME_LEN1_MAX = 0xFF,
+    ARC_NAME_LEN2_MAX = 0xFF00,
+    ARC_SEPARATOR_LEN = 2,
+};
+typedef struct FSArchive {
+    union {
+        char ptr[4];
+        u32 pack;
+    } name;
+} FSArchive;
+typedef struct FSFileID {
+    FSArchive *arc;
+    u32 file_id;
+} FSFileID;
+typedef struct FSDirPos {
+    FSArchive *arc;
+    u16 own_id;
+    u16 index;
+    u32 pos;
+} FSDirPos;
+typedef struct FSDirEntry {
+    union {
+        FSFileID file_id;
+        FSDirPos dir_id;
+    };
+    u32 is_directory;
+    u32 name_len;
+    char name[128];
+} FSDirEntry;
+typedef struct FSFileLink {
+    struct FSFile *prev;
+    struct FSFile *next;
+} FSFileLink;
+typedef struct FSFile {
+    FSFileLink link;
+    FSArchive *arc;
+    u32 stat;
+    u32 command;
+    FSResult error;
+    void *queue[2];
+    union {
+        struct {
+            u32 own_id;
+            u32 top;
+            u32 bottom;
+            u32 pos;
+        } file;
+        struct {
+            FSDirPos pos;
+            u32 parent;
+        } dir;
+    } prop;
+    union {
+        struct {
+            FSDirEntry *p_entry;
+            BOOL skip_string;
+        } readdir;
+        struct {
+            u8 *buf;
+            u32 buf_len;
+            u16 total_len;
+            u16 dir_id;
+        } getpath;
+        struct {
+            FSDirPos pos;
+            const char *path;
+            BOOL find_directory;
+            void *result;
+        } findpath;
+    } arg;
+} FSFile;
+extern void func_02050f00(FSFile *p_file);
+extern void func_0204fca8(FSFile *p_dir, u32 id);
+extern FSResult func_0204fa08(FSFile *p_file, u32 command);
+extern void func_01ff8dac(const void *src, void *dest, u32 size);
+extern char data_020c4e08[];
+static inline u32 FSi_GetArchiveNameLength(const FSArchive *p_arc) {
+    const u32 name = p_arc->name.pack;
+    if (name <= ARC_NAME_LEN1_MAX) {
+        return 1;
+    } else if (name <= ARC_NAME_LEN2_MAX) {
+        return 2;
+    } else {
+        return 3;
+    }
+}
+FSResult func_020500dc(FSFile *p_file) {
+    FSArchive *const p_arc = p_file->arc;
+    FSDirEntry entry;
+    FSFile tmp;
+    u32 file_id;
+    u32 pos;
+    u32 num_dir;
+    u32 dir_id;
+
+    func_02050f00(&tmp);
+    tmp.arc = p_file->arc;
+
+    if ((p_file->stat & FS_FILE_STATUS_IS_DIR) ? TRUE : FALSE) {
+        dir_id  = p_file->prop.dir.pos.own_id;
+        file_id = FS_INVALID_ID;
+    } else {
+        file_id = p_file->prop.file.own_id;
+        if (p_file->arg.getpath.total_len != 0) {
+            dir_id = p_file->arg.getpath.dir_id;
+        } else {
+            pos     = 0;
+            num_dir = 0;
+            dir_id  = FS_INVALID_ID;
+            do {
+                func_0204fca8(&tmp, pos);
+                if (!pos) {
+                    num_dir = tmp.prop.dir.parent;
+                }
+                tmp.arg.readdir.p_entry     = &entry;
+                tmp.arg.readdir.skip_string = TRUE;
+                while (func_0204fa08(&tmp, FS_COMMAND_READDIR) == FS_RESULT_SUCCESS) {
+                    if (!entry.is_directory && (entry.file_id.file_id == file_id)) {
+                        dir_id = tmp.prop.dir.pos.own_id;
+                        break;
+                    }
+                }
+            } while ((dir_id == FS_INVALID_ID) && (++pos < num_dir));
+        }
+    }
+
+    if (dir_id == FS_INVALID_ID) {
+        p_file->arg.getpath.total_len = 0;
+        return FS_RESULT_FAILURE;
+    }
+
+    if (p_file->arg.getpath.total_len == 0) {
+        u32 id;
+        u32 total = 0;
+        {
+            const u32 name = p_arc->name.pack;
+            if (name <= ARC_NAME_LEN1_MAX) {
+                total += 1;
+            } else if (name <= ARC_NAME_LEN2_MAX) {
+                total += 2;
+            } else {
+                total += 3;
+            }
+        }
+        total += ARC_SEPARATOR_LEN;
+        if (file_id != FS_INVALID_ID) {
+            total += entry.name_len;
+        }
+        id = dir_id;
+        if (id != 0) {
+            func_0204fca8(&tmp, id);
+            do {
+                func_0204fca8(&tmp, tmp.prop.dir.parent);
+                tmp.arg.readdir.p_entry     = &entry;
+                tmp.arg.readdir.skip_string = TRUE;
+                while (func_0204fa08(&tmp, FS_COMMAND_READDIR) == FS_RESULT_SUCCESS) {
+                    if (entry.is_directory && (entry.dir_id.own_id == id)) {
+                        total += entry.name_len + 1;
+                        break;
+                    }
+                }
+                id = tmp.prop.dir.pos.own_id;
+            } while (id != 0);
+        }
+        p_file->arg.getpath.total_len = (u16) (total + 1);
+        p_file->arg.getpath.dir_id    = (u16) dir_id;
+    }
+
+    {
+        u32 total;
+        u8 *const buf = p_file->arg.getpath.buf;
+        if (!buf) {
+            return FS_RESULT_SUCCESS;
+        }
+        total = p_file->arg.getpath.total_len;
+        if (p_file->arg.getpath.buf_len < total) {
+            return FS_RESULT_FAILURE;
+        }
+        {
+            u32 pos       = 0;
+            const u32 len = FSi_GetArchiveNameLength(p_arc);
+            func_01ff8dac(p_arc->name.ptr, buf + pos, len);
+            pos += len;
+            func_01ff8dac(data_020c4e08, buf + pos, ARC_SEPARATOR_LEN);
+        }
+        func_0204fca8(&tmp, dir_id);
+        if (file_id != FS_INVALID_ID) {
+            tmp.arg.readdir.p_entry     = &entry;
+            tmp.arg.readdir.skip_string = FALSE;
+            while (func_0204fa08(&tmp, FS_COMMAND_READDIR) == FS_RESULT_SUCCESS) {
+                if (!entry.is_directory && (entry.file_id.file_id == file_id)) {
+                    break;
+                }
+            }
+            {
+                const u32 len = entry.name_len + 1;
+                func_01ff8dac(entry.name, buf + total - len, len);
+                total -= len;
+            }
+        } else {
+            (buf + total)[-1] = '\0';
+            total -= 1;
+        }
+        while (dir_id != 0) {
+            func_0204fca8(&tmp, tmp.prop.dir.parent);
+            tmp.arg.readdir.p_entry     = &entry;
+            tmp.arg.readdir.skip_string = FALSE;
+            buf[total - 1]              = '/';
+            total -= 1;
+            while (func_0204fa08(&tmp, FS_COMMAND_READDIR) == FS_RESULT_SUCCESS) {
+                if (entry.is_directory && (entry.dir_id.own_id == dir_id)) {
+                    const u32 len = entry.name_len;
+                    func_01ff8dac(entry.name, buf + total - len, len);
+                    total -= len;
+                    break;
+                }
+            }
+            dir_id = tmp.prop.dir.pos.own_id;
+        }
+    }
+    return FS_RESULT_SUCCESS;
+}

@@ -1,0 +1,234 @@
+/* compiler: 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto */
+/* func_0202ded0 from battle-of-giants-dinosaurs/src/donor/func_0202ded0.c (same code in another game of this workspace),
+ * reused by tools/donor_match.py */
+typedef struct FmtSpec {
+    unsigned char justify;
+    unsigned char sign;
+    unsigned char prec_set;
+    unsigned char alt;
+    unsigned char len;
+    unsigned char conv;
+    int width;
+    int prec;
+} FmtSpec;
+typedef struct DecDigits {
+    char sign;
+    unsigned char unk1;
+    short exp;
+    unsigned char len;
+    unsigned char text[35];
+} DecDigits;
+typedef struct DecForm {
+    unsigned char mode;
+    short ndigits;
+} DecForm;
+extern const unsigned short data_020b373c[];
+typedef struct B4 {
+    char c[4];
+} B4;
+typedef struct B5 {
+    char c[5];
+} B5;
+extern const B5 data_020bb908, data_020bb910, data_020bb920, data_020bb928;
+extern const B4 data_020bb918, data_020bb91c, data_020bb930, data_020bb934;
+extern void func_02007670(DecForm *, double, DecDigits *);
+extern void func_020023c4(DecDigits *, int);
+char *func_020024e8(double x, char *end, FmtSpec spec) {
+    int sign;
+    int alt;
+    int prec;
+    int conv;
+    char *p;
+    char *q;
+    DecForm f;
+    DecDigits d;
+    int ex, n, i, k;
+    char esign;
+    int whole;
+    int frac;
+    alt  = spec.alt;
+    sign = spec.sign;
+    prec = spec.prec;
+    conv = spec.conv;
+    if (prec > 509) {
+        return 0;
+    }
+    f.mode    = 0;
+    f.ndigits = 32;
+    func_02007670(&f, x, &d);
+    q = d.text + d.len;
+    while (d.len > 1 && *--q == '0') {
+        d.len--;
+        d.exp++;
+    }
+    switch (d.text[0]) {
+        case '0':
+            d.exp = 0;
+            break;
+        case 'I':
+            if (x < 0.0) {
+                p = end - 5;
+                if ((((conv) < 0 || (conv) >= 128) ? 0 : (data_020b373c[conv] & 0x200))) {
+                    __memcpy(p, &data_020bb908, 5);
+                } else {
+                    __memcpy(p, &data_020bb910, 5);
+                }
+            } else {
+                p = end - 4;
+                if ((((conv) < 0 || (conv) >= 128) ? 0 : (data_020b373c[conv] & 0x200))) {
+                    __memcpy(p, &data_020bb918, 4);
+                } else {
+                    __memcpy(p, &data_020bb91c, 4);
+                }
+            }
+            return p;
+        case 'N':
+            if (d.sign) {
+                p = end - 5;
+                if ((((conv) < 0 || (conv) >= 128) ? 0 : (data_020b373c[conv] & 0x200))) {
+                    __memcpy(p, &data_020bb920, 5);
+                } else {
+                    __memcpy(p, &data_020bb928, 5);
+                }
+            } else {
+                p = end - 4;
+                if ((((conv) < 0 || (conv) >= 128) ? 0 : (data_020b373c[conv] & 0x200))) {
+                    __memcpy(p, &data_020bb930, 4);
+                } else {
+                    __memcpy(p, &data_020bb934, 4);
+                }
+            }
+            return p;
+    }
+    p = end;
+    d.exp += d.len - 1;
+    *--p = 0;
+    switch (conv) {
+        case 'g':
+        case 'G':
+            if (d.len > prec) {
+                func_020023c4(&d, prec);
+            }
+            if (d.exp < -4 || d.exp >= prec) {
+                if (alt) {
+                    prec--;
+                } else {
+                    prec = d.len - 1;
+                }
+                if (spec.conv == 'g') {
+                    spec.conv = 'e';
+                } else {
+                    spec.conv = 'E';
+                }
+                goto do_e;
+            } else {
+                if (alt) {
+                    prec -= d.exp + 1;
+                } else {
+                    prec = d.len - (d.exp + 1);
+                    if (prec < 0) {
+                        prec = 0;
+                    }
+                }
+                goto do_f;
+            }
+        case 'e':
+        case 'E':
+        do_e:
+            if (d.len > prec + 1) {
+                func_020023c4(&d, prec + 1);
+            }
+            ex    = d.exp;
+            esign = '+';
+            n     = 0;
+            if (ex < 0) {
+                ex    = -ex;
+                esign = '-';
+            }
+            while (ex != 0 || n < 2) {
+                *--p = ex % 10 + '0';
+                ex /= 10;
+                n++;
+            }
+            *--p = esign;
+            *--p = spec.conv;
+            if ((end - p) + prec > 509) {
+                return 0;
+            }
+            if (d.len < prec + 1) {
+                for (i = prec + 2 - d.len; --i != 0;) {
+                    *--p = '0';
+                }
+            }
+            q = d.text + d.len;
+            for (i = d.len - 1; i != 0; i--) {
+                *--p = *--q;
+            }
+            if (prec != 0 || alt != 0) {
+                *--p = '.';
+            }
+            *--p = d.text[0];
+            if (d.sign) {
+                *--p = '-';
+            } else if (sign == 1) {
+                *--p = '+';
+            } else if (sign == 2) {
+                *--p = ' ';
+            }
+            break;
+        case 'f':
+        case 'F':
+        do_f:
+            frac = d.len - d.exp - 1;
+            if (frac < 0) {
+                frac = 0;
+            }
+            if (frac > prec) {
+                func_020023c4(&d, d.len - (frac - prec));
+                frac = d.len - d.exp - 1;
+                if (frac < 0) {
+                    frac = 0;
+                }
+            }
+            whole = d.exp + 1;
+            if (whole < 0) {
+                whole = 0;
+            }
+            if (whole + frac > 509) {
+                return 0;
+            }
+            q = d.text + d.len;
+            for (i = 0; i < prec - frac; i++) {
+                *--p = '0';
+            }
+            for (i = 0; i < frac && i < d.len; i++) {
+                *--p = *--q;
+            }
+            for (; i < frac; i++) {
+                *--p = '0';
+            }
+            if (prec != 0 || alt != 0) {
+                *--p = '.';
+            }
+            if (whole != 0) {
+                for (k = 0; k < whole - d.len; k++) {
+                    *--p = '0';
+                }
+                for (; k < whole; k++) {
+                    *--p = *--q;
+                }
+            } else {
+                *--p = '0';
+            }
+            if (d.sign) {
+                *--p = '-';
+            } else if (sign == 1) {
+                *--p = '+';
+            } else if (sign == 2) {
+                *--p = ' ';
+            }
+            break;
+    }
+    return p;
+}
+extern char *func_020024e8(double, char *, FmtSpec);
