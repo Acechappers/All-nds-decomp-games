@@ -1,0 +1,9 @@
+/* compiler: 2.0/sp1p5  */
+/* func_02097934 from battle-of-giants-dinosaurs/src/auto/func_02097934.c (same code in another game of this workspace), reused
+ * by tools/donor_match.py */
+typedef long s32;
+typedef s32 M2C_UNK;
+extern M2C_UNK data_0209feec;
+void func_0200acf0(M2C_UNK **arg0) {
+    *arg0 = &data_0209feec;
+}

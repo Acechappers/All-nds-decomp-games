@@ -1,0 +1,105 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* func_0201c65c from https://github.com/RyonaEc/Tennis-no-Ouji-sama-2005-Crystal-Drive-Decompilation src/arm9/func_0201c65c.c
+ * (license: MIT), reused by tools/donor_match.py */
+typedef unsigned char u8;
+typedef unsigned int u32;
+extern u8 data_0209f5a0[];
+extern u8 data_0213f028[];
+extern u32 func_02085628();
+extern u32 func_02086024();
+extern u32 func_02086130();
+extern u32 func_02088e9c();
+extern u32 func_02088eb4();
+extern u32 func_02088ed4();
+extern u32 func_02084948();
+extern u32 func_02084bfc();
+extern u32 func_020853a4();
+// clang-format off
+asm void func_0208641c(void)
+{
+    stmdb sp!, {r4, r5, r6, r7, r8, sb, r10, r11, lr}
+    sub sp, sp, #4
+    bl func_020853a4
+    mov r8, r0
+    ldr r0, =data_0213f028
+    mov r1, #0
+    bl func_02085628
+    movs r10, r0
+    addeq sp, sp, #4
+    ldmeqia sp!, {r4, r5, r6, r7, r8, sb, r10, r11, lr}
+    bxeq lr
+    ldr r4, =data_0209f5a0
+    mov r5, #1
+    mov r11, #0
+L1c694:
+    ldr r0, =data_0213f028
+    mov r1, r10
+    bl func_02085628
+    ldrb r1, [r10, #0x2d]
+    mov sb, r0
+    cmp r1, #0
+    bne L1c6c0
+    ldr r0, [r10, #0x30]
+    bl func_02084bfc
+    cmp r0, #0
+    strneb r5, [r10, #0x2d]
+L1c6c0:
+    ldrb r0, [r10, #0x2d]
+    cmp r0, #0
+    beq L1c6e8
+    ldrb r0, [r10, #0x3c]
+    mov r0, r5, lsl r0
+    ands r0, r8, r0
+    bne L1c6e8
+    mov r0, r10
+    bl func_02086024
+    b L1c77c
+L1c6e8:
+    add r0, r10, #0x1c
+    bl func_02088eb4
+    ldrb r2, [r10, #0x41]
+    ldrb r1, [r10, #0x40]
+    add r0, r10, #0x1c
+    mov r2, r2, lsl #1
+    mov r1, r1, lsl #1
+    ldrsh r7, [r4, r2]
+    ldrsh r6, [r4, r1]
+    bl func_02088ed4
+    mov r0, r0, asr #8
+    mov r0, r0, lsl #1
+    ldrsh r1, [r4, r0]
+    add r0, r6, r7
+    add r6, r1, r0
+    ldr r0, =0xfffffd2d
+    cmp r6, r0
+    movlt r6, r0
+    blt L1c73c
+    cmp r6, #0
+    movgt r6, r11
+L1c73c:
+    ldrsh r0, [r10, #0x3e]
+    cmp r6, r0
+    beq L1c758
+    ldrb r0, [r10, #0x3c]
+    mov r1, r6
+    bl func_02084948
+    strh r6, [r10, #0x3e]
+L1c758:
+    ldrb r0, [r10, #0x2c]
+    cmp r0, #2
+    bne L1c77c
+    add r0, r10, #0x1c
+    bl func_02088e9c
+    cmp r0, #0
+    beq L1c77c
+    mov r0, r10
+    bl func_02086130
+L1c77c:
+    mov r10, sb
+    cmp sb, #0
+    bne L1c694
+    add sp, sp, #4
+    ldmia sp!, {r4, r5, r6, r7, r8, sb, r10, r11, lr}
+    bx lr
+}
+// clang-format on

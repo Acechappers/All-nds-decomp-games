@@ -1,0 +1,17 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* func_020586d4 from children-of-mana/src/auto/func_020586d4.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef unsigned int u32;
+extern u32 data_020abedc;
+extern void func_0207f758(const void *src, void *dest, u32 size);
+extern void func_0207f4e4(u32 dmaNo, const void *src, void *dest, u32 size, void (*callback)(void *), void *arg);
+static inline void UnkGxCopy32Async(u32 dmaNo, const void *src, void *dest, u32 size) {
+    if (dmaNo != -1) {
+        func_0207f4e4(dmaNo, src, dest, size, 0, 0);
+    } else {
+        func_0207f758(src, dest, size);
+    }
+}
+void func_0207e7d8(const void *src, u32 destSlotAddr, u32 size) {
+    UnkGxCopy32Async(data_020abedc, src, (void *) (0x6898000 + destSlotAddr), size);
+}
