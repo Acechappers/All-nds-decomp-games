@@ -1,0 +1,27 @@
+rom_config: ../../../extract/eu/config.yaml
+build_path: ../../../build/eu
+delinks_path: ../../../build/eu/delinks
+main_module:
+  name: main
+  object: ../../../build/eu/build/arm9.bin
+  hash: 1bc55db73e7b8fc2
+  delinks: delinks.txt
+  symbols: symbols.txt
+  relocations: relocs.txt
+autoloads:
+  - kind: Itcm
+    name: itcm
+    object: ../../../build/eu/build/itcm.bin
+    hash: 7bbc4529b2adc536
+    delinks: itcm/delinks.txt
+    symbols: itcm/symbols.txt
+    relocations: itcm/relocs.txt
+  - kind: Dtcm
+    name: dtcm
+    object: ../../../build/eu/build/dtcm.bin
+    hash: 21ddde749eec5bc6
+    delinks: dtcm/delinks.txt
+    symbols: dtcm/symbols.txt
+    relocations: dtcm/relocs.txt
+overlays:
+  []
