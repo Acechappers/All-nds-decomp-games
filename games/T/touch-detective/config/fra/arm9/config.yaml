@@ -1,0 +1,27 @@
+rom_config: ../../../extract/fra/config.yaml
+build_path: ../../../build/fra
+delinks_path: ../../../build/fra/delinks
+main_module:
+  name: main
+  object: ../../../build/fra/build/arm9.bin
+  hash: 365a054cc01e6cbe
+  delinks: delinks.txt
+  symbols: symbols.txt
+  relocations: relocs.txt
+autoloads:
+  - kind: Itcm
+    name: itcm
+    object: ../../../build/fra/build/itcm.bin
+    hash: 76884550246b9396
+    delinks: itcm/delinks.txt
+    symbols: itcm/symbols.txt
+    relocations: itcm/relocs.txt
+  - kind: Dtcm
+    name: dtcm
+    object: ../../../build/fra/build/dtcm.bin
+    hash: 858d41f140a7eaf3
+    delinks: dtcm/delinks.txt
+    symbols: dtcm/symbols.txt
+    relocations: dtcm/relocs.txt
+overlays:
+  []

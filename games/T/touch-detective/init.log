@@ -1,0 +1,4 @@
+[INFO ] Loading ROM from extract/fra/config.yaml
+[WARN ] Local function call from 0x020244c4 in ARM9 main to 0x0202f8b4 goes to middle of function 'func_0202f8a4' at 0x0202f8a4, adding an external label symbol
+[WARN ] Local function call from 0x02024564 in ARM9 main to 0x0202f8b4 goes to middle of function 'func_0202f8a4' at 0x0202f8a4, adding an external label symbol
+[WARN ] Local function call from 0x020245dc in ARM9 main to 0x0202f8b4 goes to middle of function 'func_0202f8a4' at 0x0202f8a4, adding an external label symbol
