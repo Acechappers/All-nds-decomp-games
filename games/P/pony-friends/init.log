@@ -1,0 +1,12 @@
+[INFO ] Loading ROM from extract/eu/config.yaml
+[INFO ] Function at 0x020da88c was adjusted to include pre-code constant pool at 0x020da878
+[WARN ] Local function call from 0x020d13dc in ARM9 main to 0x020d19e4 goes to middle of function 'func_020d191c' at 0x020d191c, adding an external label symbol
+[WARN ] Local function call from 0x020d1798 in ARM9 main to 0x020d1824 goes to middle of function 'func_020d1814' at 0x020d1814, adding an external label symbol
+[WARN ] Local function call from 0x020d17a0 in ARM9 main to 0x020d1870 goes to middle of function 'func_020d1860' at 0x020d1860, adding an external label symbol
+[WARN ] Local function call from 0x020d192c in ARM9 main to 0x020d1994 goes to middle of function 'func_020d191c' at 0x020d191c, adding an external label symbol
+[WARN ] Local function call from 0x020ea938 in ARM9 main to 0x020eeddc goes to middle of function 'func_020eedd0' at 0x020eedd0, adding an external label symbol
+[WARN ] Local function call from 0x020ed674 in ARM9 main to 0x020eeddc goes to middle of function 'func_020eedd0' at 0x020eedd0, adding an external label symbol
+[WARN ] Local function call from 0x020eee00 in ARM9 main to 0x020ef1ec goes to middle of function 'func_020ef1e4' at 0x020ef1e4, adding an external label symbol
+[WARN ] Local function call from 0x01ff9308 in overlay 18 to 0x01ff92bc goes to middle of function 'func_ov018_01ff928c' at 0x01ff928c, adding an external label symbol
+[WARN ] No functions from 0x020d9328 in ARM9 main to 0x01fff828:
+[WARN ] No functions from 0x020d9428 in ARM9 main to 0x01ffeb00:
