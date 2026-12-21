@@ -1,0 +1,4 @@
+[INFO ] Loading ROM from extract/jp/config.yaml
+[WARN ] Local function call from 0x02010fe4 in ARM9 main to 0x020146c8 goes to middle of function 'func_020146bc' at 0x020146bc, adding an external label symbol
+[WARN ] Local function call from 0x02012fd8 in ARM9 main to 0x020146c8 goes to middle of function 'func_020146bc' at 0x020146bc, adding an external label symbol
+[WARN ] Local function call from 0x020146ec in ARM9 main to 0x02014918 goes to middle of function 'func_02014910' at 0x02014910, adding an external label symbol
