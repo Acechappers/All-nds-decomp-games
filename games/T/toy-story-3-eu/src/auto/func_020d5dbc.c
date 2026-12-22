@@ -1,0 +1,34 @@
+#include "m2c.h"
+
+M2C_UNK func_020a1750();                            /* extern */
+
+void func_020d5dbc(void *arg0) {
+    M2C_UNK *var_r1;
+    M2C_UNK *var_r2;
+    void *temp_r0;
+
+    if (M2C_FIELD(arg0, void **, 0xA4) == NULL) {
+        return;
+    }
+    func_020a1750();
+    temp_r0 = M2C_FIELD(arg0, void **, 0xA4);
+    if (temp_r0 != NULL) {
+        var_r1 = M2C_FIELD(temp_r0, s32 **, 8);
+        var_r2 = temp_r0 + 8;
+        if (var_r1 != NULL) {
+        loop_7:
+            if (var_r1 == (arg0 + 0xA0)) {
+                *var_r2                        = M2C_FIELD(arg0, s32 *, 0xA0);
+                M2C_FIELD(arg0, void **, 0xA4) = NULL;
+                M2C_FIELD(arg0, s32 *, 0xA0)   = 0;
+                return;
+            }
+            var_r2 = var_r1;
+            var_r1 = *var_r1;
+            if (var_r1 == NULL) {
+                return;
+            }
+            goto loop_7;
+        }
+    }
+}

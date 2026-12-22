@@ -1,0 +1,8 @@
+#include "m2c.h"
+
+M2C_UNK func_0215b12c(s32);                         /* extern */
+
+s32 func_02079c74(s32 arg0) {
+    func_0215b12c(arg0 + 0x54);
+    return arg0;
+}
