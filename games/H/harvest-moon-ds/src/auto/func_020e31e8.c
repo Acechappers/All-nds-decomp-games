@@ -1,0 +1,74 @@
+#include "m2c.h"
+typedef struct {
+    u8 f0 : 1;
+    u8 f1 : 1;
+    u8 f2 : 1;
+    u8 f3 : 1;
+    u8 f4 : 1;
+    u8 f56 : 2;
+    u8 f7 : 1;
+    u8 b1;
+    s8 b2;
+    s8 b3;
+    s16 h4;
+    s16 h6;
+    u16 h8;
+    s8 b0a;
+    u8 pad;
+} E;
+typedef struct {
+    s32 x0;
+    s32 id;
+    u8 p8[0x15];
+    s8 b1d;
+    u8 p1e[0x2E];
+    s8 b4c, b4d, b4e, b4f, b50;
+    u8 p51;
+    s16 h52, h54;
+    u8 p56[10];
+    s16 h60, h62;
+    u8 p64[4];
+    s32 x68, x6c;
+} S;
+typedef struct {
+    u16 v[5];
+} T;
+extern u8 *data_021c8c5c;
+extern u16 data_0215d1a0;
+extern T data_0215d15a[];
+extern void func_020f3c14(S *, s32);
+extern void func_020f3b20(S *, s32, s32);
+extern void func_020f3630(S *);
+extern void func_020f3c1c(S *, s32);
+void func_020e31e8(S *s) {
+    E *e;
+    s->h52 = 0;
+    s->h54 = 0;
+    s->x68 = 0;
+    s->x6c = 0;
+    s->h60 = -1;
+    s->h62 = -1;
+    s->b4c = 0;
+    s->b4d = 0;
+    s->b4e = 0;
+    s->b4f = 1;
+    s->b50 = 0;
+    s->b1d = 1;
+    func_020f3c14(s, 3);
+    func_020f3b20(s, 0, 2);
+    func_020f3630(s);
+    func_020f3c1c(s, (u8) data_0215d1a0);
+    e      = &((E *) (data_021c8c5c + 0x5A54))[s->id - 0x53];
+    e->f0  = 1;
+    e->f1  = 0;
+    e->f2  = 0;
+    e->f3  = 0;
+    e->f56 = 0;
+    e->f7  = 0;
+    e->b2  = 0;
+    e->b3  = 0;
+    e->h4  = 0;
+    e->h6  = 0;
+    e->b0a = 0;
+    e->h8  = data_0215d15a[e->b1].v[s->b50];
+}

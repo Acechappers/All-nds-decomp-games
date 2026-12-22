@@ -1,0 +1,56 @@
+#include "m2c.h"
+typedef struct {
+    u32 a : 3;
+    u32 b : 5;
+    u32 c : 3;
+    u32 d : 10;
+    u32 e : 10;
+    u32 f : 1;
+    u16 g : 3;
+    u16 h : 3;
+    u16 i : 3;
+    u16 j : 7;
+    u8 k : 1;
+    u8 l : 1;
+    u8 m : 6;
+    s8 b7, b8, b9, bA;
+    u8 bB0 : 1;
+    u8 bB1 : 1;
+    u8 bBr : 6;
+    s16 hC, hE;
+    u16 n0 : 1;
+    u16 n1 : 1;
+    u16 n2 : 1;
+    u16 nr : 13;
+    s16 h12, h14, h16;
+} E;
+extern s8 *data_021c8c5c;
+void func_020dabd0(s32 *arg0) {
+    E *e   = &((E *) (data_021c8c5c + 0x5EAC))[arg0[1] - 0x37];
+    e->a   = 3;
+    e->b   = 0;
+    e->c   = 0;
+    e->d   = 0;
+    e->e   = 0;
+    e->f   = 0;
+    e->k   = 0;
+    e->l   = 0;
+    e->m   = 0;
+    e->hC  = 0;
+    e->g   = 0;
+    e->h   = 0;
+    e->i   = 0;
+    e->j   = 0;
+    e->b7  = 0;
+    e->b8  = 0;
+    e->b9  = 0;
+    e->bA  = 0;
+    e->bB1 = 0;
+    e->hE  = 0;
+    e->n0  = 0;
+    e->n1  = 0;
+    e->n2  = 0;
+    e->h12 = 0;
+    e->h14 = 0;
+    e->h16 = 0;
+}
