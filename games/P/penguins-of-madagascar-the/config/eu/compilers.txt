@@ -241,3 +241,1455 @@ src/auto/func_020ffb80.c 2.0/sp1p5
 src/auto/func_020ffbb0.c 2.0/sp1p5
 src/auto/func_020ffbc4.c 2.0/sp1p5
 src/auto/func_020ffbf4.c 2.0/sp1p5
+src/auto/AutoloadCallback.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02004eac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02004eb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02004eb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a170.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a174.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a1f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a5a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a84c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200a858.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200acdc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200b03c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200b04c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200b1dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200b224.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200b91c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200ba78.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200ba90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200baa4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200babc.c dsi/1.1
+src/auto/func_0200bb20.c dsi/1.1
+src/auto/func_0200bbfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bc80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bce4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bcf0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bcfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bd80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bde4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bdf0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200bea0.c dsi/1.1
+src/auto/func_0200bf84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200c5f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200c820.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200c850.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200c86c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200cc2c.c dsi/1.1
+src/auto/func_0200cd30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d240.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d2c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d5e0.c dsi/1.1
+src/auto/func_0200d794.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d7ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d810.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d83c.c dsi/1.1
+src/auto/func_0200d8f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d8f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d8fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200d904.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200e394.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200e628.c dsi/1.1
+src/auto/func_0200ed50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200ed58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f318.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f33c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f344.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f4c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f510.c dsi/1.1
+src/auto/func_0200f550.c dsi/1.1
+src/auto/func_0200f598.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f5c8.c dsi/1.1
+src/auto/func_0200f730.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f7a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f928.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0200f9b0.c dsi/1.1
+src/auto/func_0200f9d8.c dsi/1.1
+src/auto/func_0200fa08.c dsi/1.1
+src/auto/func_0201102c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020110b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02011684.c dsi/1.1
+src/auto/func_02011ca4.c dsi/1.1
+src/auto/func_02014030.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02014874.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201557c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201668c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020179b4.c dsi/1.1
+src/auto/func_02017a04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02017a10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02017a24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02017be4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201802c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020182dc.c dsi/1.1
+src/auto/func_02018698.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020186ac.c dsi/1.1
+src/auto/func_020186cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020187b4.c dsi/1.1
+src/auto/func_02018c10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02018c14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02018c90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020192a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020199e4.c dsi/1.1
+src/auto/func_02019cac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02019e38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02019f48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201a25c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201a4a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201a978.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201a9a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201a9bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201abb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ac50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201aed8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201b2ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201b41c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201b428.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201b884.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201b888.c dsi/1.1
+src/auto/func_0201c414.c dsi/1.1
+src/auto/func_0201c8c4.c dsi/1.1
+src/auto/func_0201ca34.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ca44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201cb98.c dsi/1.1
+src/auto/func_0201ccac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ccb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201cfd4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201d0a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201d0b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201d8d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201dfe0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201eb2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ecf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ee30.c dsi/1.1
+src/auto/func_0201ee50.c dsi/1.1
+src/auto/func_0201ee64.c dsi/1.1
+src/auto/func_0201ee78.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ee80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201f1a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201fac0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201fb20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ff58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0201ffc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02020198.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020201f8.c dsi/1.1
+src/auto/func_02020c48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02020c50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020210b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02021a14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02021a18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02021f48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02022794.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02023724.c dsi/1.1
+src/auto/func_02024b94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025094.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202540c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020258f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025a48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025a60.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025e54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025e80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025f5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025f74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025f8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02025fa4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020262cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202647c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020265e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02026b58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02026d78.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02026e54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02026e58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020270bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027480.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027484.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027488.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202748c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020277d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020278e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020278e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020278f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027998.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027aa4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027b00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02027b14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028138.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028144.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028160.c dsi/1.1
+src/auto/func_020281a0.c dsi/1.1
+src/auto/func_020281bc.c dsi/1.6sp2
+src/auto/func_020282a4.c dsi/1.1
+src/auto/func_02028420.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028478.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020288c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028a30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028f88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02028f8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02029d54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ab90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ab94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ab9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202aba0.c dsi/1.1
+src/auto/func_0202abe8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202abfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ac10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ac1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202afd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202b1ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202b28c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202eb94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202ec00.c dsi/1.1
+src/auto/func_0202f290.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202f37c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0202f398.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020362fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02036304.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203630c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020365ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02036ef4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020379a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020379a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020385a4.c dsi/1.1
+src/auto/func_02039498.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203949c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020394a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020394b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020394d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02039634.c dsi/1.1
+src/auto/func_020399bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02039b04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02039de4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02039de8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02039dec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203a0c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203a0e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203b3c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203b548.c dsi/1.1
+src/auto/func_0203db0c.c dsi/1.6sp2
+src/auto/func_0203ebd4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203ecf4.c dsi/1.1
+src/auto/func_0203ee50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0203f53c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020400ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02040568.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02040610.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02040688.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020406b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020408e4.c dsi/1.1
+src/auto/func_02041a44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02041a6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02041f9c.c dsi/1.6sp2
+src/auto/func_02042010.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02042020.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02042138.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020422e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02042938.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020432f8.c dsi/1.1
+src/auto/func_0204330c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02043320.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02043334.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02043348.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204335c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02043370.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02043aa4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02044664.c dsi/1.1
+src/auto/func_02045a4c.c dsi/1.1
+src/auto/func_02047940.c dsi/1.1
+src/auto/func_02047a9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02047be4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02047f0c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204810c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048474.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204847c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048484.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204848c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020486e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020486f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020489c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020489ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048afc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048b10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048b38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048b54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048b60.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02048b6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02049a9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02049aa8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204a128.c dsi/1.1
+src/auto/func_0204a3a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204a3c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204a628.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204a640.c dsi/1.1
+src/auto/func_0204a69c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204a6b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204aae4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ab28.c dsi/1.1
+src/auto/func_0204abc8.c dsi/1.1
+src/auto/func_0204abf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ac04.c dsi/1.1
+src/auto/func_0204ac54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ac80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ac98.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204aca8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204acb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204b1d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204b2ac.c dsi/1.1
+src/auto/func_0204b344.c dsi/1.1
+src/auto/func_0204b9e8.c dsi/1.1
+src/auto/func_0204c034.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c098.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c36c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c3a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c3e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c3ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c3f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c404.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c408.c dsi/1.1
+src/auto/func_0204c774.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204c94c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ca20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ca30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204caf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204cc8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204cd80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ce4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ce94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ceb4.c dsi/1.1
+src/auto/func_0204d7f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204d87c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204e104.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204e264.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ed1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ef5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ef64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ef68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204ef70.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204efc0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f03c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f044.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f070.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f0e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f224.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f360.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f368.c dsi/1.1
+src/auto/func_0204f458.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f9c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0204f9d0.c dsi/1.1
+src/auto/func_0204fa6c.c dsi/1.1
+src/auto/func_02050254.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02050698.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020506a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020506b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02050824.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205082c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02050b94.c dsi/1.1
+src/auto/func_02050c3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02050ec4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02050ef4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02051054.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020513c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02051a04.c dsi/1.1
+src/auto/func_02051a28.c dsi/1.1
+src/auto/func_02051e08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02051e10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02051e18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02051e20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020521b4.c dsi/1.1
+src/auto/func_02052df0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02052e10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053830.c dsi/1.1
+src/auto/func_02053858.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205386c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053880.c dsi/1.1
+src/auto/func_020538a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020538d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020538e4.c dsi/1.1
+src/auto/func_0205391c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205394c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205397c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205398c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053a84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053ac4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053ad0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053b18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053d88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02053f14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02054d80.c dsi/1.1
+src/auto/func_02055658.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02055684.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02055918.c dsi/1.1
+src/auto/func_020559cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020559d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020559f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205668c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02056788.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02056794.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0205679c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020569bc.c dsi/1.1
+src/auto/func_020569f4.c dsi/1.1
+src/auto/func_02056c7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02056c98.c dsi/1.1
+src/auto/func_02056d08.c dsi/1.1
+src/auto/func_020570a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02062c88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02062c90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02062ce8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02062f1c.c dsi/1.1
+src/auto/func_0206301c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020633b0.c dsi/1.1
+src/auto/func_02063a6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02063a74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02063a9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02063ac4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02063e30.c dsi/1.1
+src/auto/func_020646e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02065064.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206574c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02065c14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02065c1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020666b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020666c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020666c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020666d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206b4ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206c23c.c dsi/1.1
+src/auto/func_0206c25c.c dsi/1.1
+src/auto/func_0206c27c.c dsi/1.1
+src/auto/func_0206c710.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206c71c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206c888.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206d4b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206d508.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206d8e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206d8f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206d8f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206dc60.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206e3d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206e534.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206ea64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206ebf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0206f5ac.c dsi/1.1
+src/auto/func_0206fec4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070224.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020703f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070404.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070410.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207041c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070428.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070434.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070440.c dsi/1.1
+src/auto/func_02070454.c dsi/1.1
+src/auto/func_02070510.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070518.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020705d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020705dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070a00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070a2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070c04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070d68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070db8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070e10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02070e18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02071188.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020719dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02071ae4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02071e74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02071f1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020728b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020729e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02072da4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020737e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02073dc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02073dcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02074978.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075140.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075148.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075658.c dsi/1.1
+src/auto/func_02075788.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207578c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075a44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075ac8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075ae0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075ba0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075bac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075bb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075bc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075bd8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02075bdc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02076bd4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02076bdc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02076be4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02077d18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207825c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02078830.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02078aac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02079b20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207a308.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207a5cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207a638.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b13c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b144.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b14c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b230.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b288.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b414.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207b5e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207bb3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207bed8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207bee4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207beec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207bef4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207cbdc.c dsi/1.1
+src/auto/func_0207d078.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d158.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d210.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d260.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d268.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d2ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207d2f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207dd64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e1c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e364.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e4cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e4d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e558.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207e560.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207f6b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207f6b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207f86c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fc64.c dsi/1.1
+src/auto/func_0207fe18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0207fe94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020805ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02080644.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02080f10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208129c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02081468.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02081488.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020814f0.c dsi/1.1
+src/auto/func_020817f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02081810.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02081c84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02082934.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02082cac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02082f88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020837d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02083864.c dsi/1.1
+src/auto/func_02086604.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086930.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086a20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086a24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086a34.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086a44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086a58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086ab0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086b14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086b24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086b4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086b58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086be0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086d18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086e30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086e40.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02086ea4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020870c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020870f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087134.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087144.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087150.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020871f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020872dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087340.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208736c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208766c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020876dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087b1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087ca0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087cb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087d04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02087d50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020880ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020880f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020882f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088304.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088308.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088360.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088520.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088584.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088640.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088648.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088b70.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02088b74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208a7f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208b7bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208b984.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208be9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208c490.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208c8a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208c8ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208c8b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208cbe4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208cbe8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d050.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d094.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d0d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d0d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d220.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d224.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d22c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d238.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d240.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d24c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d258.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d268.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d270.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d278.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d2dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d744.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d748.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d76c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d770.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d77c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208d780.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208daa4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208dd70.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208dd7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208def8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208e0c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208e10c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208e110.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208e648.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208ee9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208f640.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208f648.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208f650.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0208f8a8.c dsi/1.1
+src/auto/func_0208ffbc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020901cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090310.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090388.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020905fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090604.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090610.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209074c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090758.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090b08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02090b68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209115c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02091908.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02091b64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02091bc8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020929b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092b90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092e18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092e78.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092ed0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02092f74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02093674.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02093c08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02093c14.c dsi/1.1
+src/auto/func_02093c98.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02093ca4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02093cf4.c dsi/1.1
+src/auto/func_02093dec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02094130.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02094738.c dsi/1.1
+src/auto/func_02094a28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02094aa0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02094c9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02094ca8.c dsi/1.1
+src/auto/func_020953ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020954f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020955d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020956f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020957f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02095c38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02095d5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02095e38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02095fd8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096180.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209629c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020963ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020964ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096668.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020969cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096a24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096bc8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096cb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096df4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02096f50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02097114.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020971f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209736c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020974dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02097bb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02097ca4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02097da4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02097ec8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098024.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098120.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098254.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020983b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020984cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098598.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020986d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098814.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209891c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098a48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098ba8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098cec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02098e5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209901c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099598.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020995a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209966c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020996dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020996e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099760.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099768.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020997ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209985c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020998cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020998d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099948.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020999b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020999c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099a4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099a54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099ae8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099af0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099b84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099b8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099c38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099c40.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099cdc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099ce4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099d78.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099d80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099e1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099e24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099eb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099eb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099f4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02099f54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a008.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a010.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a08c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a0fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a104.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a178.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a180.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a21c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a224.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a2b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a2c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a35c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a364.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a3f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a400.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a4bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a52c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a534.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a5d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a5e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a654.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a6c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a6cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a740.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a748.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a7bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a7c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a880.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a888.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a8fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a96c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209a974.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209aa08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209aa10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209aacc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209ab3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209ab44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209abd8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209ac48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209ac50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209accc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e2cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e358.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e360.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e374.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e384.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e490.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e4cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e630.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e70c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e710.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e890.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209e898.c dsi/1.1
+src/auto/func_0209eafc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209eb04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209ed3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209f2dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209f4d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0209f798.c dsi/1.1
+src/auto/func_0209f7d8.c dsi/1.1
+src/auto/func_020a04f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a04f4.c dsi/1.1
+src/auto/func_020a0578.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a057c.c dsi/1.1
+src/auto/func_020a0600.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a0604.c dsi/1.1
+src/auto/func_020a0688.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a0778.c dsi/1.1
+src/auto/func_020a0ac4.c dsi/1.1
+src/auto/func_020a0e70.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a0e74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a0f38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a13a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a1414.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a141c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a1484.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a14f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a1564.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a156c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2718.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2808.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2868.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a28f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a290c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2954.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2968.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2974.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2994.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2bf4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a2fd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a3034.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a3050.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a3064.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a3078.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a308c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a30a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a30b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a30d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a3590.c dsi/1.1
+src/auto/func_020a3d38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a45d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a45ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a45fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a46d4.c dsi/1.1
+src/auto/func_020a46f8.c dsi/1.1
+src/auto/func_020a4854.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a4860.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a4bc8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a4d84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5140.c dsi/1.1
+src/auto/func_020a5158.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a551c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5538.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a563c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a58d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a58e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a58e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a58e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5c4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5c84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5c8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5c94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a5ca4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a6864.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a69f4.c dsi/1.1
+src/auto/func_020a770c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a7c94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a7cb4.c dsi/1.1
+src/auto/func_020a7ec4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a7f9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8038.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a87f8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a87fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8800.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8a18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8a20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8b50.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8b68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8ba8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8bac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8c38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8c3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8da8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a8f54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9048.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9240.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9258.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9524.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9558.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020a9734.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa148.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa1ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa2c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa2c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa63c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa71c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aa724.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aaccc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020aaeec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ab18c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ab5a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ab5b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ab94c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020abab8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ac6a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ac6b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ac898.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ac8a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020adca0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae190.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae2b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae2c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae37c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae388.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae398.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae3e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae3e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae3ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae6a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae6ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae8ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae930.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae958.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ae9d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020af1cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020af4a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b046c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0478.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0488.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b04a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b04b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b04bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b04c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0784.c dsi/1.1
+src/auto/func_020b0810.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0814.c dsi/1.1
+src/auto/func_020b08a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0948.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b0954.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b169c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b170c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b2730.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b3a08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b3f84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4798.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4f00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b4fec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b503c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b5044.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b54a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b60fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b804c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b80d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b846c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b85d8.c dsi/1.1
+src/auto/func_020b865c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8bfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8cc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8cec.c dsi/1.1
+src/auto/func_020b8d70.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8dc0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8e30.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8e38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8eac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020b8f04.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ba7c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020baa00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bc29c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bcbbc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bd604.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bd780.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bd788.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bdaa0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bdb4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bdb64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bde38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bf044.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bf418.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bf424.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bf6b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bfae0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020bfd74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c013c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c04dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c05ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c06c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c1030.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c13b4.c dsi/1.1
+src/auto/func_020c17c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c2b3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c2b74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c2bd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c2c5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c2cc4.c dsi/1.1
+src/auto/func_020c2e40.c dsi/1.1
+src/auto/func_020c2ec4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c3030.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c30f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c342c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c39ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c3f9c.c dsi/1.1
+src/auto/func_020c4020.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c5268.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c52c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c5320.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c539c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c5890.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c58a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c6634.c dsi/1.1
+src/auto/func_020c66b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c6708.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c7a34.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c7a44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c7e3c.c dsi/1.1
+src/auto/func_020c7ec8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c7ecc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c7f28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c8a3c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c92ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c93b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c9420.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c947c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020c9f74.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ca08c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ca0dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ca0e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cabcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cb434.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cb618.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cbe88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ccab4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cd240.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ced0c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cfbd8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cfd68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020cfdbc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d0508.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d0c18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d1334.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d1338.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d13b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d13c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d1434.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d15fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d1e4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d2bd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d2d48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d2d8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d3520.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d42a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d441c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d4460.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d4b58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d58dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d5a54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d5a98.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d6860.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d69d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d6a1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d73e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d75b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d7680.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d7d2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d7dfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d7ecc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d7f9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d806c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d813c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d820c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d82dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d83ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d847c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d854c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d861c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d86ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d87bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d888c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d895c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8cc8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8cd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8d5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8d64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8df0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8df8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8e84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8e8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8f18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8f20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8fac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d8fb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9040.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9048.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d90d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d90dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9168.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9170.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d91fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9204.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9290.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9298.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9324.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d932c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d93b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d93c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d944c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9454.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d94e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d94e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d9574.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020d957c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020db11c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020db130.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020dbc80.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020dd604.c dsi/1.1
+src/auto/func_020ddf58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ddf5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020de218.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020de220.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020de294.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020de660.c dsi/1.1
+src/auto/func_020df474.c dsi/1.1
+src/auto/func_020df500.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020df504.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020df560.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e0450.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e0de0.c dsi/1.1
+src/auto/func_020e1694.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e17f4.c dsi/1.1
+src/auto/func_020e1dcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1dd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1e2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1e34.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1ea8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1f7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e1f84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e2018.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e328c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e3618.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e42d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e4a68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e4e4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e5c68.c dsi/1.1
+src/auto/func_020e5f24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e5f28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e5f84.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e5f8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e6000.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e60d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e60dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e6fd8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e6fec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e7000.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e7014.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e8598.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e85a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e85ac.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e8b10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e8b60.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e8e44.c dsi/1.1
+src/auto/func_020e8ec8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e8f10.c dsi/1.1
+src/auto/func_020e8f94.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9130.c dsi/1.1
+src/auto/func_020e91b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e91fc.c dsi/1.1
+src/auto/func_020e9280.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e92c8.c dsi/1.1
+src/auto/func_020e934c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9394.c dsi/1.1
+src/auto/func_020e9418.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9460.c dsi/1.1
+src/auto/func_020e94e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9570.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e95e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9650.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e96c0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9730.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e97a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9810.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020e9f88.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ea440.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ea570.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ea6a0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eab68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb0a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb0b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb0c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb318.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb3c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb444.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020eb4f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ebecc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec124.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec150.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec164.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec178.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec19c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec360.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec368.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec3e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec454.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec45c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec4d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec4e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec554.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec55c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec5e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec5e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec66c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec674.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec6e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ec6f0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f18fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1904.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f190c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1914.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f191c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1928.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1930.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f19d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1b4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1b9c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1bb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1bc4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1bcc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1bf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c18.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c20.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1c28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1e44.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1e4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f1fcc.c dsi/1.1
+src/auto/func_020f21fc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f224c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f2948.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f2f5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3068.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f317c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3188.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f31d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f37e4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3828.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3880.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f38d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3950.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3958.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f39cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f39d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3a48.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3ab8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3ac0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f3b00.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f4580.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f45d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f45d8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f466c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f47b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f4b2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f4d24.c dsi/1.1
+src/auto/func_020f4db4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f5324.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f535c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f78b0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f79dc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020f9d68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fdcfc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fdd08.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fddb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fde38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe030.c dsi/1.1
+src/auto/func_020fe110.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe11c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe120.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe124.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe12c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020fe1c4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ff1cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ff598.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ff618.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ff624.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ff660.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_020ffb1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02100198.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021001a8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02101fb8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021020d0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02102178.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0210228c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021022bc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021023cc.c dsi/1.1
+src/auto/func_02102560.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021028b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02102944.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02102eb4.c dsi/1.1
+src/auto/func_02103054.c dsi/1.1
+src/auto/func_021030bc.c dsi/1.1
+src/auto/func_021034b8.c dsi/1.1
+src/auto/func_02103900.c dsi/1.1
+src/auto/func_02103b18.c dsi/1.1
+src/auto/func_02103c8c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02104308.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02104318.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02104328.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021043a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02104ca4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0210534c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02106264.c dsi/1.1
+src/auto/func_02107730.c dsi/1.1
+src/auto/func_02108630.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0211dc14.c dsi/1.1
+src/auto/func_0211fd90.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212093c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120aa8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120ad0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120ae0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120aec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120af8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02120d44.c dsi/1.1
+src/auto/func_02121860.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02121874.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02121880.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02121c38.c dsi/1.1
+src/auto/func_02121e38.c dsi/1.1
+src/auto/func_02122094.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021220a0.c dsi/1.1
+src/auto/func_0212217c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212218c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02122470.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02123848.c dsi/1.1
+src/auto/func_0212396c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212424c.c dsi/1.1
+src/auto/func_02124a58.c dsi/1.1
+src/auto/func_02124adc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212514c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02125158.c dsi/1.1
+src/auto/func_0212561c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02125800.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212580c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02125b64.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02125b6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02125cc8.c dsi/1.1
+src/auto/func_02125d14.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127574.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127758.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127854.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127d1c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127f5c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02127fb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021281f4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02128248.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212a17c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212a9e4.c dsi/1.1
+src/auto/func_0212aa08.c dsi/1.1
+src/auto/func_0212aa2c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212aa40.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212aa54.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212aa68.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212aa7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212aa90.c dsi/1.1
+src/auto/func_0212aab8.c dsi/1.1
+src/auto/func_0212aba0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212abb4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212abc8.c dsi/1.1
+src/auto/func_0212abec.c dsi/1.1
+src/auto/func_0212ac10.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ac24.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ac38.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ac4c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ac60.c dsi/1.1
+src/auto/func_0212ac88.c dsi/1.1
+src/auto/func_0212acb0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212acc0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ae7c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212c90c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d0dc.c dsi/1.1
+src/auto/func_0212d108.c dsi/1.1
+src/auto/func_0212d128.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d140.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d158.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d174.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d1d4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d1ec.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d30c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d394.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212d788.c dsi/1.1
+src/auto/func_0212dbdc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ddd0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212dddc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212e170.c dsi/1.1
+src/auto/func_0212e194.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212e2c8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212e6e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ec0c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ede8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212edf8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212f2b8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212f358.c dsi/1.1
+src/auto/func_0212f680.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212f6e4.c dsi/1.1
+src/auto/func_0212fb28.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212fce4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0212ffd4.c dsi/1.1
+src/auto/func_021300e8.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021305b4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02130b58.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02130b6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02131298.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021317e0.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02131e6c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0213219c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021321b0.c dsi/1.1
+src/auto/func_021326a4.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021326cc.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0213275c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_02133600.c dsi/1.1
+src/auto/func_02133620.c dsi/1.1
+src/auto/func_02133640.c dsi/1.1
+src/auto/func_02133664.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_0213367c.c 1.2/sp2p3 -proc arm7tdmi
+src/auto/func_021343f8.c 1.2/sp2p3 -proc arm7tdmi
