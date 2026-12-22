@@ -272,3 +272,6 @@ src/auto/func_02098a44.c 2.0/sp1p5 -O2,p
 src/auto/func_02099b60.c 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_0209e9ac.c 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_0209f084.c 2.0/sp1p5 -O2,p
+src/auto/func_020048f0.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
+src/auto/func_0200bbd8.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
+src/auto/func_0200ec70.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
