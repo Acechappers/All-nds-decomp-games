@@ -1,0 +1,11 @@
+/* compiler: 1.2/sp2p3  */
+/* func_0205a4fc from children-of-mana/src/auto/func_0205a4fc.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef long s32;
+typedef s32 M2C_UNK;
+extern M2C_UNK func_02007e84(M2C_UNK);
+extern M2C_UNK func_02007fb8(M2C_UNK);
+void func_02008708(void) {
+    func_02007e84(3);
+    func_02007fb8(0);
+}
