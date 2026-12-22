@@ -1,0 +1,5 @@
+/* compiler: 2.0/sp1p5 */
+#include "m2c.h"
+
+u32 data_0218cad0[12] = {0x438B6195, 0x7297CC82, 0x6F8FCD82, 0xEA82E782, 0xA282C882, 0x4281BC82,
+                         0x82BC910A, 0x827297CC, 0x824991F0, 0x82C582F1, 0x81EA82AD, 0x00000542};

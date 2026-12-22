@@ -1,0 +1,10 @@
+/* compiler: 2.0/sp1p5 */
+#include "m2c.h"
+
+extern u8 data_021721e0[];
+
+const u32 data_021721f0[2]  = {(u32) &data_021721e0, 0x00000002};
+const u32 data_021721f8[28] = {0x00000288, 0xFFFF0004, 0x00300288, 0xFFFF0004, 0x00300280, 0xFFFF0004, 0x00500280,
+                               0xFFFF0004, 0x00500240, 0xFFFF0004, 0x00FC0240, 0xFFFF0004, 0x00FC0238, 0xFFFF0004,
+                               0x01300238, 0xFFFF0004, 0x013001F8, 0xFFFF0004, 0x014801F8, 0xFFFF0004, 0x01480100,
+                               0xFFFF0004, 0x01280100, 0xFFFF0004, 0x012800DC, 0xFFFF0004, 0x007000DC, 0xFFFF0004};
