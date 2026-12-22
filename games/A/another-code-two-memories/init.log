@@ -1,0 +1,14 @@
+[INFO ] Loading ROM from extract/eu/config.yaml
+[WARN ] Local function call from 0x020545cc in ARM9 main to 0x020550fc goes to middle of function 'func_020550ec' at 0x020550ec, adding an external label symbol
+[WARN ] Local function call from 0x020545d4 in ARM9 main to 0x02055148 goes to middle of function 'func_02055138' at 0x02055138, adding an external label symbol
+[WARN ] Local function call from 0x02054678 in ARM9 main to 0x020550fc goes to middle of function 'func_020550ec' at 0x020550ec, adding an external label symbol
+[WARN ] Local function call from 0x02054680 in ARM9 main to 0x02055148 goes to middle of function 'func_02055138' at 0x02055138, adding an external label symbol
+[WARN ] Local function call from 0x02054f9c in ARM9 main to 0x020550fc goes to middle of function 'func_020550ec' at 0x020550ec, adding an external label symbol
+[WARN ] Local function call from 0x02054fa4 in ARM9 main to 0x02055148 goes to middle of function 'func_02055138' at 0x02055138, adding an external label symbol
+[WARN ] Local function call from 0x02056444 in ARM9 main to 0x0205ae14 goes to middle of function 'func_0205a7c0' at 0x0205a7c0, adding an external label symbol
+[WARN ] Local function call from 0x02056b84 in ARM9 main to 0x0205ad28 goes to middle of function 'func_0205a7c0' at 0x0205a7c0, adding an external label symbol
+[WARN ] Local function call from 0x02057010 in ARM9 main to 0x0205b338 goes to middle of function 'func_0205b32c' at 0x0205b32c, adding an external label symbol
+[WARN ] Local function call from 0x02058610 in ARM9 main to 0x0205ad28 goes to middle of function 'func_0205a7c0' at 0x0205a7c0, adding an external label symbol
+[WARN ] Local function call from 0x02058968 in ARM9 main to 0x0205ad28 goes to middle of function 'func_0205a7c0' at 0x0205a7c0, adding an external label symbol
+[WARN ] Local function call from 0x02059224 in ARM9 main to 0x0205b338 goes to middle of function 'func_0205b32c' at 0x0205b32c, adding an external label symbol
+[WARN ] Local function call from 0x0205b35c in ARM9 main to 0x0205b748 goes to middle of function 'func_0205b740' at 0x0205b740, adding an external label symbol

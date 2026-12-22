@@ -1,0 +1,36 @@
+func_ov033_02166b00 kind:function(arm,size=0x54) addr:0x02166b00
+func_ov033_02166b54 kind:function(arm,size=0x54) addr:0x02166b54
+func_ov033_02166ba8 kind:function(arm,size=0x54) addr:0x02166ba8
+func_ov033_02166bfc kind:function(arm,size=0x54) addr:0x02166bfc
+func_ov033_02166c50 kind:function(arm,size=0xbc) addr:0x02166c50
+func_ov033_02166d0c kind:function(arm,size=0x15c) addr:0x02166d0c
+func_ov033_02166e68 kind:function(arm,size=0x190) addr:0x02166e68
+func_ov033_02166ff8 kind:function(arm,size=0x27c) addr:0x02166ff8
+func_ov033_02167274 kind:function(arm,size=0x28) addr:0x02167274
+func_ov033_0216729c kind:function(arm,size=0x98) addr:0x0216729c
+func_ov033_02167334 kind:function(arm,size=0x484) addr:0x02167334
+data_ov033_021677c0 kind:data(any) addr:0x021677c0
+data_ov033_021677c4 kind:data(any) addr:0x021677c4
+data_ov033_021677c8 kind:data(any) addr:0x021677c8
+data_ov033_021677cc kind:data(any) addr:0x021677cc
+data_ov033_021677d4 kind:data(any) addr:0x021677d4
+data_ov033_021677dc kind:data(any) addr:0x021677dc
+data_ov033_021677e4 kind:data(any) addr:0x021677e4
+data_ov033_021677ec kind:data(any) addr:0x021677ec
+data_ov033_02167830 kind:data(any) addr:0x02167830
+data_ov033_02167864 kind:data(any) addr:0x02167864 ambiguous
+data_ov033_021678a8 kind:data(any) addr:0x021678a8
+data_ov033_021678e0 kind:data(any) addr:0x021678e0 ambiguous
+data_ov033_02167900 kind:data(any) addr:0x02167900 ambiguous
+data_ov033_0216790c kind:data(any) addr:0x0216790c
+data_ov033_0216792c kind:data(any) addr:0x0216792c ambiguous
+data_ov033_02167934 kind:data(any) addr:0x02167934
+data_ov033_0216793c kind:data(any) addr:0x0216793c
+data_ov033_02167944 kind:data(any) addr:0x02167944
+data_ov033_0216794c kind:data(any) addr:0x0216794c
+data_ov033_02167950 kind:data(any) addr:0x02167950
+data_ov033_02167958 kind:data(any) addr:0x02167958
+data_ov033_02167960 kind:data(any) addr:0x02167960
+data_ov033_02167980 kind:bss addr:0x02167980
+data_ov033_02167984 kind:bss addr:0x02167984
+data_ov033_02167988 kind:bss addr:0x02167988

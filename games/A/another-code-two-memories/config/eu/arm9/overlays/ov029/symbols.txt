@@ -1,0 +1,27 @@
+func_ov029_02166b00 kind:function(arm,size=0x58) addr:0x02166b00
+func_ov029_02166b58 kind:function(arm,size=0x1d0) addr:0x02166b58
+func_ov029_02166d28 kind:function(arm,size=0x4) addr:0x02166d28
+func_ov029_02166d2c kind:function(arm,size=0x208) addr:0x02166d2c
+func_ov029_02166f34 kind:function(arm,size=0xa8) addr:0x02166f34
+func_ov029_02166fdc kind:function(arm,size=0x88) addr:0x02166fdc
+func_ov029_02167064 kind:function(arm,size=0x354) addr:0x02167064
+data_ov029_021673c0 kind:data(any) addr:0x021673c0
+data_ov029_021673c4 kind:data(any) addr:0x021673c4
+data_ov029_021673c8 kind:data(any) addr:0x021673c8
+data_ov029_021673cc kind:data(any) addr:0x021673cc
+data_ov029_021673d0 kind:data(any) addr:0x021673d0
+data_ov029_021673d8 kind:data(any) addr:0x021673d8
+data_ov029_02167404 kind:data(any) addr:0x02167404
+data_ov029_02167454 kind:data(any) addr:0x02167454
+data_ov029_021674a4 kind:data(any) addr:0x021674a4
+data_ov029_021674ac kind:data(any) addr:0x021674ac
+data_ov029_021674b4 kind:data(any) addr:0x021674b4
+data_ov029_021674bc kind:data(any) addr:0x021674bc
+data_ov029_021674c4 kind:data(any) addr:0x021674c4
+data_ov029_021674c8 kind:data(any) addr:0x021674c8
+data_ov029_021674d0 kind:data(any) addr:0x021674d0
+data_ov029_021674d8 kind:data(any) addr:0x021674d8
+data_ov029_021674dc kind:data(any) addr:0x021674dc ambiguous
+data_ov029_021674e0 kind:bss addr:0x021674e0
+data_ov029_021674e4 kind:bss addr:0x021674e4
+data_ov029_021674e8 kind:bss addr:0x021674e8
