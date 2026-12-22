@@ -1,0 +1,65 @@
+/* compiler: 2.0/sp1p5 -flag no-opt_propagation */
+#include "m2c.h"
+typedef struct {
+    u32 w0a : 3;
+    u32 w0b : 5;
+    u32 w0c : 3;
+    u32 w0d : 10;
+    u32 w0e : 10;
+    u32 w0f : 1;
+    u16 h4a : 3;
+    u16 h4b : 3;
+    u16 h4c : 3;
+    u16 h4d : 7;
+    u8 b6a : 1;
+    u8 b6b : 1;
+    u8 b6c : 6;
+    u8 b7;
+    u8 b8;
+    u8 b9;
+    u8 ba;
+    u8 bb0 : 1;
+    u8 bb1 : 1;
+    u8 bb2 : 6;
+    s16 hc;
+    s16 he;
+    u8 b10a : 1;
+    u8 b10b : 1;
+    u8 b10c : 1;
+    u8 b10d : 5;
+    u8 b11a : 2;
+    u8 b11b : 1;
+    u8 b11c : 5;
+    u8 pad[6];
+} Ent;
+extern s8 *data_021c8c5c;
+void func_020d37e8(void *arg0) {
+    s32 n   = M2C_FIELD(arg0, s32 *, 4) - 0x37;
+    Ent *e  = (Ent *) (data_021c8c5c + 0x5EAC) + n;
+    e->w0a  = 1;
+    e->w0b  = 0;
+    e->w0c  = 0;
+    e->w0d  = 0;
+    e->w0e  = 0;
+    e->w0f  = 0;
+    e->b6a  = 0;
+    e->b6b  = 0;
+    e->b6c  = 0;
+    e->hc   = 0;
+    e->h4a  = 0;
+    e->h4b  = 0;
+    e->h4c  = 0;
+    e->h4d  = 0;
+    e->b7   = 0;
+    e->b8   = 0;
+    e->b9   = 0;
+    e->ba   = 0;
+    e->bb1  = 0;
+    e->he   = 0;
+    e->b10a = 0;
+    e->b10b = 0;
+    e->b10c = 0;
+    e->b10d = 0;
+    e->b11a = 0;
+    e->b11b = 0;
+}

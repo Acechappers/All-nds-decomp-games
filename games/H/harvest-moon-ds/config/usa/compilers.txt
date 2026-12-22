@@ -272,27 +272,27 @@ src/auto/func_02098a44.c 2.0/sp1p5 -O2,p
 src/auto/func_02099b60.c 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_0209e9ac.c 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_0209f084.c 2.0/sp1p5 -O2,p
+src/auto/func_0213d7c0.cpp 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
+src/auto/func_0205e0d4.cpp 2.0/sp1p5 -O2,p
+src/auto/func_020fca90.cpp 2.0/sp1p5 -O2,p
+src/auto/func_02046ac0.cpp 2.0/sp1p5 -O3,p
+src/auto/func_020d5fb8.cpp 2.0/sp1p5 -O2,p
+src/auto/func_020d9714.cpp 2.0/sp1p5 -O2,p
 src/auto/func_020048f0.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_0200bbd8.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_0200ec70.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_0201c7dc.cpp 2.0/sp1p5 -O2,p
-src/auto/func_02046ac0.cpp 2.0/sp1p5 -O3,p
 src/auto/func_02034644.c 2.0/sp1p5 -flag no-opt_arithtransformation
 src/auto/func_02038e60.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_020399b4.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_020468d8.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
-src/auto/func_0205e0d4.cpp 2.0/sp1p5 -O2,p
 src/auto/func_0205f11c.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_0207a244.cpp 2.0/sp1p5 -flag no-opt_common_subs
 src/auto/func_0207b0e8.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_0208daa0.cpp 2.0/sp1p5 -O4,p -flag no-opt_common_subs
 src/auto/func_020a8efc.cpp 2.0/sp1p5 -O4,p -flag no-opt_dead_assignments
-src/auto/func_020d5fb8.cpp 2.0/sp1p5 -O2,p
-src/auto/func_020d9714.cpp 2.0/sp1p5 -O2,p
 src/auto/func_020e2f90.c 2.0/sp1p5 -flag no-opt_common_subs
-src/auto/func_020fca90.cpp 2.0/sp1p5 -O2,p
 src/auto/func_02100b74.c 2.0/sp1p5 -flag no-opt_rebuildconditionals
-src/auto/func_0213d7c0.cpp 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto
 src/auto/func_02139444.c 1.2/sp2p3
 src/auto/func_0213b498.cpp 1.2/sp2p3
 src/auto/func_0213b714.cpp 1.2/sp2p3
@@ -302,3 +302,99 @@ src/auto/func_0213c6d8.cpp 1.2/sp2p3
 src/auto/func_0213d024.cpp 1.2/sp2p3
 src/auto/func_0213d364.c 1.2/sp2p3
 src/auto/func_021422dc.cpp 2.0/sp1p5 -O4,s
+src/auto/func_021386ec.c 1.2/sp2p3
+src/auto/func_0213876c.c 1.2/sp2p3
+src/auto/func_021389c4.c 1.2/sp2p3
+src/auto/func_02139320.c 1.2/sp2p3
+src/auto/func_02139720.c 1.2/sp2p3
+src/auto/func_0213a84c.c 1.2/sp2p3
+src/auto/func_0213a998.c 1.2/sp2p3
+src/auto/func_0213afac.c 1.2/sp2p3
+src/auto/func_0213bbdc.c 1.2/sp2p3
+src/auto/func_0213cae4.c 1.2/sp2p3
+src/auto/func_0213d160.c 1.2/sp2p3
+src/auto/func_0212ddb4.c 2.0/sp1p5 -O2,p
+src/auto/func_0212de10.c 2.0/sp1p5 -O2,p
+src/auto/func_02138b58.c 1.2/sp2p3
+src/auto/func_02138b88.c 1.2/sp2p3
+src/auto/func_0213bab8.c 1.2/sp2p3
+src/auto/func_02142e74.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02001eb4.c 2.0/sp1p5 -O4,p -flag no-opt_loop_invariants
+src/auto/func_0213d288.c 1.2/sp2p3
+src/auto/func_02139bd8.c 1.2/sp2p3
+src/auto/func_0213a630.c 1.2/sp2p3
+src/auto/func_0213acc4.c 1.2/sp2p3
+src/auto/func_020a1c78.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020aa854.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020b9c70.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020b9d14.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020c4448.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020d3450.c 2.0/sp1p5 -O4,s
+src/auto/func_020fbe8c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02138954.c 1.2/sp2p3
+src/auto/func_021390a4.c 1.2/sp2p3
+src/auto/func_0213ea2c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_0213ea84.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02146d50.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02147070.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_021474c0.c 2.0/sp1p5 -O2,p
+src/auto/func_0202cbd0.cpp 2.0/sp1p5 -flag no-opt_loop_invariants
+src/auto/func_020e5030.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020ab860.cpp 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02064ba4.cpp 2.0/base
+src/auto/func_020f1408.c 2.0/base -flag no-opt_propagation
+src/auto/func_0201e654.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_0202c20c.cpp 2.0/sp1p5 -flag no-opt_lifetimes
+src/auto/func_0204e100.cpp 2.0/base
+src/auto/func_02050fd4.cpp 2.0/base
+src/auto/func_020655fc.cpp 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02098790.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02099948.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a1794.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a19f4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a2018.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a8d58.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a8e48.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a91cc.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9358.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a939c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9454.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a94bc.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a955c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a95a0.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a96ec.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9a5c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9ad4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9b4c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9bc4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9c3c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9cac.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9d30.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9db4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9e34.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9ea8.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020a9fb4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020aa024.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020aa7dc.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020aa884.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020aaca8.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02101738.c 2.0/sp1p5 -flag no-opt_common_subs
+src/auto/func_02116ee0.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_0212a718.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_021443a8.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_021470c4.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_02032988.cpp 2.0/base
+src/auto/func_0204d2bc.cpp 2.0/base
+src/auto/func_0208f7a8.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020bdd78.c 2.0/base
+src/auto/func_020d1660.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020d2880.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020d37e8.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020e035c.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020e3314.c 2.0/sp1p5 -flag no-opt_propagation
+src/auto/func_020f5340.c 2.0/base
+src/auto/func_020fbc30.c 2.0/base
+src/auto/func_02139ec0.c 1.2/base -proc arm946e -interworking
+src/auto/func_0213cf7c.c 1.2/base -proc arm946e -interworking
+src/auto/func_0213ad94.c 1.2/base -proc arm946e -interworking
+src/auto/func_0213b018.cpp 1.2/base -proc arm946e -interworking

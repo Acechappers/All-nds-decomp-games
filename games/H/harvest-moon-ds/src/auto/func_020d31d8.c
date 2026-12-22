@@ -1,0 +1,54 @@
+#include "m2c.h"
+typedef struct {
+    u32 a : 3;
+    u32 b : 5;
+    u32 c : 3;
+    u32 d : 10;
+    u32 e : 10;
+    u32 f : 1;
+    u16 g : 3;
+    u16 h : 3;
+    u16 i : 3;
+    u16 j : 7;
+    u8 k : 1;
+    u8 l : 1;
+    u8 m : 6;
+    s8 b7, b8, b9, bA;
+    u8 bB0 : 1;
+    u8 bB1 : 1;
+    u8 bBr : 6;
+    s16 hC, hE;
+    s32 w10, w14;
+} E;
+extern s8 *data_021c8c5c;
+extern void func_020d3418(s32, s32);
+extern void func_020d334c(s32, s32, s32);
+void func_020d31d8(s32 arg0, s32 id) {
+    E *e = &((E *) (data_021c8c5c + 0x5EAC))[id - 0x37];
+    e->a = 0;
+    func_020d3418(arg0, id);
+    func_020d334c(arg0, 0, id);
+    e      = &((E *) (data_021c8c5c + 0x5EAC))[id - 0x37];
+    e->a   = 0;
+    e->b   = 0;
+    e->c   = 0;
+    e->d   = 0;
+    e->e   = 0;
+    e->f   = 0;
+    e->k   = 0;
+    e->l   = 0;
+    e->m   = 0;
+    e->hC  = 0;
+    e->g   = 0;
+    e->h   = 0;
+    e->i   = 0;
+    e->j   = 0;
+    e->b7  = 0;
+    e->b8  = 0;
+    e->b9  = 0;
+    e->bA  = 0;
+    e->bB1 = 0;
+    e->hE  = 0;
+    e->w10 = 0;
+    e->w14 = 0;
+}

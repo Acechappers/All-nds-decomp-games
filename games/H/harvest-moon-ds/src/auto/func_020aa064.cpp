@@ -1,0 +1,50 @@
+#include "m2c.h"
+class V {
+public:
+    virtual void d0();
+    virtual void d1();
+    virtual void d2();
+    virtual s32 v3();
+    virtual s32 v4();
+};
+extern "C" {
+void func_020a88b8(void *, s32);
+s32 func_020a8a28(void *);
+void func_020a89c4(void *);
+}
+struct G {
+    s32 x;
+    s32 obj;
+    s32 z;
+    G(s32 i) {
+        func_020a88b8(this, i);
+    }
+    ~G() {
+        func_020a89c4(this);
+    }
+};
+extern "C" {
+s32 func_020aa064(s32 a0, s32 a1, s32 a2) {
+    s32 count = 0;
+    for (s32 i = 0x37; i < 0x53; i++) {
+        G g(i);
+        s32 ok1 = 1;
+        s32 r   = func_020a8a28(&g);
+        if (a0 != r && a0 != 5) {
+            ok1 = 0;
+        }
+        s32 ok2 = 1;
+        if (a1 != -1 && a1 != ((V *) &g.obj)->v3()) {
+            ok2 = 0;
+        }
+        s32 ok3 = 1;
+        if (a2 != -1 && a2 != ((V *) &g.obj)->v4()) {
+            ok3 = 0;
+        }
+        if (ok1 && ok2 && ok3) {
+            count++;
+        }
+    }
+    return count;
+}
+}
