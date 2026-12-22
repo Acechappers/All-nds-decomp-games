@@ -1,0 +1,14 @@
+#include "m2c.h"
+
+extern M2C_UNK data_020a9078;
+
+void func_02077568(void *arg0) {
+    M2C_FIELD(arg0, M2C_UNK **, 0) = &data_020a9078;
+    M2C_FIELD(arg0, s32 *, 4)      = 0;
+    M2C_FIELD(arg0, s8 *, 8)       = 0;
+    M2C_FIELD(arg0, s32 *, 0x10)   = 0;
+    M2C_FIELD(arg0, s32 *, 0x14)   = 0;
+    M2C_FIELD(arg0, s16 *, 0x18)   = 0;
+    M2C_FIELD(arg0, s16 *, 0x1A)   = 0;
+    M2C_FIELD(arg0, s8 *, 0xC)     = 0;
+}

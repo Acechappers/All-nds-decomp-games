@@ -124,3 +124,19 @@ src/auto/func_ov009_020c7a3c.cpp 2.0/sp1p5
 src/auto/func_ov009_020c7a4c.cpp 2.0/sp1p5
 src/auto/func_ov009_020c7a5c.cpp 2.0/sp1p5
 src/auto/func_ov009_020c7a6c.cpp 2.0/sp1p5
+src/auto/func_02000f7c.c 2.0/sp1p5 -O2,p
+src/auto/func_02002f28.c 2.0/sp1p5 -O2,p
+src/auto/func_02003124.c 2.0/sp1p5 -O2,p
+src/auto/func_0200bfbc.c 2.0/sp1p5 -O2,p
+src/auto/func_0200e500.c 2.0/sp1p5 -O2,p
+src/auto/func_02032b38.c 2.0/sp1p5 -O2,p
+src/auto/func_02032ce0.c 2.0/sp1p5 -O2,p
+src/auto/func_020332e8.c 2.0/sp1p5 -O2,p
+src/auto/func_02041298.c 2.0/sp1p5 -O2,p
+src/auto/func_02041558.c 2.0/sp1p5 -O2,p
+src/auto/func_020432f8.c 2.0/sp1p5 -O2,p
+src/auto/func_020457dc.c 2.0/sp1p5 -O2,p
+src/auto/func_0204ee7c.c 2.0/sp1p5 -O2,p
+src/auto/func_0206744c.c 2.0/sp1p5 -O2,p
+src/auto/func_0207bd70.c 2.0/sp1p5 -O2,p
+src/auto/func_02080104.c 2.0/sp1p5 -O2,p
