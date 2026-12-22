@@ -1,0 +1,14 @@
+/* compiler: 1.2/b56 */
+/* Imported from RyonaEc/Tennis-no-Ouji-sama-2005-Crystal-Drive-Decompilation (MIT, see THIRD_PARTY.md) */
+#include "types.h"
+
+u32 func_ov003_020b732c(void) {
+    u32 sl8, sl12, sl16;
+    *(u16 *) ((u8 *) ((u32) &sl8))      = 0x0;
+    *(u16 *) ((u8 *) ((u32) &sl8) + 2)  = 0x0;
+    *(u16 *) ((u8 *) ((u32) &sl12))     = 0x0;
+    *(u16 *) ((u8 *) ((u32) &sl12) + 2) = 0x0;
+    *(u16 *) ((u8 *) ((u32) &sl16))     = 0x0;
+    *(u16 *) ((u8 *) ((u32) &sl16) + 2) = 0x0;
+    return 0x0;
+}

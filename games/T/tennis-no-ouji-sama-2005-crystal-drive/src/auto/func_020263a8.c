@@ -1,0 +1,9 @@
+/* func_02040044 from battle-of-giants-dinosaurs/src/auto/func_02040044.c (same code in another game of this workspace), reused
+ * by tools/donor_match.py */
+// clang-format off
+asm void func_020263a8(void) {
+    mrs r0, cpsr
+    and r0, r0, #0x1f
+    bx lr
+}
+// clang-format on

@@ -1,0 +1,14 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* func_020080d0 from https://github.com/RyonaEc/Tennis-no-Ouji-sama-2005-Crystal-Drive-Decompilation src/arm9/func_020080d0.c
+ * (license: MIT), reused by tools/donor_match.py */
+typedef unsigned char u8;
+typedef signed int s32;
+extern u8 data_02042a68[];
+typedef struct {
+    u8 b[8];
+} Blk;
+void func_020080d0(s32 a0, u8 *a1) {
+    u8 *p = *(u8 **) (data_02042a68 + 0x10) + a0 * 8 + 0xd0;
+
+    *(Blk *) a1 = *(Blk *) p;
+}

@@ -1,0 +1,38 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* G3B_Begin from https://github.com/RushRE/SonicRushAdventure-Decomp lib/NitroSDK/src/gx/g3b.c (license: none), reused by
+ * tools/donor_match.py */
+typedef unsigned char u8;
+typedef unsigned long u32;
+typedef int BOOL;
+typedef enum {
+    GX_BEGIN_TRIANGLES      = 0,
+    GX_BEGIN_QUADS          = 1,
+    GX_BEGIN_TRIANGLE_STRIP = 2,
+    GX_BEGIN_QUAD_STRIP     = 3
+} GXBegin;
+typedef struct {
+    u8 *curr_cmd;
+    u32 *curr_param;
+    u32 *bottom;
+    u32 length;
+    BOOL param0_cmd_flg;
+} GXDLInfo;
+extern void G3BS_Direct1(GXDLInfo *info, int op, u32 param0);
+extern void G3BS_Begin(GXDLInfo *info, GXBegin primitive);
+extern void G3B_UpdateGXDLInfo(GXDLInfo *info, int n);
+extern void func_02021b54(GXDLInfo *info, GXBegin primitive);
+static inline void G3BS_Direct1(GXDLInfo *info, int op, u32 param0) {
+    *(u32 *) info->curr_cmd = (u32) op;
+    *info->curr_param       = param0;
+}
+static inline void G3BS_Begin(GXDLInfo *info, GXBegin primitive) {
+    G3BS_Direct1(info, 0x40, ((u32) ((primitive) << 0)));
+}
+static inline void G3B_UpdateGXDLInfo(GXDLInfo *info, int n) {
+    info->curr_cmd   = (u8 *) (info->curr_param + n);
+    info->curr_param = (u32 *) (info->curr_cmd + 4);
+}
+void func_02021b54(GXDLInfo *info, GXBegin primitive) {
+    G3BS_Begin(info, primitive);
+    G3B_UpdateGXDLInfo(info, 1);
+}

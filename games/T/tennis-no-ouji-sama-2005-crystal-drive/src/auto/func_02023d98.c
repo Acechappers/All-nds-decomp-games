@@ -1,0 +1,19 @@
+/* compiler: 1.2/sp2p3 -O4,p -lang c99 -inline on,noauto */
+/* func_02023d98 from goldeneye-rogue-agent/src/donor/func_02023d98.c (same code in another game of this workspace), reused by
+ * tools/donor_match.py */
+typedef unsigned int u32;
+extern u32 data_02042370[];
+extern u32 func_02021a74(void);
+extern u32 func_0202688c(u32, u32, u32, u32);
+extern u32 func_020269d0(u32, u32, u32);
+u32 func_02023d98(u32 a0, u32 a1, u32 a2) {
+    u32 ip = func_02021a74();
+    u32 r;
+
+    if (data_02042370[0] != 0xffffffff) {
+        r = func_0202688c(data_02042370[0], a0, ip + a1, a2);
+    } else {
+        r = func_020269d0(a0, ip + a1, a2);
+    }
+    return r;
+}
