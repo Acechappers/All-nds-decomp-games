@@ -1,0 +1,246 @@
+/* compiler: 2.0/sp1p5 -O4,p -lang c99 -ipa file -inline on,noauto */
+/* FLDMMDL_RAIL_StayInit from https://github.com/Project-Holon/aletheia src/game/ov021/fldmmdl_rail.c (license: none (MIT =
+ * tooling only)), reused by tools/donor_match.py */
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned int u32;
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef s32 fx32;
+typedef struct VecFx32 {
+    fx32 x, y, z;
+} VecFx32;
+typedef struct RailLocation {
+    u16 railIndex;
+    u8 type;
+    u8 key;
+    s16 widthGrid;
+    u16 lineGrid;
+} RailLocation;
+typedef struct MmdlSys MmdlSys;
+typedef struct Mmdl Mmdl;
+typedef struct MmdlObjCodeParam {
+    unsigned short code;
+    unsigned char drawType;
+    unsigned char drawProcNo;
+    unsigned char shadowSize;
+    unsigned char footMarkType;
+    unsigned char reflectType;
+    unsigned char mdlSize;
+    unsigned char texSize;
+    unsigned char animId;
+    unsigned char sex;
+    unsigned char sizeWidth;
+    unsigned char sizeDepth;
+    signed char offsetX;
+    signed char offsetY;
+    signed char offsetZ;
+    unsigned char resource[12];
+} MmdlObjCodeParam;
+typedef struct MmdlMoveProcList {
+    unsigned int moveCode;
+    void (*init)(Mmdl *mmdl);
+    void (*move)(Mmdl *mmdl);
+    void (*remove)(Mmdl *mmdl);
+    void (*recover)(Mmdl *mmdl);
+} MmdlMoveProcList;
+typedef struct MmdlDrawProcList {
+    void (*init)(Mmdl *mmdl);
+    void (*draw)(Mmdl *mmdl);
+    void (*remove)(Mmdl *mmdl);
+    void (*push)(Mmdl *mmdl);
+    void (*pop)(Mmdl *mmdl);
+    int (*getParam)(Mmdl *mmdl, unsigned int kind);
+} MmdlDrawProcList;
+struct MmdlSys {
+    unsigned int statusBit;
+    unsigned short mmdlMax;
+    short mmdlCount;
+    unsigned short sysHeapId;
+    unsigned short heapId;
+    unsigned short tcbPriority;
+    unsigned char pad_0E[2];
+    void *resArcHandle;
+    void *objCodeArcHandle;
+    Mmdl *mmdlBuf;
+    void *tcbSysWork;
+    void *tcbSys;
+    void *blActCont;
+    void *g3dObjCont;
+    void *saveData;
+    void *gameData;
+    void *g3dMapper;
+    void *nogridMapper;
+    void *fieldMap;
+    const unsigned short *areaIdRef;
+    unsigned short *objCodeParamCache;
+};
+struct Mmdl {
+    unsigned int statusBit;
+    unsigned int moveBit;
+    unsigned short objId;
+    unsigned short zoneId;
+    unsigned short objCode;
+    unsigned short moveCode;
+    unsigned short eventType;
+    unsigned short eventFlag;
+    unsigned short eventId;
+    unsigned short dirHeader;
+    unsigned short dirDisp;
+    unsigned short dirMove;
+    unsigned short dirDispOld;
+    unsigned short dirMoveOld;
+    unsigned short param0;
+    unsigned short param1;
+    unsigned short param2;
+    unsigned short acmdCode;
+    unsigned short acmdSeq;
+    unsigned short drawStatus;
+    short moveLimitX;
+    short moveLimitZ;
+    short gridInitX;
+    short gridInitY;
+    short gridInitZ;
+    short gridOldX;
+    short gridOldY;
+    short gridOldZ;
+    short gridNowX;
+    short gridNowY;
+    short gridNowZ;
+    unsigned char pad_42[2];
+    VecFx32 pos;
+    VecFx32 drawOffset;
+    VecFx32 drawOffsetOutside;
+    VecFx32 attrOffset;
+    unsigned int nowAttr;
+    unsigned int oldAttr;
+    unsigned char sizeWidth;
+    unsigned char sizeDepth;
+    signed char offsetX;
+    signed char offsetY;
+    signed char offsetZ;
+    unsigned char pad_81[3];
+    void *moveTcb;
+    MmdlSys *mmdlSys;
+    const MmdlMoveProcList *moveProcList;
+    const MmdlDrawProcList *drawProcList;
+    unsigned char moveProcWork[0x10];
+    unsigned char moveSubProcWork[0x10];
+    unsigned char moveCmdWork[0x10];
+    unsigned char drawProcWork[0x20];
+    MmdlObjCodeParam objCodeParam;
+};
+typedef void (*RailCameraFunc)(struct RailManager *manager);
+typedef void (*RailLinePosFunc)(struct RailWork *work, VecFx32 *outPos);
+typedef int (*RailLineFunc)(int lineIndex, struct RailManager *manager, const VecFx32 *segmentHit, RailLocation *outLocation,
+                            VecFx32 *outPos);
+typedef struct RailPoint {
+    u32 lineIndex[4];
+    u32 lineKey[4];
+    s32 lineWidth[4];
+    VecFx32 pos;
+    u32 cameraIndex;
+    u8 reserved40[0x30];
+} RailPoint;
+typedef struct RailLine {
+    u32 startPoint;
+    u32 endPoint;
+    u32 key;
+    u32 linePosIndex;
+    u32 cameraIndex;
+    u32 length;
+    u8 reserved18[0x30];
+} RailLine;
+typedef union RailSpot {
+    RailPoint point;
+    RailLine line;
+} RailSpot;
+typedef struct RailCamera {
+    u32 funcIndex;
+    s32 param[8];
+} RailCamera;
+typedef struct RailLinePos {
+    u32 funcIndex;
+    VecFx32 pos;
+    u8 reserved10[0x14];
+} RailLinePos;
+typedef struct FieldRailSetting {
+    u16 pointCount;
+    volatile u16 lineCount;
+    u16 cameraCount;
+    u16 linePosCount;
+    u16 cameraFuncCount;
+    u16 linePosFuncCount;
+    u16 lineFuncCount;
+    u16 reserved0E;
+    RailPoint *points;
+    RailLine *lines;
+    RailCamera *cameras;
+    RailLinePos *linePoses;
+    RailCameraFunc *cameraFuncs;
+    RailLinePosFunc *linePosFuncs;
+    RailLineFunc *lineFuncs;
+    int unitScale;
+} FieldRailSetting;
+typedef struct RailClosedLines {
+    u16 lineIndex[0x12];
+} RailClosedLines;
+typedef struct RailWork {
+    u16 mode;
+    u16 inUse;
+    RailSpot *spot;
+    u16 located;
+    u16 reserved0A;
+    int lineOffset;
+    int lineEnd;
+    int widthOffset;
+    int widthLimit;
+    int unitScale;
+    int moveKey;
+    FieldRailSetting *setting;
+    RailClosedLines *closedLines;
+    u8 moving;
+    s8 stepProgress;
+    u16 stepKey;
+    u16 speedIndex;
+    u8 lastKey;
+    u8 lastSpeedIndex;
+    u8 stepped;
+    u8 reserved35[3];
+    VecFx32 pos;
+    VecFx32 prevPos;
+    VecFx32 queryPos;
+    RailLocation location;
+    RailLocation prevLocation;
+    RailLocation queryLocation;
+    u8 queryValid;
+    u8 queryResult;
+    u8 queryKey;
+    u8 reserved77;
+    struct RailManager *manager;
+} RailWork;
+typedef struct RailManager {
+    u16 heapId;
+    u16 dataLoaded;
+    u16 running;
+    u8 reserved06[2];
+    RailWork *works;
+    int workCount;
+    struct FieldCamera *fieldCamera;
+    RailWork *focusWork;
+    u32 forceCamera;
+    RailWork *probeWork;
+    FieldRailSetting setting;
+    RailClosedLines closedLines;
+} RailManager;
+typedef struct {
+    RailWork *railWork;
+    RailLocation location;
+} RailMoveWork;
+extern RailMoveWork *func_0209e5b4(Mmdl *mmdl);
+extern RailMoveWork *func_0209e5c4(Mmdl *mmdl, u32 size);
+RailMoveWork *func_0209e5b4(Mmdl *mmdl) {
+    return func_0209e5c4(mmdl, 0xc);
+}
+RailMoveWork *func_0209e5c4(Mmdl *mmdl, u32 size);
