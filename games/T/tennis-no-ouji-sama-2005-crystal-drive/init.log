@@ -1,0 +1,40 @@
+[INFO ] Loading ROM from extract/jp/config.yaml
+[WARN ] Local function call from 0x020330a0 in ARM9 main to 0x02033bd0 goes to middle of function 'func_02033bc0' at 0x02033bc0, adding an external label symbol
+[WARN ] Local function call from 0x020330a8 in ARM9 main to 0x02033c1c goes to middle of function 'func_02033c0c' at 0x02033c0c, adding an external label symbol
+[WARN ] Local function call from 0x0203314c in ARM9 main to 0x02033bd0 goes to middle of function 'func_02033bc0' at 0x02033bc0, adding an external label symbol
+[WARN ] Local function call from 0x02033154 in ARM9 main to 0x02033c1c goes to middle of function 'func_02033c0c' at 0x02033c0c, adding an external label symbol
+[WARN ] Local function call from 0x02033a70 in ARM9 main to 0x02033bd0 goes to middle of function 'func_02033bc0' at 0x02033bc0, adding an external label symbol
+[WARN ] Local function call from 0x02033a78 in ARM9 main to 0x02033c1c goes to middle of function 'func_02033c0c' at 0x02033c0c, adding an external label symbol
+[WARN ] Local function call from 0x02034f60 in ARM9 main to 0x02039630 goes to middle of function 'func_02038fdc' at 0x02038fdc, adding an external label symbol
+[WARN ] Local function call from 0x020356a0 in ARM9 main to 0x02039544 goes to middle of function 'func_02038fdc' at 0x02038fdc, adding an external label symbol
+[WARN ] Local function call from 0x02035b2c in ARM9 main to 0x0203aec4 goes to middle of function 'func_0203aeb8' at 0x0203aeb8, adding an external label symbol
+[WARN ] Local function call from 0x020369cc in ARM9 main to 0x02039544 goes to middle of function 'func_02038fdc' at 0x02038fdc, adding an external label symbol
+[WARN ] Local function call from 0x02036d24 in ARM9 main to 0x02039544 goes to middle of function 'func_02038fdc' at 0x02038fdc, adding an external label symbol
+[WARN ] Local function call from 0x020375e0 in ARM9 main to 0x0203aec4 goes to middle of function 'func_0203aeb8' at 0x0203aeb8, adding an external label symbol
+[WARN ] Local function call from 0x0203aee8 in ARM9 main to 0x0203b2d4 goes to middle of function 'func_0203b2cc' at 0x0203b2cc, adding an external label symbol
+[WARN ] No functions from 0x02050d28 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050d38 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050d74 in overlay 4 to 0x02039134:
+[WARN ] No functions from 0x02050dcc in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050ddc in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050e18 in overlay 4 to 0x020391e4:
+[WARN ] No functions from 0x02050e98 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050eb0 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050ed4 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050ee8 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050f10 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02050f28 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051d8c in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051d98 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051dbc in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051dec in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051e1c in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02051e4c in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02052644 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02052650 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x0205266c in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02052714 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x02052720 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x0205273c in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x0205d0f0 in overlay 4 to 0x0203a4b8:
+[WARN ] No functions from 0x0205d3c0 in overlay 4 to 0x0203a4b8:
